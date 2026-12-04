@@ -10,7 +10,9 @@ Ba trụ chủ đề:
 3. **Bán hàng & công cụ:** quảng cáo lỗ, bán nhiều vẫn lỗ (tính lãi), câu lệnh AI, làm 1 tuần nội dung trong 1 buổi.
 
 ## Định dạng video
-- Clip quay dọc của chủ kênh (tiếng gốc) + chữ và giấy dán phủ lên. Video **ngắn: 9–15 s**, chữ là nội dung chính.
+- Clip quay dọc của chủ kênh (tiếng gốc) + chữ và giấy dán phủ lên, chữ là nội dung chính.
+- **Thời lượng (chốt 04/12 theo số liệu FB):** mặc định **12 s** (hook 3 s + thân ~6,5 s + chốt 2,5 s). Bài danh sách dài **kéo thời lượng ra cho người xem kịp đọc**, không cứng nhắc: mỗi trang ở lại ≥ số dòng × 0,4 s và tối thiểu 3 s. Ước lượng: 10–15 mục ≈ 12–14 s · 20 mục ≈ 15–17 s · 30 mục ≈ 18 s · 50 mục ≈ 25 s.
+- Kênh này chỉ làm **video**; bản carousel làm ở project khác.
 - Mỗi video có 3 phần, viết theo **mốc giây**:
   | Phần | Mốc | Nội dung |
   |---|---|---|

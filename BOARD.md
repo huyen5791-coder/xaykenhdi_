@@ -155,53 +155,39 @@ Quy tắc: số mục ≥ 10 (ưu tiên 20–50); chỉ giữ các từ tiếng 
 ⭐ E3: phông Việt hoá là nhu cầu riêng người Việt.
 ⭐ E5: đúng người hướng nội, có lịch 30 ngày làm theo.
 
-### Kế hoạch 30 ngày · 4/12/2026 – 2/1/2027 (nghiên cứu 4/12) — chờ duyệt · **chỉnh theo số liệu 04/12** (xem `phan-tich/2026-12-04-fb-ig.md`)
-Mạch: tuần 1 mùa Noel · tuần 2 làm nhanh với AI & canva · tuần 3 tổng kết năm · tuần 4 kế hoạch 2027 · 1–2/1 mở mùa Tết (mùng 1 Tết: 06/02/2027).
-Cơ sở: người dùng tìm và mua đồ Tết sớm hơn 2 tháng, tìm kiếm trên mạng xã hội tiếp tục tăng (chữ trên video, lời nói, mô tả được dùng để tìm) — nguồn tổng hợp, [xác nhận] nếu dùng số trong video. Không trùng ~48 video đã đăng + 12 bài carousel tiệm nhỏ (doc mẫu caption).
-| # | Ngày | Loại | Hook | Khuôn | Bộ màu gợi ý |
-|---|---|---|---|---|---|
-| F1 ⭐ | 4/12 | TH | 30 Ý TƯỞNG CONTENT MÙA NOEL cho mọi ngách — không cần mua đồ trang trí | Danh sách 3 nhóm × 10 | Noel đỏ rượu + xanh thông (mới) |
-| F2 | 5/12 | KN | 10 LỖI khiến video mùa lễ nhìn như quảng cáo — sửa trong 1 phút | Danh sách lỗi → cách sửa | Báo cũ đen trắng |
-| F3 | 6/12 | TH | 20 CÂU MỞ ĐẦU MÙA LỄ copy dùng ngay — Noel, cuối năm, Tết | Mẫu điền chỗ trống | Kẹo ngọt |
-| F4 | 7/12 | KN | ẢNH BÌA MÙA LỄ: 10 nguyên tắc để trang vẫn đồng bộ, không rối mắt | Danh sách | Xanh dương thẻ thư viện |
-| F5 | 8/12 | TH | 15 BẢNG MÀU TẾT trong canva — có sẵn mã màu, copy là dùng | Thẻ mẫu màu sơn | Tết đỏ + vàng kim (mới) |
-| F6 | 9/12 | KN | NGƯỜI HƯỚNG NỘI mùa lễ: 10 kiểu video quay ở nhà, không cần ra đường | Danh sách | Tím oải hương |
-| F7 | 10/12 | TH | 50 Ý TƯỞNG CONTENT CUỐI NĂM — đăng đều tới 31/12 không bí bài | Danh sách 5 trang × 10 | Cà phê sữa |
-| F8 | 11/12 | KN | AI LÀM CONTENT: 10 việc nên giao cho AI, 10 việc phải tự làm | 2 cột so sánh | Đêm xanh |
-| F9 ⭐ | 12/12 | TH | 30 CÂU LỆNH AI viết kịch bản video ngắn — copy dán là chạy | Câu lệnh cộng dồn, chụp màn hình | Bạc hà san hô |
-| F10 | 13/12 | KN | GIỌNG ĐỌC AI hay giọng thật? 10 điều kênh giấu mặt nên biết | Danh sách | Hồng đất |
-| F11 | 14/12 | TH | 20 MẪU CANVA dùng lại cả năm — làm 1 lần, đăng 52 tuần | Lộ trình dựng bộ mẫu | Cam đào |
-| F12 | 15/12 | KN | PHỤ ĐỀ: 10 quy tắc để người tắt tiếng vẫn xem hết video | Danh sách | Băng cảnh báo |
-| F13 | 16/12 | TH | 1 VIDEO THÀNH 15 BÀI — dùng lại cho Facebook, Instagram, TikTok | Sơ đồ 1 → 15 (bản đồ 3D?) | Bản đồ 3D |
-| F14 | 17/12 | KN | 10 THÓI QUEN của người đăng đều suốt 1 năm — không cần ý chí sắt | Danh sách | Kẹo ngọt |
-| F15 ⭐ | 18/12 | TH | TỔNG KẾT KÊNH 2026 trong 30 phút — 12 câu hỏi tự chấm | Phiếu tự chấm | Báo cũ đen trắng |
-| F16 | 19/12 | KN | 10 LOẠI VIDEO nên ẩn trước năm mới — dọn trang cho người lạ ghé thăm | Danh sách | Xanh dương thẻ thư viện |
-| F17 | 20/12 | TH | 30 Ý TƯỞNG VIDEO TỔNG KẾT NĂM không nhàm — kênh mới cũng làm được | Danh sách 3 × 10 | Cà phê sữa |
-| F18 | 21/12 | KN | CÂU CHUYỆN GIỮ CHÂN: 10 yếu tố khiến người xem theo dõi hành trình của bạn | Danh sách | Tím oải hương |
-| F19 | 22/12 | TH | 15 CÂU MỞ ĐẦU KỂ CHUYỆN cho video hành trình 1 năm — copy dùng ngay | Mẫu điền chỗ trống | Đêm xanh |
-| F20 | 23/12 | KN | SỐ LIỆU CUỐI NĂM: 10 con số nên ghi lại trước 31/12 để năm sau so sánh | Bảng ghi số | Bạc hà san hô |
-| F21 | 24/12 | TH | 20 Ý TƯỞNG CONTENT ĐÊM NOEL — quay bằng điện thoại trong 24 giờ | Danh sách | Noel đỏ rượu + xanh thông |
-| F22 | 25/12 | KN | TRỤ NỘI DUNG 2027: 12 câu hỏi để chọn đúng 3 trụ cho kênh | Phiếu câu hỏi | Hồng đất |
-| F23 ⭐ | 26/12 | TH | LỊCH CONTENT 2027: 52 tuần, 52 chủ đề — in ra dán bàn | Lịch 4 trang × 13 tuần | Cam đào (lịch bàn) |
-| F24 | 27/12 | KN | TÌM KIẾM TRÊN MẠNG XÃ HỘI 2027: 10 điều người làm content cần chuẩn bị | Danh sách [xác nhận nguồn] | Hồng đất / ô tìm kiếm |
-| F25 | 28/12 | TH | 20 CÂU GIỚI THIỆU TRANG CÁ NHÂN copy dùng cho năm mới | Mẫu điền chỗ trống | Xanh dương thẻ thư viện |
-| F26 | 29/12 | KN | 30 MỤC TIÊU NHỎ cho kênh 2027 — đo được, không cần đếm người theo dõi | Danh sách 3 × 10 | Băng cảnh báo → đổi vàng nhạt |
-| F27 | 30/12 | TH | 50 CÂU HỎI lấy ý tưởng cả năm — hỏi khách, hỏi người xem, hỏi chính mình | Danh sách 5 × 10 | Kẹo ngọt |
-| F28 | 31/12 | KN | NGƯỜI HƯỚNG NỘI năm 2027: 10 cách xây thương hiệu cá nhân không cần ồn ào | Danh sách | Tím oải hương |
-| F29 | 1/1 | TH | 30 Ý TƯỞNG CONTENT TẾT 2027 cho mọi ngách — đăng từ giờ tới mùng 10 | Danh sách 3 × 10 | Tết đỏ + vàng kim |
-| F30 | 2/1 | KN | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm — làm xong trong tuần đầu tháng 1 | Lộ trình | Cà phê sữa |
+### PLAN VIDEO 30 NGÀY · 4/12/2026 – 2/1/2027 (chốt 04/12) — 1 video/ngày
+Mặc định 12 s; bài danh sách dài kéo thời lượng cho kịp đọc. Chỉ làm video (carousel ở project khác). ⭐ = chủ đề / bản làm lại từ bài đã nổi theo số liệu FB.
+Clip: up vào `0-CLIP-NGUON`, đặt tên theo ngày (vd `4-12.mov`). Script viết theo tuần (7 video/lần).
+| # | Ngày | Loại | Hook (0–3 s) | Số mục | Thời lượng | Bộ màu | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| P1 ⭐ | 4/12 | TH | 30 Ý TƯỞNG CONTENT MÙA NOEL cho mọi ngách — không cần mua đồ trang trí | 30 | ~18 s | Noel đỏ rượu + xanh thông |  |
+| P2 ⭐ | 5/12 | KN | NGƯỜI HƯỚNG NỘI ĐI LÀM CẢ NGÀY: 20 việc xây kênh làm trong 15 phút mỗi tối | 20 | ~14 s | Tím oải hương | làm lại 01/11 (92k) + 29/10 (33k) |
+| P3 | 6/12 | TH | 20 CÂU MỞ ĐẦU MÙA LỄ copy dùng ngay — Noel, cuối năm, Tết | 20 | ~14 s | Kẹo ngọt |  |
+| P4 ⭐ | 7/12 | KN | CÒN 27 NGÀY NỮA HẾT 2026 — 10 việc làm ngay cho kênh trước năm mới | 10 | ~12 s | Băng cảnh báo | làm lại 24/09 (37k) |
+| P5 | 8/12 | TH | 15 BẢNG MÀU TẾT trong canva — có sẵn mã màu, copy là dùng | 15 | ~12 s | Tết đỏ + vàng kim |  |
+| P6 | 9/12 | KN | NGƯỜI HƯỚNG NỘI mùa lễ: 10 kiểu video quay ở nhà, không cần ra đường | 10 | ~12 s | Tím oải hương |  |
+| P7 | 10/12 | TH | 50 Ý TƯỞNG CONTENT CUỐI NĂM — đăng đều tới 31/12 không bí bài | 50 | ~26 s | Cà phê sữa |  |
+| P8 | 11/12 | KN | AI LÀM CONTENT: 10 việc nên giao cho AI, 10 việc phải tự làm | 20 | ~14 s | Đêm xanh |  |
+| P9 ⭐ | 12/12 | TH | 30 CÂU LỆNH AI viết kịch bản video ngắn — copy dán là chạy | 30 | ~18 s | Bạc hà san hô | gần 10/11 Claude trợ lý (18k) |
+| P10 | 13/12 | KN | GIỌNG ĐỌC AI hay giọng thật? 10 điều kênh giấu mặt nên biết | 10 | ~12 s | Hồng đất |  |
+| P11 | 14/12 | TH | 20 MẪU CANVA dùng lại cả năm — làm 1 lần, đăng 52 tuần | 20 | ~14 s | Cam đào |  |
+| P12 | 15/12 | KN | PHỤ ĐỀ: 10 quy tắc để người tắt tiếng vẫn xem hết video | 10 | ~12 s | Băng cảnh báo |  |
+| P13 ⭐ | 16/12 | TH | EDIT VIDEO NHÌN XỊN: 10 hiệu ứng đủ dùng, bỏ qua phần còn lại | 10 | ~12 s | Đêm xanh | làm lại 24/11 (47k) |
+| P14 | 17/12 | KN | 10 THÓI QUEN của người đăng đều suốt 1 năm — không cần ý chí sắt | 10 | ~12 s | Kẹo ngọt |  |
+| P15 | 18/12 | TH | TỔNG KẾT KÊNH 2026 trong 30 phút — 12 câu hỏi tự chấm | 12 | ~12 s | Báo cũ đen trắng |  |
+| P16 | 19/12 | KN | 10 LOẠI VIDEO nên ẩn trước năm mới — dọn trang cho người lạ ghé thăm | 10 | ~12 s | Xanh dương thẻ thư viện |  |
+| P17 ⭐ | 20/12 | TH | GIỜ ĐĂNG mùa cuối năm: 10 cách tìm giờ đăng riêng cho kênh của bạn | 10 | ~12 s | Cam đào | làm lại 02/11 (55k) — không bịa khung giờ |
+| P18 | 21/12 | KN | CÂU CHUYỆN GIỮ CHÂN: 10 yếu tố khiến người xem theo dõi hành trình của bạn | 10 | ~12 s | Tím oải hương |  |
+| P19 | 22/12 | TH | 15 CÂU MỞ ĐẦU KỂ CHUYỆN cho video hành trình 1 năm — copy dùng ngay | 15 | ~12 s | Đêm xanh |  |
+| P20 | 23/12 | KN | SỐ LIỆU CUỐI NĂM: 10 con số nên ghi lại trước 31/12 để năm sau so sánh | 10 | ~12 s | Bạc hà san hô |  |
+| P21 | 24/12 | TH | 20 Ý TƯỞNG CONTENT ĐÊM NOEL — quay bằng điện thoại trong 24 giờ | 20 | ~14 s | Noel đỏ rượu + xanh thông |  |
+| P22 | 25/12 | KN | TRỤ NỘI DUNG 2027: 12 câu hỏi để chọn đúng 3 trụ cho kênh | 12 | ~12 s | Hồng đất |  |
+| P23 ⭐ | 26/12 | TH | LỊCH CONTENT 2027: 52 tuần, 52 chủ đề — in ra dán bàn | 52 | ~30 s | Cam đào (lịch bàn) |  |
+| P24 | 27/12 | KN | TÌM KIẾM TRÊN MẠNG XÃ HỘI 2027: 10 điều người làm content cần chuẩn bị | 10 | ~12 s | Hồng đất | gần 16/11 tìm kiếm (11.6k); [xác nhận nguồn] |
+| P25 | 28/12 | TH | 20 CÂU GIỚI THIỆU TRANG CÁ NHÂN copy dùng cho năm mới | 20 | ~14 s | Xanh dương thẻ thư viện |  |
+| P26 | 29/12 | KN | 30 MỤC TIÊU NHỎ cho kênh 2027 — đo được, không cần đếm người theo dõi | 30 | ~18 s | Báo cũ đen trắng |  |
+| P27 | 30/12 | TH | 50 CÂU HỎI lấy ý tưởng cả năm — hỏi khách, hỏi người xem, hỏi chính mình | 50 | ~26 s | Kẹo ngọt |  |
+| P28 ⭐ | 31/12 | KN | NGƯỜI HƯỚNG NỘI năm 2027: 10 cách xây thương hiệu cá nhân không cần ồn ào | 10 | ~12 s | Tím oải hương | chủ đề hướng nội (2 bài nổi) |
+| P29 | 1/1 | TH | 30 Ý TƯỞNG CONTENT TẾT 2027 cho mọi ngách — đăng từ giờ tới mùng 10 | 30 | ~18 s | Tết đỏ + vàng kim |  |
+| P30 | 2/1 | KN | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm — làm xong trong tuần đầu tháng 1 | 10 | ~12 s | Cà phê sữa |  |
 
-⭐ F1: Noel là mốc gần nhất, phải đăng đầu tháng 12 mới kịp cho người xem dùng.
-⭐ F9: câu lệnh AI vừa là nhu cầu lớn vừa khớp thẳng CTA "AI" → nhận tài liệu.
-⭐ F23: lịch 52 tuần là bài lưu lại dùng cả năm, đăng đúng thời điểm lên kế hoạch.
-Sản xuất: duyệt theo tuần (7 script/lần), mỗi video 1 clip trong `0-CLIP-NGUON`, đặt tên theo số F (F1.mov, F2.mov…).
-
-#### Chỉnh theo số liệu FB + IG (04/12)
-Thay 4 ý bằng bản làm lại từ các bài đã nổi (góc mới, theo mùa):
-| Thay | Ngày | Hook mới | Làm lại từ |
-|---|---|---|---|
-| F2 | 5/12 | NGƯỜI HƯỚNG NỘI ĐI LÀM CẢ NGÀY: 20 việc xây kênh làm trong 15 phút mỗi tối | 01/11 (92k) + 29/10 (33k) |
-| F4 | 7/12 | CÒN 27 NGÀY NỮA HẾT 2026 — 10 việc làm ngay cho kênh trước năm mới | 24/09 "còn 3 tháng" (37k) |
-| F13 | 16/12 | EDIT VIDEO NHÌN XỊN: 10 hiệu ứng đủ dùng, bỏ qua phần còn lại | 24/11 (47k) |
-| F17 | 20/12 | GIỜ ĐĂNG mùa cuối năm: 10 cách tìm giờ đăng riêng cho kênh của bạn | 02/11 (55k) — không bịa khung giờ |
-Định dạng mới đề xuất: FB video 11–13s; IG đăng bản thẻ quay vòng cho bài danh sách. [chờ chủ kênh duyệt]
