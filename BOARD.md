@@ -155,39 +155,44 @@ Quy tắc: số mục ≥ 10 (ưu tiên 20–50); chỉ giữ các từ tiếng 
 ⭐ E3: phông Việt hoá là nhu cầu riêng người Việt.
 ⭐ E5: đúng người hướng nội, có lịch 30 ngày làm theo.
 
-### PLAN VIDEO 30 NGÀY · 4/12/2026 – 2/1/2027 (chốt 04/12) — 1 video/ngày
-Mặc định 12 s; bài danh sách dài kéo thời lượng cho kịp đọc. Chỉ làm video (carousel ở project khác). ⭐ = chủ đề / bản làm lại từ bài đã nổi theo số liệu FB.
-Clip: up vào `0-CLIP-NGUON`, đặt tên theo ngày (vd `4-12.mov`). Script viết theo tuần (7 video/lần).
-| # | Ngày | Loại | Hook (0–3 s) | Số mục | Thời lượng | Bộ màu | Ghi chú |
-|---|---|---|---|---|---|---|---|
-| P1 ⭐ | 4/12 | TH | 30 Ý TƯỞNG CONTENT MÙA NOEL cho mọi ngách — không cần mua đồ trang trí | 30 | ~18 s | Noel đỏ rượu + xanh thông |  |
-| P2 ⭐ | 5/12 | KN | NGƯỜI HƯỚNG NỘI ĐI LÀM CẢ NGÀY: 20 việc xây kênh làm trong 15 phút mỗi tối | 20 | ~14 s | Tím oải hương | làm lại 01/11 (92k) + 29/10 (33k) |
-| P3 | 6/12 | TH | 20 CÂU MỞ ĐẦU MÙA LỄ copy dùng ngay — Noel, cuối năm, Tết | 20 | ~14 s | Kẹo ngọt |  |
-| P4 ⭐ | 7/12 | KN | CÒN 27 NGÀY NỮA HẾT 2026 — 10 việc làm ngay cho kênh trước năm mới | 10 | ~12 s | Băng cảnh báo | làm lại 24/09 (37k) |
-| P5 | 8/12 | TH | 15 BẢNG MÀU TẾT trong canva — có sẵn mã màu, copy là dùng | 15 | ~12 s | Tết đỏ + vàng kim |  |
-| P6 | 9/12 | KN | NGƯỜI HƯỚNG NỘI mùa lễ: 10 kiểu video quay ở nhà, không cần ra đường | 10 | ~12 s | Tím oải hương |  |
-| P7 | 10/12 | TH | 50 Ý TƯỞNG CONTENT CUỐI NĂM — đăng đều tới 31/12 không bí bài | 50 | ~26 s | Cà phê sữa |  |
-| P8 | 11/12 | KN | AI LÀM CONTENT: 10 việc nên giao cho AI, 10 việc phải tự làm | 20 | ~14 s | Đêm xanh |  |
-| P9 ⭐ | 12/12 | TH | 30 CÂU LỆNH AI viết kịch bản video ngắn — copy dán là chạy | 30 | ~18 s | Bạc hà san hô | gần 10/11 Claude trợ lý (18k) |
-| P10 | 13/12 | KN | GIỌNG ĐỌC AI hay giọng thật? 10 điều kênh giấu mặt nên biết | 10 | ~12 s | Hồng đất |  |
-| P11 | 14/12 | TH | 20 MẪU CANVA dùng lại cả năm — làm 1 lần, đăng 52 tuần | 20 | ~14 s | Cam đào |  |
-| P12 | 15/12 | KN | PHỤ ĐỀ: 10 quy tắc để người tắt tiếng vẫn xem hết video | 10 | ~12 s | Băng cảnh báo |  |
-| P13 ⭐ | 16/12 | TH | EDIT VIDEO NHÌN XỊN: 10 hiệu ứng đủ dùng, bỏ qua phần còn lại | 10 | ~12 s | Đêm xanh | làm lại 24/11 (47k) |
-| P14 | 17/12 | KN | 10 THÓI QUEN của người đăng đều suốt 1 năm — không cần ý chí sắt | 10 | ~12 s | Kẹo ngọt |  |
-| P15 | 18/12 | TH | TỔNG KẾT KÊNH 2026 trong 30 phút — 12 câu hỏi tự chấm | 12 | ~12 s | Báo cũ đen trắng |  |
-| P16 | 19/12 | KN | 10 LOẠI VIDEO nên ẩn trước năm mới — dọn trang cho người lạ ghé thăm | 10 | ~12 s | Xanh dương thẻ thư viện |  |
-| P17 ⭐ | 20/12 | TH | GIỜ ĐĂNG mùa cuối năm: 10 cách tìm giờ đăng riêng cho kênh của bạn | 10 | ~12 s | Cam đào | làm lại 02/11 (55k) — không bịa khung giờ |
-| P18 | 21/12 | KN | CÂU CHUYỆN GIỮ CHÂN: 10 yếu tố khiến người xem theo dõi hành trình của bạn | 10 | ~12 s | Tím oải hương |  |
-| P19 | 22/12 | TH | 15 CÂU MỞ ĐẦU KỂ CHUYỆN cho video hành trình 1 năm — copy dùng ngay | 15 | ~12 s | Đêm xanh |  |
-| P20 | 23/12 | KN | SỐ LIỆU CUỐI NĂM: 10 con số nên ghi lại trước 31/12 để năm sau so sánh | 10 | ~12 s | Bạc hà san hô |  |
-| P21 | 24/12 | TH | 20 Ý TƯỞNG CONTENT ĐÊM NOEL — quay bằng điện thoại trong 24 giờ | 20 | ~14 s | Noel đỏ rượu + xanh thông |  |
-| P22 | 25/12 | KN | TRỤ NỘI DUNG 2027: 12 câu hỏi để chọn đúng 3 trụ cho kênh | 12 | ~12 s | Hồng đất |  |
-| P23 ⭐ | 26/12 | TH | LỊCH CONTENT 2027: 52 tuần, 52 chủ đề — in ra dán bàn | 52 | ~30 s | Cam đào (lịch bàn) |  |
-| P24 | 27/12 | KN | TÌM KIẾM TRÊN MẠNG XÃ HỘI 2027: 10 điều người làm content cần chuẩn bị | 10 | ~12 s | Hồng đất | gần 16/11 tìm kiếm (11.6k); [xác nhận nguồn] |
-| P25 | 28/12 | TH | 20 CÂU GIỚI THIỆU TRANG CÁ NHÂN copy dùng cho năm mới | 20 | ~14 s | Xanh dương thẻ thư viện |  |
-| P26 | 29/12 | KN | 30 MỤC TIÊU NHỎ cho kênh 2027 — đo được, không cần đếm người theo dõi | 30 | ~18 s | Báo cũ đen trắng |  |
-| P27 | 30/12 | TH | 50 CÂU HỎI lấy ý tưởng cả năm — hỏi khách, hỏi người xem, hỏi chính mình | 50 | ~26 s | Kẹo ngọt |  |
-| P28 ⭐ | 31/12 | KN | NGƯỜI HƯỚNG NỘI năm 2027: 10 cách xây thương hiệu cá nhân không cần ồn ào | 10 | ~12 s | Tím oải hương | chủ đề hướng nội (2 bài nổi) |
-| P29 | 1/1 | TH | 30 Ý TƯỞNG CONTENT TẾT 2027 cho mọi ngách — đăng từ giờ tới mùng 10 | 30 | ~18 s | Tết đỏ + vàng kim |  |
-| P30 | 2/1 | KN | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm — làm xong trong tuần đầu tháng 1 | 10 | ~12 s | Cà phê sữa |  |
+### PLAN VIDEO 30 NGÀY · 4/12/2026 – 2/1/2027 (bản 2, chốt cơ cấu 04/12)
+**Cơ cấu mỗi tuần: 2 ý MỚI · 3 ý VIRAL (làm lại bài đã nổi theo số liệu `phan-tich/2026-12-04-fb-ig.md`) · 2 ý TREND.** Noel chỉ 1 bài/tháng. Mặc định 12 s, danh sách dài kéo thời lượng cho kịp đọc. Chỉ làm video.
+Clip: up vào `0-CLIP-NGUON`, tên theo ngày (vd `4-12.mov`). Script viết theo tuần.
+| # | Ngày | Nhóm | Hook (0–3 s) | Số mục | Thời lượng | Cơ sở |
+|---|---|---|---|---|---|---|
+| **Tuần 1** | | | | | | |
+| P1 | 4/12 | VIRAL | NGƯỜI HƯỚNG NỘI làm kênh: 20 điều KHÔNG nên đăng lên mạng — giữ an toàn cho mình và gia đình | 20 | ~14 s | 01/11 "khoe gì, giấu gì" — FB 92k, IG 17k, 194 lưu |
+| P2 | 5/12 | TREND | LÀM KÊNH 2016 và 2026: 10 điều đã khác hẳn | 10 | ~12 s | trend hoài niệm "2026 là 2016 mới" |
+| P3 | 6/12 | MỚI | PHỤ ĐỀ: 10 quy tắc để người tắt tiếng vẫn xem hết video | 10 | ~12 s | xem TB chỉ 5–8 s → giữ người xem |
+| P4 | 7/12 | VIRAL | CÒN 24 NGÀY NỮA HẾT 2026: 10 việc làm ngay cho kênh | 10 | ~12 s | 24/09 "còn 3 tháng nữa hết 2026" — FB 37k |
+| P5 | 8/12 | TREND | TẾT ĐẾN SỚM TRÊN MẠNG: 20 ý tưởng content Tết đăng từ tháng 12 | 20 | ~14 s | người dùng tìm, mua đồ Tết sớm >2 tháng (VnExpress, TikTok Shop) |
+| P6 | 9/12 | MỚI | 10 LOẠI VIDEO nên ẩn trước năm mới — dọn trang cho người lạ ghé thăm | 10 | ~12 s | 90–96% view từ người lạ → trang phải gọn |
+| P7 | 10/12 | VIRAL | EDIT VIDEO NHÌN XỊN không cần mở app: 15 hiệu ứng tui nhờ AI làm | 15 | ~12 s | 24/11 edit "xịn" — FB 47k |
+| **Tuần 2** | | | | | | |
+| P8 | 11/12 | VIRAL | 30 CÂU LỆNH AI viết kịch bản video ngắn — copy dán là chạy | 30 | ~18 s | 10/11 Claude trợ lý (18k, 103 bình luận) + 31/10 (152 bình luận) |
+| P9 | 12/12 | MỚI | AI LÀM CONTENT: 10 việc nên giao cho AI, 10 việc phải tự làm | 20 | ~14 s |  |
+| P10 | 13/12 | TREND | NHẠC TRENDING tháng 12: 10 cách dùng cho video kiến thức mà không lạc đề | 10 | ~12 s | nhạc "Tháng 12" remix đang lên trên TikTok |
+| P11 | 14/12 | VIRAL | GIỜ ĐĂNG: 10 cách tìm giờ đăng riêng cho kênh — không chép giờ người khác | 10 | ~12 s | 02/11 giờ đăng — FB 55k (không bịa khung giờ) |
+| P12 | 15/12 | MỚI | 20 MẪU CANVA dùng lại cả năm — làm 1 lần, đăng 52 tuần | 20 | ~14 s |  |
+| P13 | 16/12 | VIRAL | LƯỚT 1 TIẾNG KHÔNG NHỚ GÌ? 10 cách biến giờ lướt thành giờ học làm content | 10 | ~12 s | 29/10 "tối con ngủ, 5 phút điện thoại" — FB 33k |
+| P14 | 17/12 | TREND | TỔNG KẾT KÊNH 2026 trong 30 phút — 12 câu hỏi tự chấm | 12 | ~12 s | mùa tổng kết năm |
+| **Tuần 3** | | | | | | |
+| P15 | 18/12 | VIRAL | NGƯỜI HƯỚNG NỘI VẪN ĐI LÀM: 20 việc xây kênh làm trong 15 phút mỗi tối | 20 | ~14 s | #18 hướng nội 30 ngày — FB 37k + 01/11 (92k) |
+| P16 | 19/12 | MỚI | 15 CÂU MỞ ĐẦU KỂ CHUYỆN cho video hành trình 1 năm — copy dùng ngay | 15 | ~12 s |  |
+| P17 | 20/12 | VIRAL | NGƯỜI XEM ĐÃ NGÁN CONTENT AI? 10 cách dùng AI mà bài vẫn có hồn | 10 | ~12 s | 21/09 IG số liệu 60%→26% — 15k xem, 37 theo dõi [xác nhận nguồn số] |
+| P18 | 21/12 | TREND | 20 Ý TƯỞNG VIDEO NOEL quay bằng điện thoại trong 1 buổi — kênh nào cũng dùng được | 20 | ~14 s | Noel 25/12 (bài Noel duy nhất của tháng) |
+| P19 | 22/12 | VIRAL | 2 GIỜ ĐẦU SAU KHI ĐĂNG: 10 con số cần xem để biết video có được đẩy tiếp | 10 | ~12 s | 15/09 IG "dấu hiệu 2–4 giờ đầu" — 7.7k xem, 95 lưu [nói ở mức kinh nghiệm] |
+| P20 | 23/12 | MỚI | 10 THÓI QUEN của người đăng đều suốt 1 năm — không cần ý chí sắt | 10 | ~12 s |  |
+| P21 | 24/12 | TREND | VIDEO HOÀI NIỆM cuối năm: 10 kiểu kể lại 1 năm của kênh mà không khoe số | 10 | ~12 s | không khí cuối năm ấm cúng, hoài niệm |
+| **Tuần 4** | | | | | | |
+| P22 | 25/12 | VIRAL | 20 CÂU GIỚI THIỆU BẢN THÂN cho video ghim đầu năm — copy dùng ngay | 20 | ~14 s | 10/10 giới thiệu bản thân — FB 15k |
+| P23 | 26/12 | MỚI | TRỤ NỘI DUNG 2027: 12 câu hỏi để chọn đúng 3 trụ cho kênh | 12 | ~12 s |  |
+| P24 | 27/12 | TREND | ĐẾM NGƯỢC 2027: 10 video ngắn đăng trong tuần cuối năm | 10 | ~12 s | đếm ngược năm mới |
+| P25 | 28/12 | VIRAL | 90 NGÀY ĐẦU NĂM 2027: lộ trình xây kênh đúng giai đoạn — tuần nào đăng gì | 13 | ~12 s | 27/09 IG "90 ngày đầu Fanpage" — 5.2k xem, 87 lưu |
+| P26 | 29/12 | MỚI | LỊCH CONTENT 2027: 52 tuần, 52 chủ đề — in ra dán bàn | 52 | ~30 s |  |
+| P27 | 30/12 | TREND | 30 MỤC TIÊU NHỎ cho kênh 2027 — đo được, không cần đếm người theo dõi | 30 | ~18 s | mùa đặt mục tiêu năm mới |
+| P28 | 31/12 | VIRAL | NGƯỜI HƯỚNG NỘI năm 2027: 10 cách xây thương hiệu cá nhân không cần ồn ào | 10 | ~12 s | chủ đề hướng nội (2 bài 92k, 37k) |
+| **1–2/1** | | | | | | |
+| P29 | 1/1 | MỚI | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm — làm xong trong tuần đầu tháng 1 | 10 | ~12 s |  |
+| P30 | 2/1 | VIRAL | 1 TRỢ LÝ AI làm đủ mọi kênh: 15 việc tui giao cho AI mỗi tuần | 15 | ~12 s | 31/10 "Claude pro làm đủ mọi kênh" — 152 bình luận [xác nhận việc thật của chủ kênh] |
 
