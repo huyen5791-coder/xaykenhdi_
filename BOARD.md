@@ -155,7 +155,7 @@ Quy tắc: số mục ≥ 10 (ưu tiên 20–50); chỉ giữ các từ tiếng 
 ⭐ E3: phông Việt hoá là nhu cầu riêng người Việt.
 ⭐ E5: đúng người hướng nội, có lịch 30 ngày làm theo.
 
-### Kế hoạch 30 ngày · 4/12/2026 – 2/1/2027 (nghiên cứu 4/12) — chờ duyệt
+### Kế hoạch 30 ngày · 4/12/2026 – 2/1/2027 (nghiên cứu 4/12) — chờ duyệt · **chỉnh theo số liệu 04/12** (xem `phan-tich/2026-12-04-fb-ig.md`)
 Mạch: tuần 1 mùa Noel · tuần 2 làm nhanh với AI & canva · tuần 3 tổng kết năm · tuần 4 kế hoạch 2027 · 1–2/1 mở mùa Tết (mùng 1 Tết: 06/02/2027).
 Cơ sở: người dùng tìm và mua đồ Tết sớm hơn 2 tháng, tìm kiếm trên mạng xã hội tiếp tục tăng (chữ trên video, lời nói, mô tả được dùng để tìm) — nguồn tổng hợp, [xác nhận] nếu dùng số trong video. Không trùng ~48 video đã đăng + 12 bài carousel tiệm nhỏ (doc mẫu caption).
 | # | Ngày | Loại | Hook | Khuôn | Bộ màu gợi ý |
@@ -195,3 +195,13 @@ Cơ sở: người dùng tìm và mua đồ Tết sớm hơn 2 tháng, tìm ki�
 ⭐ F9: câu lệnh AI vừa là nhu cầu lớn vừa khớp thẳng CTA "AI" → nhận tài liệu.
 ⭐ F23: lịch 52 tuần là bài lưu lại dùng cả năm, đăng đúng thời điểm lên kế hoạch.
 Sản xuất: duyệt theo tuần (7 script/lần), mỗi video 1 clip trong `0-CLIP-NGUON`, đặt tên theo số F (F1.mov, F2.mov…).
+
+#### Chỉnh theo số liệu FB + IG (04/12)
+Thay 4 ý bằng bản làm lại từ các bài đã nổi (góc mới, theo mùa):
+| Thay | Ngày | Hook mới | Làm lại từ |
+|---|---|---|---|
+| F2 | 5/12 | NGƯỜI HƯỚNG NỘI ĐI LÀM CẢ NGÀY: 20 việc xây kênh làm trong 15 phút mỗi tối | 01/11 (92k) + 29/10 (33k) |
+| F4 | 7/12 | CÒN 27 NGÀY NỮA HẾT 2026 — 10 việc làm ngay cho kênh trước năm mới | 24/09 "còn 3 tháng" (37k) |
+| F13 | 16/12 | EDIT VIDEO NHÌN XỊN: 10 hiệu ứng đủ dùng, bỏ qua phần còn lại | 24/11 (47k) |
+| F17 | 20/12 | GIỜ ĐĂNG mùa cuối năm: 10 cách tìm giờ đăng riêng cho kênh của bạn | 02/11 (55k) — không bịa khung giờ |
+Định dạng mới đề xuất: FB video 11–13s; IG đăng bản thẻ quay vòng cho bài danh sách. [chờ chủ kênh duyệt]
