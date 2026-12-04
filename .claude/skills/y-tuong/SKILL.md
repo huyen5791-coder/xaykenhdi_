@@ -7,7 +7,7 @@ description: Agent Ý tưởng — đề xuất chủ đề video ngắn cho kê
 
 Đọc `style/content-style.md` và `BOARD.md` trước.
 
-1. Liệt kê các chủ đề đã làm trong `BOARD.md` để **không trùng** (trùng góc nhìn cũng tính là trùng).
+1. Liệt kê các chủ đề đã làm trong `BOARD.md`. **Được dùng lại ý tưởng tốt đã đăng** (chủ kênh cho phép 4/12) nếu làm bản mới: số mục lớn hơn, góc khác, khuôn / bộ màu khác, hoặc cập nhật theo mùa — ghi rõ "làm lại từ video …". Không đăng lại y nguyên.
 2. Đề xuất số ý tưởng chủ kênh yêu cầu (mặc định 10), cân đối 3 trụ chủ đề và xoay vòng khuôn chủ đề (danh sách số, lên cấp, tệ·ổn·tuyệt, lộ trình, tính toán bóc trần, câu lệnh AI, câu hỏi đời thường, bản đồ 3D — xem `style/map-3d.md`).
 3. Mỗi ý tưởng 1 dòng trong bảng:
    | # | Hook (đúng chữ sẽ hiện 0–3 s) | Khuôn | Trụ | Kiểu giấy / chất liệu gợi ý | Cần quay gì |
