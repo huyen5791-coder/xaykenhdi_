@@ -1,4 +1,4 @@
-# 29 · Làm kênh 2027: 15 điều nên làm khác năm nay
+# 29 · Xây kênh 2027: 15 điều nên làm khác năm nay
 **Khuôn:** danh sách 3 nhóm × 5 · **Style:** Báo cũ đen trắng
 
 ## Quay gì
@@ -8,7 +8,7 @@ Mặt nhìn camera, cầm cuốn lịch mới hoặc sổ mới. Quay dọc, ~10
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): LÀM KÊNH 2027
+- Dòng lớn (IN HOA): XÂY KÊNH 2027
 - Dòng nhấn (nghiêng): 15 điều nên làm khác năm nay   ← chữ được tô nổi: "15 điều"
 - Dòng phụ: Bắt đầu sớm, đi trước cả năm
 
@@ -62,7 +62,7 @@ Lưu lại để đầu tháng 1 làm theo.
 
 Comment "AI" hoặc "FILE", tui gửi các sốp tài liệu miễn phí.
 
-#xaykenh #lamkenh2027 #kehoachcontent #lamcontent #tiktoktips
+#xaykenh #xaykenh2027 #kehoachcontent #lamcontent #tiktoktips
 
 ## Nguồn / kiểm tra
 - Không đưa dự đoán số liệu 2027; các điểm dựa trên xu hướng tìm kiếm tăng (nguồn tổng hợp) và số liệu kênh 09–12/2026 (video ~12 s, bài có từ khoá nhận tài liệu nhiều bình luận).

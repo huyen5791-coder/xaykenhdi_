@@ -3,7 +3,7 @@ import glob, re, os
 T={
 28:('note',"dict(text=(59,44,94),badge=[(228,243,90)],badge_fg=(59,44,94),accent=(59,44,94))",
     "dict(hookA=(255,255,255),hookA_fg=(59,44,94),hookA_tape=(228,243,90),hookB=(59,44,94),hookB_fg=(255,255,255),hookB_hl=(150,120,215),sub=(228,243,90),sub_fg=(59,44,94),label_bg=(59,44,94),label_fg=(228,243,90),label_sh=(150,130,200),title_fg=(59,44,94),tape=[(228,243,90),(255,255,255)],out=(236,229,250),out_fg=(59,44,94),out_hl=(228,243,90),doodle=(59,44,94),dots=(59,44,94))",
-    "[((217,204,242),'plain'),((255,255,255),'plain')]",('bust-in-silhouette','check-mark-button'),('Chia sẻ để kết nối,','không phải để lộ hết','không phải để lộ hết'),140,[3,3,3,3]),
+    "[((217,204,242),'plain'),((255,255,255),'plain')]",('warning','check-mark-button'),('Chia sẻ để kết nối,','không phải để lộ hết','không phải để lộ hết'),140,[3,3,3,3]),
 29:('circle',"dict(text=(30,28,26),badge=[(30,28,26)],badge_fg=(236,232,222),accent=(170,50,62))",
     "dict(hookA=(236,232,222),hookA_fg=(30,28,26),hookA_tape=(170,50,62),hookB=(30,28,26),hookB_fg=(236,232,222),hookB_hl=(170,50,62),sub=(255,228,92),sub_fg=(30,28,26),label_bg=(30,28,26),label_fg=(255,228,92),label_sh=(170,50,62),title_fg=(30,28,26),tape=[(240,236,226)],header_rule=(30,28,26),out=(236,232,222),out_fg=(30,28,26),out_hl=(255,228,92),doodle=(170,50,62),dots=(30,28,26))",
     "[((236,232,222),'plain'),((226,221,208),'plain')]",('spiral-calendar','check-mark-button'),('Năm mới không cần làm nhiều hơn,','chỉ cần làm đúng hơn','làm đúng hơn'),160,[3,3,3]),
@@ -28,7 +28,7 @@ T={
 36:('circle',"dict(text=(79,60,53),badge=[(241,160,214),(205,253,132)],badge_fg=(79,60,53),accent=(79,60,53))",
     "dict()","[((251,248,237),'plain'),((241,160,214),'plain'),((205,253,132),'plain'),((255,253,96),'plain')]",('writing-hand','bookmark'),('Mỗi tối 15 phút,','cả năm là một kênh','15 phút'),150,[3,3,3,3]),
 }
-BREAK={'NGƯỜI HƯỚNG NỘI LÀM KÊNH':'NGƯỜI HƯỚNG NỘI\nLÀM KÊNH','NGƯỜI HƯỚNG NỘI XÂY KÊNH':'NGƯỜI HƯỚNG NỘI\nXÂY KÊNH','NGƯỜI ĐI LÀM XÂY KÊNH':'NGƯỜI ĐI LÀM\nXÂY KÊNH',
+BREAK={'20 ĐIỀU KHÔNG NÊN ĐĂNG':'20 ĐIỀU\nKHÔNG NÊN ĐĂNG','NGƯỜI HƯỚNG NỘI LÀM KÊNH':'NGƯỜI HƯỚNG NỘI\nLÀM KÊNH','NGƯỜI HƯỚNG NỘI XÂY KÊNH':'NGƯỜI HƯỚNG NỘI\nXÂY KÊNH','NGƯỜI ĐI LÀM XÂY KÊNH':'NGƯỜI ĐI LÀM\nXÂY KÊNH',
        'LỘ TRÌNH FANPAGE 2027':'LỘ TRÌNH\nFANPAGE 2027','LỘ TRÌNH INSTAGRAM 2027':'LỘ TRÌNH\nINSTAGRAM 2027','LỘ TRÌNH TIKTOK 2027':'LỘ TRÌNH\nTIKTOK 2027',
        '10 cách xây thương hiệu cá nhân không ồn ào':'10 cách xây thương hiệu\ncá nhân không ồn ào'}
 HERE=os.path.dirname(os.path.abspath(__file__))

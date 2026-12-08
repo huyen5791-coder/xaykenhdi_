@@ -1,4 +1,4 @@
-# 28 · Người hướng nội làm kênh: 20 điều KHÔNG nên đăng lên mạng
+# 28 · 20 điều KHÔNG nên đăng khi xây kênh
 **Khuôn:** danh sách 4 nhóm × 5 · **Style:** Tím oải hương · **Làm lại từ:** 01/11 "khoe gì, giấu gì" — FB 92k, IG 17k xem, 194 lưu
 
 ## Quay gì
@@ -8,8 +8,8 @@ Mặt nhìn camera, tay đặt lên điện thoại rồi úp màn hình xuống
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): NGƯỜI HƯỚNG NỘI LÀM KÊNH
-- Dòng nhấn (nghiêng): 20 điều KHÔNG nên đăng   ← chữ được tô nổi: "KHÔNG nên đăng"
+- Dòng lớn (IN HOA): 20 ĐIỀU KHÔNG NÊN ĐĂNG
+- Dòng nhấn (nghiêng): khi xây kênh   ← chữ được tô nổi: "xây kênh"
 - Dòng phụ: Giữ an toàn cho mình và gia đình
 
 ### 3–6s THÂN — Trang 1: Nhà và nơi ở (01–05)
@@ -53,9 +53,9 @@ Mặt nhìn camera, tay đặt lên điện thoại rồi úp màn hình xuống
 
 ## Caption đăng
 
-Người hướng nội làm kênh thường lo một chuyện: phải kể bao nhiêu về mình là đủ? Kể ít thì sợ kênh khô, kể nhiều thì sợ lộ quá.
+Ai mới xây kênh cũng lo một chuyện: phải kể bao nhiêu về mình là đủ? Kể ít thì sợ kênh khô, kể nhiều thì sợ lộ quá.
 
-Tui gom 20 điều không nên đăng lên mạng, chia 4 nhóm: nhà và nơi ở, con và gia đình, công việc, tiền và giấy tờ. Không phải để sợ, mà để biết ranh giới rồi yên tâm chia sẻ phần còn lại.
+Tui gom 20 điều không nên đăng khi xây kênh, chia 4 nhóm: nhà và nơi ở, con và gia đình, công việc, tiền và giấy tờ. Không phải để sợ, mà để biết ranh giới rồi yên tâm chia sẻ phần còn lại.
 
 Một mẹo nhỏ không kịp ghi trong video: trước khi đăng, phóng to ảnh lên xem kỹ phía sau lưng mình. Biển số, số nhà, tờ giấy trên bàn thường nằm ở góc mà lúc chụp mình không để ý.
 
@@ -70,7 +70,7 @@ Lưu lại, mỗi lần đăng mở ra kiểm tra 1 lượt.
 
 Comment "AI" hoặc "FILE", tui gửi các sốp tài liệu miễn phí.
 
-#nguoihuongnoi #xaykenh #antoanmang #thuonghieucanhan #lamcontent
+#xaykenh #antoanmang #kenhgiaumat #thuonghieucanhan #lamcontent
 
 ## Nguồn / kiểm tra
 - Danh sách là lời khuyên an toàn chung, không phải quy định pháp lý.
