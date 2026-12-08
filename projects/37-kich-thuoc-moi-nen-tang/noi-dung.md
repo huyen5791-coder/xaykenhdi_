@@ -26,14 +26,14 @@ Quay màn hình canva gõ kích thước, hoặc mặt nhìn camera. Quay dọc,
 - **7.** Bài ảnh dọc: 1080 × 1350 (4:5)
 - **8.** Bài ảnh vuông: 1080 × 1080 (1:1)
 - **9.** Story: 1080 × 1920 (9:16)
-- **10.** Ảnh bìa trên lưới trang hiện 3:4
+- **10.** Ảnh bìa trên lưới trang: 1080 × 1440 (3:4)
 
 ### 9–12s THÂN — Trang 3: Facebook (11–15)
 
 - **11.** Reels: 1080 × 1920 (9:16)
 - **12.** Bài ảnh dọc: 1080 × 1350 (4:5)
 - **13.** Ảnh chia sẻ liên kết: 1200 × 630
-- **14.** Ảnh bìa trang: 851 × 315 (máy tính)
+- **14.** Ảnh bìa trang: 851 × 315, chữ để giữa
 - **15.** Story: 1080 × 1920 (9:16)
 
 ### 12–15s THÂN — Trang 4: YouTube (16–20)
@@ -73,6 +73,11 @@ Comment "AI" hoặc "FILE", tui gửi các sốp tài liệu miễn phí.
 #kichthuoc #canva #thietke #xaykenh #lamcontent
 
 ## Nguồn / kiểm tra
-- [xác nhận] Kích thước theo thông số phổ biến của các nền tảng cuối 2026; nền tảng có thể thay đổi — kiểm tra lại trong trang trợ giúp trước khi đăng.
-- "Ảnh bìa trên lưới trang hiện 3:4": Instagram đổi lưới trang sang khung dọc — [xác nhận] trên app hiện tại.
+- Đã tra lại 08/12/2026 (các bảng kích thước 2026 + trang trợ giúp YouTube):
+  - TikTok video và bài ảnh 1080 × 1920 (9:16); ảnh đại diện khuyên dùng 200 × 200.
+  - Instagram: thước phim, story 1080 × 1920; ảnh dọc 1080 × 1350 (4:5); vuông 1080 × 1080; lưới trang đã đổi sang khung 3:4 → ảnh bìa 1080 × 1440, giữ nội dung chính ở giữa.
+  - Facebook: ảnh liên kết 1200 × 630; ảnh dọc 1080 × 1350; ảnh bìa trang tải lên 851 × 315 (hiển thị ~820 × 312 trên máy tính, ~640 × 360 trên điện thoại → chữ để giữa); Reels, Story 1080 × 1920.
+  - YouTube: ảnh bìa kênh tối thiểu 2560 × 1440 (trang trợ giúp YouTube), vùng an toàn giữa 1546 × 423; thumbnail 1280 × 720; ảnh đại diện 800 × 800.
+- Nguồn: buffer.com (social-media-image-sizes, instagram-grid), kapwing.com (Instagram new grid), contentstudio.io / dashsocial.com (Facebook cover), support.google.com/youtube/answer/12950272, postfa.st / socialrails.com (TikTok).
+- Phần lớn là bảng tổng hợp của bên thứ ba; nền tảng có thể đổi — nhắc người xem kiểm tra lại khi thấy ảnh bị cắt.
 - 20 dòng, 4 trang × 5.
