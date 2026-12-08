@@ -24,6 +24,9 @@ Kế hoạch content cuối năm 11.11 → Tết · Ghét làm content một mì
 Carousel tiệm nhỏ (đã làm): 50 góc quay kênh giấu mặt · 10 dạng kênh giấu mặt cho người hướng nội · 7 dạng kênh cho người lớn tuổi · 7 câu mở đầu không lộ mặt · 10 dạng kênh làm cùng nhân viên · 8 dạng kênh cho người bận rộn · 8 cách tạo dấu ấn kênh không lộ mặt · Kế hoạch content 11.11 → Tết · Chốt lịch kín tiệm mùa Tết · Khách tìm tiệm trên social như Google · 5 lời khuyên sai khi xây kênh tiệm nhỏ · Có nên chạy quảng cáo cho tiệm nhỏ.
 Video 16–27 (đợt E) đã dựng.
 
+## Bàn giao
+- 08/12: gói `xaykenhdi_video_16-36.zip` (21 video 1080×1920, CRF 22, AAC 128k) + caption. Caption Drive: [16–27](https://docs.google.com/document/d/1j8R6ZOnmG0gElFbbsRHh83uGX4o_6C10XSp_dMuYl1U/edit) · [28–36](https://docs.google.com/document/d/1qpIqOVtu9Kj_ncwXlMYakVBi8DqqOIOrgCniYbcZfsk/edit).
+
 ## Clip nguồn
 Up mọi clip vào [0-CLIP-NGUON](https://drive.google.com/drive/folders/1KhNs9QuilvKp8bR-_R-FQbmN7v83sbs9). Clip đã dùng: 16←1.mov, 17←2.mov, 18←3.mov, 19←4.mov, 20←5.mov, 21←6.mov (thư mục 1-nguon riêng); 22–27 ← 1, 2, 3, 4, 0922, phd1.mov (trong 22/1-nguon).
 
