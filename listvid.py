@@ -143,8 +143,9 @@ def run(cfg):
             rows.append((R, m + 20, m + HEAD + j * ROWH))
         PAGES.append((S, m, rows, ph))
     NP = len(PAGES)
-    T_PG = [cfg.get('page_t0', 3.0) + i * cfg.get('page_dur', 2.5) for i in range(NP)]
-    T_O = T_PG[-1] + cfg.get('page_dur', 2.5); T_PG_END = T_O - 0.15
+    PD = cfg.get('page_durs') or [cfg.get('page_dur', 2.5)] * NP
+    T_PG = [cfg.get('page_t0', 3.0) + sum(PD[:i]) for i in range(NP)]
+    T_O = T_PG[-1] + PD[-1]; T_PG_END = T_O - 0.15
     PAGE_ANG = [-0.9, 0.8, -0.7, 0.9, -0.8, 0.7]
     def page_cy(ph):  # có clip: mép dưới trang cố định ~2200 (chừa UI), không lên quá 1180 (mặt)
         if CLIP and cfg.get('page_low'): return 2200 - ph / 2

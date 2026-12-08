@@ -8,8 +8,7 @@ Ngồi bàn buổi tối, đèn bàn, tay cầm điện thoại hoặc gõ máy.
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): NGƯỜI ĐI LÀM
-XÂY KÊNH
+- Dòng lớn (IN HOA): NGƯỜI ĐI LÀM XÂY KÊNH
 - Dòng nhấn (nghiêng): 20 việc trong 15 phút mỗi tối   ← chữ được tô nổi: "15 phút"
 - Dòng phụ: Không cần nghỉ việc, không cần cả ngày
 

@@ -8,8 +8,7 @@ Tay đánh dấu lên lịch hoặc mặt nhìn camera. Quay dọc, ~10 s.
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): LỘ TRÌNH
-INSTAGRAM 2027
+- Dòng lớn (IN HOA): LỘ TRÌNH INSTAGRAM 2027
 - Dòng nhấn (nghiêng): 12 tuần xây trang từ 0   ← chữ được tô nổi: "12 tuần"
 - Dòng phụ: Lưới đẹp, bài được lưu, có người theo dõi
 

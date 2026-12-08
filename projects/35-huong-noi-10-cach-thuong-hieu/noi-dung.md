@@ -8,10 +8,8 @@ Mặt nhìn camera, nói nhỏ nhẹ hoặc chỉ mỉm cười. Quay dọc, ~10
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): NGƯỜI HƯỚNG NỘI
-XÂY KÊNH
-- Dòng nhấn (nghiêng): 10 cách xây thương hiệu
-cá nhân không ồn ào   ← chữ được tô nổi: "không ồn ào"
+- Dòng lớn (IN HOA): NGƯỜI HƯỚNG NỘI XÂY KÊNH
+- Dòng nhấn (nghiêng): 10 cách xây thương hiệu cá nhân không ồn ào   ← chữ được tô nổi: "không ồn ào"
 - Dòng phụ: Không cần nói nhiều, chỉ cần đều
 
 ### 3–6s THÂN — Trang 1: Nội dung (01–05)

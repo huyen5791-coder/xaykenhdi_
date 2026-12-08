@@ -8,8 +8,7 @@ Mặt nhìn camera, tay đặt lên điện thoại rồi úp màn hình xuống
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): NGƯỜI HƯỚNG NỘI
-LÀM KÊNH
+- Dòng lớn (IN HOA): NGƯỜI HƯỚNG NỘI LÀM KÊNH
 - Dòng nhấn (nghiêng): 20 điều KHÔNG nên đăng   ← chữ được tô nổi: "KHÔNG nên đăng"
 - Dòng phụ: Giữ an toàn cho mình và gia đình
 

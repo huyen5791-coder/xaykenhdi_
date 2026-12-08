@@ -8,8 +8,7 @@ Tay đánh dấu lên lịch hoặc mặt nhìn camera. Quay dọc, ~10 s.
 
 ### 0–3s HOOK (hiện đủ ngay từ khung 0)
 
-- Dòng lớn (IN HOA): LỘ TRÌNH
-FANPAGE 2027
+- Dòng lớn (IN HOA): LỘ TRÌNH FANPAGE 2027
 - Dòng nhấn (nghiêng): 12 tuần đăng đúng giai đoạn   ← chữ được tô nổi: "12 tuần"
 - Dòng phụ: Xây nền → tạo đà → ra đơn
 

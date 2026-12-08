@@ -12,17 +12,20 @@ Tay cầm bút ghi lên lịch tuần hoặc mặt nhìn camera. Quay dọc, ~10
 - Dòng nhấn (nghiêng): 3 nền tảng trong 1 tuần   ← chữ được tô nổi: "3 nền tảng"
 - Dòng phụ: TikTok · Facebook · Instagram — copy là dùng
 
-### 3–7,5s THÂN — Trang 1: Lịch 7 ngày (01–07)
+### 3–6,5s THÂN — Trang 1: Lịch thứ 2 đến thứ 4 (01–03)
 
 - **1.** Thứ 2 → TikTok kiến thức · Facebook kể chuyện · Instagram bài nhiều ảnh
 - **2.** Thứ 3 → TikTok mẹo nhanh · Facebook video ngắn · Instagram story hỏi đáp
 - **3.** Thứ 4 → TikTok trả lời bình luận · Facebook hỏi ý kiến · Instagram thước phim
+
+### 6,5–10,5s THÂN — Trang 2: Lịch thứ 5 đến chủ nhật (04–07)
+
 - **4.** Thứ 5 → TikTok hậu trường · Facebook video ngắn · Instagram bài nhiều ảnh
 - **5.** Thứ 6 → TikTok theo trend · Facebook bài nhận tài liệu · Instagram story hậu trường
 - **6.** Thứ 7 → TikTok chuỗi nhiều tập · Facebook phản hồi khách · Instagram thước phim
 - **7.** Chủ nhật → Nghỉ đăng, quay lô cho tuần sau
 
-### 7,5–10,5s THÂN — Trang 2: 5 quy tắc (08–12)
+### 10,5–13,5s THÂN — Trang 3: 5 quy tắc (08–12)
 
 - **8.** 1 video đăng cả 3 nơi bằng file gốc
 - **9.** Giờ đăng: thử 2 khung, giữ khung có view giờ đầu cao hơn
@@ -30,12 +33,12 @@ Tay cầm bút ghi lên lịch tuần hoặc mặt nhìn camera. Quay dọc, ~10
 - **11.** Instagram 2–3 bài nhiều ảnh mỗi tuần
 - **12.** Facebook ưu tiên video ngắn khoảng 12 giây
 
-### 10,5–13s CHỐT
+### 13,5–16s CHỐT
 
 - Câu chốt: Lịch tốt là lịch mình giữ được   ← chữ tô nổi: "giữ được"
 - CTA: Comment "AI" hoặc "FILE", tui gửi các sốp tài liệu miễn phí.
 
-**Tổng thời lượng: ~13 s**
+**Tổng thời lượng: ~16 s**
 
 ## Caption đăng
 
@@ -60,4 +63,4 @@ Comment "AI" hoặc "FILE", tui gửi các sốp tài liệu miễn phí.
 
 ## Nguồn / kiểm tra
 - Quy tắc 4, 5 dựa trên số liệu kênh 09–12/2026 (IG bài nhiều ảnh được lưu nhiều hơn; FB video ~12 s nổi hơn). Không đưa khung giờ cụ thể.
-- 12 dòng: trang 1 có 7 dòng dài (cỡ chữ nhỏ, ở lại ~3 s), trang 2 có 5 dòng.
+- 12 dòng: lịch chia 2 trang (3 + 4 dòng, mỗi dòng 2 hàng chữ), trang 3 có 5 quy tắc.
