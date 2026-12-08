@@ -48,6 +48,20 @@ Thư mục gốc Drive: [xaykenhdi_ - Video](https://drive.google.com/drive/fold
 | 26 | Bị bóp view? 20 lỗi cần kiểm tra | Băng cảnh báo | [mở](https://drive.google.com/drive/folders/1sVUpbe3iPsq6ZSXNd6d9GiPPLy9Gdea5) | [Doc](https://docs.google.com/document/d/15eX0m7uETXWZlcZ8P46qnXnhr3Wn9KsiYrpGdzRtee4/edit) | 19HW-wx91Hm8ZsELQfCqfUDPtaVZf_bIW | 1VrCoA1rT9y849LchUwJ5yA5YXoRJYE-V | ✅ đã dựng, clip 0922.mov (để trong 22/1-nguon); chờ góp ý |
 | 27 | Thuật toán tìm kiếm: 10 chỗ đặt từ khoá | Hồng đất | [mở](https://drive.google.com/drive/folders/1GsaeNP9j_C1hPc5Kw29WjMi-RlXfNRyD) | [Doc](https://docs.google.com/document/d/1wjTNPNbewdeDSleZNcJHdromY26EbLMuCREqCNDmdd4/edit) | 1DiZb0nvXorLSZzezmb1imtIpq8rAS3M4 | 1VEeqfU3gBD2umGsAt3TsSY0kSpM3terp | ✅ đã dựng, clip phd1.mov (để trong 22/1-nguon); chờ góp ý |
 
+### Đợt tháng 12 · chủ kênh chọn 9 ý (08/12) — script + Drive xong
+Clip: up vào `0-CLIP-NGUON`, đặt tên theo số video (vd `28.mov`). Caption đã có trong mỗi Doc.
+| # | Video | Bộ màu | Dài | Thư mục | Kịch bản (Doc) | 2-xuat (id) | Trạng thái |
+|---|---|---|---|---|---|---|---|
+| 28 | Hướng nội làm kênh: 20 điều KHÔNG nên đăng | Tím oải hương | ~17,5 s | [mở](https://drive.google.com/drive/folders/1zxyQZg8I381Rqn00bStHdscnRlz6N6SV) | [Doc](https://docs.google.com/document/d/1k1h81VJP1vNcUEDqesH8yGcuYscCVyvkKoaAtxrvMd8/edit) | 1Zhe3SnxAvOwmlXo4tq3UvKGta4KxXzck | chờ duyệt script + chờ clip |
+| 29 | Làm kênh 2027: 15 điều nên làm khác | Báo cũ đen trắng | ~14,5 s | [mở](https://drive.google.com/drive/folders/1hMcl00b2oprYob7IQv4FKcJZ9LnvktTI) | [Doc](https://docs.google.com/document/d/1p2pmkYb4dAnjnk_5fHTDM7_BkOMofq50VlmrHahF4I0/edit) | 1EUOlL7oa43TFMiqtj_DveDO9cFKTZIhC | chờ duyệt script + chờ clip |
+| 30 | Lộ trình Fanpage 2027: 12 tuần | Cam đào | ~14,5 s | [mở](https://drive.google.com/drive/folders/15eOb38hAbX9p8AeSQisSPKtyAD5kh_r4) | [Doc](https://docs.google.com/document/d/1cCcscEuzNpyVqrWxksvUSdSGIhKWS7XqU1eZdq7Zrtk/edit) | 1yckhkihBrV9kg03elATlWRqwVVItGlcr | chờ duyệt script + chờ clip |
+| 31 | Lộ trình Instagram 2027: 12 tuần | Bạc hà san hô | ~14,5 s | [mở](https://drive.google.com/drive/folders/1szv_dYjE2-nafrcyDoczOzKoFxWFr7xF) | [Doc](https://docs.google.com/document/d/1l651VzPC_YW9k6bo3LNWnebS9ul2ACvSXxpu2ySnnCE/edit) | 1iV_yb09LkuqxgIc-0ExIcf7IVyE9Rbss | chờ duyệt script + chờ clip |
+| 32 | Lộ trình TikTok 2027: 12 tuần | Đêm xanh | ~14,5 s | [mở](https://drive.google.com/drive/folders/1acmTaG8lqL9lCZNv-BI-3fXlzL5Yzg3Q) | [Doc](https://docs.google.com/document/d/1RUMYBPF48V16I0pa3JBp9d7MIInudzNpC3gdWiUzQzc/edit) | 1dq7yoor3IeUL_jEsVtalIG5ToNLncPiW | chờ duyệt script + chờ clip |
+| 33 | Lịch đăng bài 3 nền tảng 2027 | Xanh dương thẻ thư viện | ~13 s | [mở](https://drive.google.com/drive/folders/1-aVIK7AmF-wZ3fQEHqW94Z7dMazpjCjB) | [Doc](https://docs.google.com/document/d/12Af3r-RM_7q5dRTEONIl6rTEVCSsxhdAam8851rlZbw/edit) | 15t-W3nBn_vaD-VdNCqzAOSJrwOzfbKEe | chờ duyệt script + chờ clip |
+| 34 | Kênh giấu mặt 2027: 20 dạng video | Cà phê sữa | ~17,5 s | [mở](https://drive.google.com/drive/folders/1nMwYXgls57g7ErBzvizx84AeZeJCxf9X) | [Doc](https://docs.google.com/document/d/18lqKex2E5evNcI6Vk-W0RXUoavG8dcwMLi1fjdTYa1I/edit) | 1koOk3Fp_h_5k5iKonzh0cWwBSn65nMq5 | chờ duyệt script + chờ clip |
+| 35 | Hướng nội xây kênh: 10 cách thương hiệu cá nhân không ồn ào | Hồng đất | ~11,5 s | [mở](https://drive.google.com/drive/folders/1R-dVBuK8uRd8JE_dhP94bgl61Mly1KrH) | [Doc](https://docs.google.com/document/d/1FqwXmDdcot0YBXQbPvQ4dJcW68ks_gEVmEGqA0YxyLQ/edit) | 1aoDUNf_VfQ9RxBIDPmZ8y3ofKhu4EjoM | chờ duyệt script + chờ clip |
+| 36 | Người đi làm xây kênh: 20 việc trong 15 phút mỗi tối | Kẹo ngọt | ~17,5 s | [mở](https://drive.google.com/drive/folders/1ea8NBEblAb4CN__rW8-9X97bHE28vx7h) | [Doc](https://docs.google.com/document/d/1i2FXhUHSS6q6A1w5eh8DjLSnwfcvFNSNVJOS4IFDlzs/edit) | 1wM1PqFrpX2DPIKD2IbotmwRjmBPk6rzU | chờ duyệt script + chờ clip |
+
 ## Đang chờ quay
 - Edit video cực nhanh bằng AI (~60 s, 5 bước, CTA "PHẦN 2") — kịch bản trong Project "Edit video" trên claude.ai.
 - Bài viết dùng AI đọc là nhận ra (bản thay thế, cùng cấu trúc).
@@ -155,7 +169,7 @@ Quy tắc: số mục ≥ 10 (ưu tiên 20–50); chỉ giữ các từ tiếng 
 ⭐ E3: phông Việt hoá là nhu cầu riêng người Việt.
 ⭐ E5: đúng người hướng nội, có lịch 30 ngày làm theo.
 
-### PLAN VIDEO 30 NGÀY · 4/12/2026 – 2/1/2027 (bản 2, chốt cơ cấu 04/12)
+### PLAN VIDEO 30 NGÀY · 4/12/2026 – 2/1/2027 (bản 2, chốt cơ cấu 04/12) — chủ kênh đã chọn 9 ý (#28–36, xem "Đang làm"); các ý còn lại để dành
 **Cơ cấu mỗi tuần: 2 ý MỚI · 3 ý VIRAL (làm lại bài đã nổi theo số liệu `phan-tich/2026-12-04-fb-ig.md`) · 2 ý TREND.** Noel chỉ 1 bài/tháng. Mặc định 12 s, danh sách dài kéo thời lượng cho kịp đọc. Chỉ làm video.
 Clip: up vào `0-CLIP-NGUON`, tên theo ngày (vd `4-12.mov`). Script viết theo tuần.
 | # | Ngày | Nhóm | Hook (0–3 s) | Số mục | Thời lượng | Cơ sở |
