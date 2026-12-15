@@ -73,7 +73,28 @@ Clip lấy từ thư mục chủ kênh gửi 08/12 (folder 1l07fh3KA5_VwcR89kPlW
 - Bài viết dùng AI đọc là nhận ra (bản thay thế, cùng cấu trúc).
 
 ## Ý tưởng chờ duyệt
-### Đợt 15/12 — 16 ý cho 16 clip mới (1112_V01–V15 + 1206(9)) · cơ cấu tuần 2 MỚI / 3 VIRAL / 2 TREND · chỉ note, chưa tạo Doc
+### Đợt 15/12 (b) — bám 3 trục chủ kênh chốt: 100 ý tưởng content các ngành (N) · kể chuyện (K) · hướng nội xây kênh (H) · chỉ note, chưa tạo Doc
+Không trùng #21, #35, #36 (hướng nội), #38, #39 (kể chuyện), bài đã đăng "Khung kể chuyện 5 câu", "50 góc quay cho người hướng nội".
+| Ý | Trục | Hook | Số mục | Dài |
+|---|---|---|---|---|
+| N1 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho SHOP QUẦN ÁO — đăng cả năm không cạn | 100 | ~40 s (10 trang × 10) |
+| N2 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho SPA, THẨM MỸ — không cần lộ mặt khách | 100 | ~40 s (10 trang × 10) |
+| N3 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho QUÁN CÀ PHÊ, ĐỒ UỐNG | 100 | ~40 s (10 trang × 10) |
+| N4 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho TIỆM BÁNH, ĐỒ ĂN ONLINE | 100 | ~40 s (10 trang × 10) |
+| N5 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho TIỆM NAIL, TÓC | 100 | ~40 s (10 trang × 10) |
+| N6 | 100 ý tưởng ngành | 100 Ý TƯỞNG CONTENT cho GIA SƯ, LỚP HỌC, TRUNG TÂM | 100 | ~40 s (10 trang × 10) |
+| K1 | Kể chuyện | KỂ CHUYỆN BÁN HÀNG: 30 câu chuyển từ chuyện sang chốt đơn không lộ liễu | 30 | ~20 s |
+| K2 | Kể chuyện | 20 CHUYỆN NHỎ HẰNG NGÀY biến thành video kể chuyện — không cần biến cố lớn | 20 | ~17 s |
+| K3 | Kể chuyện | KỂ CHUYỆN KHÔNG LỘ MẶT: 20 cách kể bằng tay, đồ vật, chữ trên màn hình | 20 | ~17 s |
+| K4 | Kể chuyện | 30 CÂU KẾT kể chuyện khiến người xem bấm lưu | 30 | ~20 s |
+| K5 | Kể chuyện | 15 LỖI KỂ CHUYỆN làm người xem lướt qua ngay giây thứ 3 | 15 | ~12 s |
+| H1 | Hướng nội | NGƯỜI HƯỚNG NỘI: 30 ý tưởng video không cần nói một câu nào | 30 | ~20 s |
+| H2 | Hướng nội | HƯỚNG NỘI sợ người quen thấy? 15 cách xây kênh mà không ngại | 15 | ~12 s |
+| H3 | Hướng nội | NGƯỜI HƯỚNG NỘI trả lời bình luận: 20 mẫu câu copy dùng ngay | 20 | ~17 s |
+| H4 | Hướng nội | HƯỚNG NỘI LÀM LIVESTREAM: 15 cách live không run, không cần nói nhiều | 15 | ~12 s |
+| H5 | Hướng nội | NGƯỜI HƯỚNG NỘI quay video lần đầu: 20 bước từ sợ máy quay đến bấm đăng | 20 | ~17 s |
+
+### Đợt 15/12 — ❌ chủ kênh không chọn (lệch trục) · 16 ý cho 16 clip mới (1112_V01–V15 + 1206(9)) · cơ cấu tuần 2 MỚI / 3 VIRAL / 2 TREND · chỉ note, chưa tạo Doc
 Số liệu "Cơ sở" lấy từ `phan-tich/2026-12-04-fb-ig.md`. Dài ước tính theo số dòng (≥ 0,4 s/dòng).
 | Ý | Ngày | Loại | Hook | Số mục | Dài | Cơ sở |
 |---|---|---|---|---|---|---|
