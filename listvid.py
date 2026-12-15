@@ -213,10 +213,11 @@ def run(cfg):
 
     CF = {}
     CLIPDUR = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', SRC], capture_output=True, text=True).stdout or 99) if CLIP else 99
+    LOOP = CLIP and DUR > CLIPDUR + 1  # video dài hơn clip: lặp clip thay vì đứng hình
     def with_bg(t):
         if BG is not None: im = BG.copy()
         else:
-            k = round(min(t, CLIPDUR - 0.25), 2)
+            k = round(min(t % CLIPDUR if LOOP else t, CLIPDUR - 0.25), 2)
             if k not in CF:
                 raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(k), '-i', SRC, '-frames:v', '1', '-vf', 'scale=1440:2560', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-'], capture_output=True).stdout
                 CF[k] = Image.frombytes('RGBA', (W, H), raw)
@@ -248,9 +249,10 @@ def run(cfg):
         cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', WAV, '-map', '0:v', '-map', '1:a'] + enc
         get = with_bg
     else:
-        aud = ('[0:a]aresample=48000,volume=0.75,apad[a0];[1:a]volume=1.0[a1];[a1][a0]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'
+        aud = (f'[0:a]atrim=0:{CLIPDUR:.2f},aresample=48000,volume=0.75,apad[a0]'
+               ';[1:a]volume=1.0[a1];[a1][a0]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'
                if has_audio(SRC) else '[1:a]anull[a]')
-        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', SRC, '-i', WAV, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+        cmd = ['ffmpeg', '-v', 'error', '-y'] + (['-stream_loop', '-1'] if LOOP else []) + ['-i', SRC, '-i', WAV, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                '-filter_complex',
                '[0:v]scale=1440:2560:force_original_aspect_ratio=increase,crop=1440:2560,setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=30,format=yuv420p[b];'
                '[b][2:v]overlay=0:0:format=auto:eof_action=pass,format=yuv420p[v];' + aud,

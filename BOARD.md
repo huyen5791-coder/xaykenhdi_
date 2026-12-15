@@ -67,13 +67,31 @@ Clip lấy từ thư mục chủ kênh gửi 08/12 (folder 1l07fh3KA5_VwcR89kPlW
 | 37 | Kích thước chuẩn mọi nền tảng (20 kích thước, đã tra lại 08/12) | Băng cảnh báo | ~17,5 s | [mở](https://drive.google.com/drive/folders/18qrslqN1GPM599Pzt9nTlFlc6u3nlVEc) | [Doc](https://docs.google.com/document/d/19aITAE9etC_cQQGi1Yg7S1toS37vRlv_9H5P0hdZFtc/edit) | 1WOWGxmtwzpGjnqJIqS05NBnUYfPX6wyW | chờ duyệt script + chờ clip |
 | 38 | 50 câu mở đầu kể chuyện | Cà phê sữa | ~25,5 s | [mở](https://drive.google.com/drive/folders/1EZHc2ryv08fLlfNY4oM2VI-RqG-4aAqP) | [Doc](https://docs.google.com/document/d/19rgAlmzbG2guYxWhuHxNCd3CpSdtqfpVuwNSCNYkjuE/edit) | 1b_oVTso1hEzqHSBAOpp2X9skdoMchDpB | chờ duyệt script + chờ clip |
 | 39 | 20 công thức kể chuyện dễ làm, dễ lan toả | Đêm xanh | ~17,7 s | [mở](https://drive.google.com/drive/folders/1yrEDy2oCdIDxeipJsxOhOibLe8T0v4NM) | [Doc](https://docs.google.com/document/d/1fMtcY6DQEsELSE2H-8pvBISte6uVWB4c1polpXtKqKE/edit) | 18sJMkxk3bAaTv1ow9aWOeKnApB2tBYjg | chờ duyệt script + chờ clip |
+### Đợt 15/12 · chủ kênh duyệt 14 ý (bỏ H3, K4) — dựng thẳng, không tạo Doc/thư mục Drive (chủ kênh dặn 15/12)
+Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/dot1512.py`. Video dài hơn clip 12 s thì clip lặp lại (listvid tự lặp). Clip còn dư: 1112_V15.mov, 1206(9).mov.
+| # | Video | Bộ màu | Dài | Clip | Trạng thái |
+|---|---|---|---|---|---|
+| 40 | 100 Ý TƯỞNG CONTENT SHOP QUẦN ÁO: đăng cả năm không cạn ý | Ổ cherry | ~45,5 s | 1112_V01.mov | ✅ đã dựng; chờ góp ý |
+| 41 | KỂ CHUYỆN BÁN HÀNG: 30 câu chuyển từ chuyện sang chốt đơn không lộ liễu | Ngọc lam | ~17,5 s | 1112_V02.mov | ✅ đã dựng; chờ góp ý |
+| 42 | NGƯỜI HƯỚNG NỘI: 30 ý tưởng video không cần nói một câu | Xám xanh cam | ~17,5 s | 1112_V03.mov | ✅ đã dựng; chờ góp ý |
+| 43 | 100 Ý TƯỞNG CONTENT SPA, THẨM MỸ: không cần lộ mặt khách | Hồng phấn | ~45,5 s | 1112_V04.mov | ✅ đã dựng; chờ góp ý |
+| 44 | 20 CHUYỆN NHỎ HẰNG NGÀY: biến thành video kể chuyện | Xanh lá rừng | ~13,5 s | 1112_V05.mov | ✅ đã dựng; chờ góp ý |
+| 45 | HƯỚNG NỘI SỢ NGƯỜI QUEN THẤY?: 15 cách xây kênh mà không ngại | Xanh dương nhạt | ~14,5 s | 1112_V06.mov | ✅ đã dựng; chờ góp ý |
+| 46 | 100 Ý TƯỞNG CONTENT QUÁN CÀ PHÊ: đăng cả năm không cạn ý | Cà phê đậm | ~45,5 s | 1112_V07.mov | ✅ đã dựng; chờ góp ý |
+| 47 | KỂ CHUYỆN KHÔNG LỘ MẶT: 20 cách kể bằng tay, đồ vật, chữ trên màn hình | Đen trắng vàng | ~13,5 s | 1112_V08.mov | ✅ đã dựng; chờ góp ý |
+| 48 | HƯỚNG NỘI LÀM LIVESTREAM: 15 cách live không run, không cần nói nhiều | Cam hoàng hôn | ~14,5 s | 1112_V09.mov | ✅ đã dựng; chờ góp ý |
+| 49 | 100 Ý TƯỞNG CONTENT TIỆM BÁNH, ĐỒ ĂN: đăng cả năm không cạn ý | Vàng bơ | ~45,5 s | 1112_V10.mov | ✅ đã dựng; chờ góp ý |
+| 50 | 15 LỖI KỂ CHUYỆN: người xem lướt qua ngay giây thứ 3 | Xám đỏ cảnh báo | ~14,5 s | 1112_V11.mov | ✅ đã dựng; chờ góp ý |
+| 51 | NGƯỜI HƯỚNG NỘI QUAY VIDEO LẦN ĐẦU: 20 bước từ sợ máy quay đến bấm đăng | Bạc hà hồng | ~17,5 s | 1112_V12.mov | ✅ đã dựng; chờ góp ý |
+| 52 | 100 Ý TƯỞNG CONTENT TIỆM NAIL, TÓC: đăng cả năm không cạn ý | Tím mận | ~45,5 s | 1112_V13.mov | ✅ đã dựng; chờ góp ý |
+| 53 | 100 Ý TƯỞNG CONTENT GIA SƯ, LỚP HỌC: đăng cả năm không cạn ý | Xanh bảng lớp | ~45,5 s | 1112_V14.mov | ✅ đã dựng; chờ góp ý |
 
 ## Đang chờ quay
 - Edit video cực nhanh bằng AI (~60 s, 5 bước, CTA "PHẦN 2") — kịch bản trong Project "Edit video" trên claude.ai.
 - Bài viết dùng AI đọc là nhận ra (bản thay thế, cùng cấu trúc).
 
 ## Ý tưởng chờ duyệt
-### Đợt 15/12 (b) — bám 3 trục chủ kênh chốt: 100 ý tưởng content các ngành (N) · kể chuyện (K) · hướng nội xây kênh (H) · chỉ note, chưa tạo Doc
+### Đợt 15/12 (b) — ✅ duyệt 14 ý (bỏ H3, K4) → #40–53 · bám 3 trục chủ kênh chốt: 100 ý tưởng content các ngành (N) · kể chuyện (K) · hướng nội xây kênh (H) · chỉ note, chưa tạo Doc
 Không trùng #21, #35, #36 (hướng nội), #38, #39 (kể chuyện), bài đã đăng "Khung kể chuyện 5 câu", "50 góc quay cho người hướng nội".
 | Ý | Trục | Hook | Số mục | Dài |
 |---|---|---|---|---|
