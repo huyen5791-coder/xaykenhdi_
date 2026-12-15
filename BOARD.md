@@ -73,6 +73,27 @@ Clip lấy từ thư mục chủ kênh gửi 08/12 (folder 1l07fh3KA5_VwcR89kPlW
 - Bài viết dùng AI đọc là nhận ra (bản thay thế, cùng cấu trúc).
 
 ## Ý tưởng chờ duyệt
+### Đợt 15/12 — 16 ý cho 16 clip mới (1112_V01–V15 + 1206(9)) · cơ cấu tuần 2 MỚI / 3 VIRAL / 2 TREND · chỉ note, chưa tạo Doc
+Số liệu "Cơ sở" lấy từ `phan-tich/2026-12-04-fb-ig.md`. Dài ước tính theo số dòng (≥ 0,4 s/dòng).
+| Ý | Ngày | Loại | Hook | Số mục | Dài | Cơ sở |
+|---|---|---|---|---|---|---|
+| Q1 | 16/12 | VIRAL | LƯỚT 1 TIẾNG KHÔNG NHỚ GÌ? 15 cách biến giờ lướt thành giờ học làm content | 15 | ~12 s | 29/10 "tối con ngủ, 5 phút điện thoại" — FB 33k |
+| Q2 | 17/12 | MỚI | PHỤ ĐỀ: 15 quy tắc để người tắt tiếng vẫn xem hết video | 15 | ~12 s | phần lớn view từ người lạ lướt nhanh → giữ người xem |
+| Q3 | 18/12 | VIRAL | EDIT VIDEO NHÌN XỊN bằng điện thoại: 20 mẹo không cần app trả phí | 20 | ~17 s | 24/11 edit video xịn — FB 47k |
+| Q4 | 19/12 | TREND | TỔNG KẾT KÊNH 2026: 20 câu hỏi tự chấm trong 30 phút | 20 | ~17 s | mùa tổng kết cuối năm |
+| Q5 | 20/12 | VIRAL | GIỜ ĐĂNG: 10 cách tìm giờ đăng riêng cho kênh — không chép giờ người khác (làm lại từ 02/11) | 10 | ~12 s | 02/11 giờ đăng — FB 55k |
+| Q6 | 21/12 | TREND | 20 Ý TƯỞNG VIDEO NOEL quay bằng điện thoại trong 1 buổi | 20 | ~17 s | Noel 25/12 — bài Noel duy nhất của tháng |
+| Q7 | 22/12 | MỚI | 20 MẪU CANVA dùng lại cả năm — làm 1 lần, đăng 52 tuần | 20 | ~17 s | giảm việc cho người làm kênh một mình |
+| Q8 | 23/12 | VIRAL | 30 CÂU LỆNH AI viết kịch bản video ngắn — copy dán là chạy | 30 | ~20 s | 10/11 trợ lý AI — 18k, 103 bình luận + 31/10 — 152 bình luận |
+| Q9 | 24/12 | MỚI | 15 LOẠI VIDEO nên ẩn trước năm mới — dọn trang cho người lạ ghé thăm | 15 | ~12 s | 90–96% view FB từ người lạ → trang phải gọn |
+| Q10 | 25/12 | VIRAL | 20 CÂU GIỚI THIỆU BẢN THÂN cho video ghim đầu năm — copy dùng ngay | 20 | ~17 s | 10/10 giới thiệu bản thân — FB 15k |
+| Q11 | 26/12 | TREND | ĐẾM NGƯỢC 2027: 10 video ngắn đăng trong tuần cuối năm | 10 | ~12 s | đếm ngược năm mới |
+| Q12 | 27/12 | VIRAL | 2 GIỜ ĐẦU SAU KHI ĐĂNG: 10 con số cần xem để biết video có được đẩy tiếp | 10 | ~12 s | 15/09 IG dấu hiệu 2–4 giờ đầu — 95 lưu |
+| Q13 | 28/12 | MỚI | TRỤ NỘI DUNG 2027: 12 câu hỏi để chọn đúng 3 trụ cho kênh | 12 | ~12 s | nối tiếp lộ trình 2027 (#29–33) |
+| Q14 | 29/12 | TREND | 30 MỤC TIÊU NHỎ cho kênh 2027 — đo được, không cần đếm người theo dõi | 30 | ~20 s | mùa đặt mục tiêu năm mới |
+| Q15 | 30/12 | VIRAL | NGƯỜI XEM ĐÃ NGÁN CONTENT AI? 10 cách dùng AI mà bài vẫn có hồn | 10 | ~12 s | 21/09 IG AI fatigue — 15k xem, 37 theo dõi [xác nhận nguồn số trong bài cũ] |
+| Q16 | 31/12 | MỚI | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm 2027 — xong trong tuần đầu tháng 1 | 10 | ~12 s | đăng đêm giao thừa, dùng được cả tháng 1 |
+
 ### Đợt 12/11 — khuôn Bản đồ 3D (`style/map-3d.md`)
 | # | Hook (0–3 s) | Khuôn | Trụ | Bản đồ / công trình | Cần quay gì |
 |---|---|---|---|---|---|
