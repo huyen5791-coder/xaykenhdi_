@@ -1,0 +1,268 @@
+{
+ "slug": "05-an-danh",
+ "style": "A",
+ "bg": "923",
+ "cover": {
+  "lead": "sợ sếp, đồng nghiệp biết?",
+  "w1": "kênh",
+  "w2": "ẩn danh",
+  "cards": [
+   [
+    "dân văn phòng",
+    "chị làm kế toán, ",
+    "ngại",
+    " lắm"
+   ],
+   [
+    "người mới",
+    "có cách nào không lộ mặt?",
+    "",
+    ""
+   ]
+  ],
+  "pill": "không lộ mặt, không lộ tên",
+  "lines": [
+   [
+    "8 kiểu kênh",
+    "w"
+   ],
+   [
+    "ẩn danh",
+    "k"
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Có làm được không",
+   "title": "Giấu mặt vẫn <m>phát triển đều</m>",
+   "items": [
+    [
+     "Câu trả lời là có",
+     "Nhiều kênh giấu mặt phát triển đều hơn kênh lộ mặt, vì người làm không bị áp lực xuất hiện mỗi ngày."
+    ],
+    [
+     "Phải bù bằng 2 thứ",
+     "Nội dung thật hữu ích và dấu ấn riêng thật rõ."
+    ],
+    [
+     "Dấu ấn riêng",
+     "1 màu chủ đạo cho chữ và khung hình, dùng nhất quán. 1 món đồ đặc trưng xuất hiện ở mọi video."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "tạp dề cùng 1 màu trong mọi cảnh bếp"
+    ],
+    [
+     "Nails",
+     "bảng màu sơn treo tường làm nền cố định"
+    ],
+    [
+     "Tiệm tóc",
+     "chiếc lược gỗ luôn có trong khung"
+    ],
+    [
+     "Mỹ phẩm",
+     "khay đá trắng để đặt sản phẩm"
+    ],
+    [
+     "Vlog",
+     "ly sứ quen thuộc và cuốn sổ nâu"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Lúc mới làm, lập tài khoản riêng, không đồng bộ danh bạ."
+   ],
+   "ind_title": "Dấu ấn riêng theo ngành"
+  },
+  {
+   "kicker": "Kiểu 1 – 2",
+   "title": "<m>Chữ</m> và <m>màn hình</m>",
+   "items": [
+    [
+     "Video chữ trên cảnh quay",
+     "Chữ là nội dung chính, cảnh chỉ làm nền. Hợp mẹo, kiến thức, câu nói truyền cảm hứng."
+    ],
+    [
+     "Quay màn hình hướng dẫn",
+     "Cách dùng ứng dụng, làm bảng tính, viết câu lệnh AI. Người xem lưu lại để làm theo."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "chữ trên cảnh bếp: 5 món nên gọi lần đầu"
+    ],
+    [
+     "Nails",
+     "chữ trên cảnh tay sơn: 3 cách giữ móng bền"
+    ],
+    [
+     "Tiệm tóc",
+     "chữ: chọn kiểu tóc theo dáng mặt"
+    ],
+    [
+     "Mỹ phẩm",
+     "quay màn hình: tra thành phần sản phẩm"
+    ],
+    [
+     "Vlog",
+     "quay màn hình: bảng chi tiêu tháng dân văn phòng"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Chữ hiện theo nhịp: mỗi dòng cách nhau chưa tới nửa giây và ở lại trên màn hình."
+   ]
+  },
+  {
+   "kicker": "Kiểu 3 – 4",
+   "title": "<m>Trước – sau</m> và danh sách",
+   "items": [
+    [
+     "Trước và sau",
+     "Góc nhà, bài viết, ảnh sản phẩm trước và sau khi sửa. Không cần lời, kết quả tự nói."
+    ],
+    [
+     "Danh sách",
+     "10 ứng dụng, 20 ý tưởng, 50 góc quay. Dễ làm, dễ lưu, dễ chia sẻ."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "10 quán cơm trưa quanh văn phòng (ví dụ)"
+    ],
+    [
+     "Nails",
+     "trước và sau sửa móng gãy"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau tỉa mái"
+    ],
+    [
+     "Mỹ phẩm",
+     "20 món skincare giá dễ chịu"
+    ],
+    [
+     "Vlog",
+     "trước và sau dọn bàn làm việc"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Danh sách dài mà không có ví dụ, người xem lưu xong không biết dùng."
+   ]
+  },
+  {
+   "kicker": "Kiểu 5 – 6",
+   "title": "<m>Hậu trường</m> và trả lời bình luận",
+   "items": [
+    [
+     "Hậu trường bằng tay và đồ vật",
+     "Một ngày làm việc, quy trình đóng hàng, kế hoạch tuần. Người xem thấy con người bạn qua thói quen."
+    ],
+    [
+     "Trả lời bình luận bằng chữ",
+     "Chụp bình luận, trả lời bằng chữ trên cảnh quay. Người xem muốn bình luận để được trả lời."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "hậu trường chuẩn bị nguyên liệu buổi sáng"
+    ],
+    [
+     "Nails",
+     "trả lời: 'móng ngắn đắp được không?'"
+    ],
+    [
+     "Tiệm tóc",
+     "hậu trường pha thuốc nhuộm"
+    ],
+    [
+     "Mỹ phẩm",
+     "trả lời: 'da dầu dùng được không?'"
+    ],
+    [
+     "Vlog",
+     "hậu trường lên kế hoạch tuần trong sổ"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Che tên, ảnh đại diện người bình luận khi chụp màn hình."
+   ]
+  },
+  {
+   "kicker": "Kiểu 7 – 8",
+   "title": "So sánh A – B và <m>giọng nói</m>",
+   "items": [
+    [
+     "So sánh A và B",
+     "Hai câu mở đầu, hai cách bày sản phẩm, hai lời kêu gọi. Cho người xem đoán trước rồi hé lộ."
+    ],
+    [
+     "Giọng nói trên cảnh quay",
+     "Ngại mặt nhưng không ngại giọng thì đây là cách tạo kết nối mạnh nhất. Giọng giúp người xem nhớ bạn gần như ngang khuôn mặt."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "đoán: đĩa nào bán chạy hơn?"
+    ],
+    [
+     "Nails",
+     "A hay B: móng nude hay móng thạch?"
+    ],
+    [
+     "Tiệm tóc",
+     "giọng đọc: 1 lỗi hay gặp khi tự nhuộm tóc"
+    ],
+    [
+     "Mỹ phẩm",
+     "A hay B: 2 cách thoa kem chống nắng"
+    ],
+    [
+     "Vlog",
+     "giọng đọc trên cảnh đi bộ buổi sáng"
+    ]
+   ],
+   "tip": [
+    "GIỮ ẨN DANH",
+    "Không quay biển hiệu, đồng phục công ty, màn hình có tên thật."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Giữ kênh <m>ẩn danh</m>",
+  "check": [
+   "Tài khoản riêng, không đồng bộ danh bạ",
+   "Tên kênh không chứa tên thật",
+   "Không quay biển hiệu, đồng phục, giấy tờ",
+   "Che tên người bình luận",
+   "1 màu chủ đạo + 1 món đồ đặc trưng",
+   "Chọn 2 trong 8 kiểu, làm đều 1 tháng"
+  ],
+  "task": "Chọn 1 màu chủ đạo và 1 món đồ đặc trưng cho kênh, ghi ra giấy hôm nay.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "923",
+  "cx": 1012,
+  "flip": 0,
+  "sticker": "me5",
+  "side": "R",
+  "palette": "cream",
+  "icons": [
+   "f:disguised-face",
+   "f:locked",
+   "f:sunglasses"
+  ]
+ }
+}

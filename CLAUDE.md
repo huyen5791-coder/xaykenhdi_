@@ -17,6 +17,7 @@ y-tuong ─> [chủ kênh chọn ý] ─> noi-dung-video ─> [chủ kênh sửa
 ## Tài liệu
 - `style/content-style.md` — giọng văn, khuôn chủ đề, format mốc giây, CTA.
 - `style/edit-style.md` — brand, chất liệu, chuyển động, quy tắc dựng bắt buộc.
+- `style/carousel-style.md` — style carousel Instagram 1080×1350 + điều số liệu Fanpage cho thấy.
 - `BAN-GIAO.md` — ghi chú bàn giao gốc (15 video đầu). Trang bàn giao: https://claude.ai/artifact/C3Q8SveEL6rh6WJNpBxVWd
 - `BOARD.md` — danh sách video đã làm / đang làm / ý tưởng chờ duyệt.
 
@@ -25,4 +26,6 @@ y-tuong ─> [chủ kênh chọn ý] ─> noi-dung-video ─> [chủ kênh sửa
 - Không tự thêm CTA; đề xuất thì ghi "(đề xuất, chờ duyệt)".
 - Không logo nền tảng thật, không nhân vật có bản quyền.
 - Không đưa tên model AI vào file, commit hay video.
+- Chủ kênh bảo xuất gì thì chỉ xuất đúng thứ đó (ví dụ chỉ caption), không đóng gói lại ảnh, video hay file khác.
+- Chỉ commit / push khi chủ kênh yêu cầu.
 - Media (clip, mp4, wav, frames, `r3d/out`, `icons/png`, `mont/`, `node_modules/`) không commit.

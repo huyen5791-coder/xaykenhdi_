@@ -1,0 +1,245 @@
+{
+ "slug": "08-tong-hop",
+ "style": "B",
+ "bg": "324",
+ "cover": {
+  "lead": "không biết đăng gì?",
+  "tiles": "tổng hợp",
+  "big": "7 dạng bài,<br>35 ý điền sẵn",
+  "note": "hôm nay<br>đăng dạng nào?"
+ },
+ "slides": [
+  {
+   "kicker": "Dạng 1 – 2",
+   "title": "<m>Hướng dẫn</m> và <m>danh sách</m>",
+   "items": [
+    [
+     "Hướng dẫn từng bước",
+     "Giải quyết 1 việc cụ thể trong 3 – 5 bước. Dạng được lưu nhiều nhất."
+    ],
+    [
+     "Danh sách, tổng hợp",
+     "10 mẫu, 20 ý, 50 góc quay. Dễ làm, dễ lưu, dễ chia sẻ."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "cách cuốn gỏi không rách · 10 món trưa dễ ăn"
+    ],
+    [
+     "Nails",
+     "3 bước chăm móng sau khi tháo gel · 20 mẫu móng Tết"
+    ],
+    [
+     "Tiệm tóc",
+     "sấy phồng chân tóc · 10 kiểu buộc tóc 1 phút"
+    ],
+    [
+     "Mỹ phẩm",
+     "thứ tự skincare buổi tối · 5 món cho da dầu"
+    ],
+    [
+     "Vlog",
+     "lên kế hoạch tuần trong sổ · 10 app dùng mỗi ngày"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Mỗi bài hướng dẫn chỉ giải 1 việc. Nhiều việc thì tách thành nhiều bài."
+   ]
+  },
+  {
+   "kicker": "Dạng 3 – 4",
+   "title": "<m>Trước – sau</m> và <m>chuyện thật</m>",
+   "items": [
+    [
+     "Trước và sau",
+     "Cùng góc máy, cùng ánh sáng. Kết quả tự nói."
+    ],
+    [
+     "Chuyện thật",
+     "Kể 1 lần sai, 1 khách đặc biệt, 1 bài học. Người xem nhớ chuyện lâu hơn nhớ mẹo."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "bàn tiệc trước và sau dọn · mẻ nước dùng đầu tiên bị hỏng"
+    ],
+    [
+     "Nails",
+     "móng trước và sau sửa · vị khách nhiều năm chỉ chọn 1 màu"
+    ],
+    [
+     "Tiệm tóc",
+     "tóc tẩy trước và sau · ca tóc khó nhất tháng"
+    ],
+    [
+     "Mỹ phẩm",
+     "da tay trước và sau 1 lớp kem · lần nhập nhầm lô hàng"
+    ],
+    [
+     "Vlog",
+     "phòng trước và sau dọn · tuần mình bỏ cuộc giữa chừng"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Chuyện thật phải thật. Không bịa khách, không bịa số."
+   ]
+  },
+  {
+   "kicker": "Dạng 5 – 6",
+   "title": "<m>Hỏi đáp</m> và <m>hậu trường</m>",
+   "items": [
+    [
+     "Hỏi đáp",
+     "Lấy câu khách hỏi thật, trả lời ngắn và rõ. Mỗi câu 1 bài."
+    ],
+    [
+     "Hậu trường",
+     "Chuẩn bị, đóng gói, mở tiệm. Người xem thấy sản phẩm được làm ra thế nào."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'có giao hàng không?' · sáng sớm ở bếp"
+    ],
+    [
+     "Nails",
+     "'móng yếu làm gel được không?' · pha màu theo yêu cầu"
+    ],
+    [
+     "Tiệm tóc",
+     "'uốn có hư tóc không?' · pha thuốc nhuộm"
+    ],
+    [
+     "Mỹ phẩm",
+     "'bầu dùng được không?' · đóng 1 đơn quà"
+    ],
+    [
+     "Vlog",
+     "'quay bằng máy gì?' · dựng góc làm việc"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Tạo ghi chú 'Câu khách hỏi'. Cuối tuần đó là danh sách ý tưởng."
+   ]
+  },
+  {
+   "kicker": "Dạng 7",
+   "title": "<m>Bán hàng</m> không gây ngán",
+   "items": [
+    [
+     "Giới thiệu qua vấn đề",
+     "Mở bằng nỗi lo của khách, sản phẩm là cách giải quyết."
+    ],
+    [
+     "Bằng chứng thật",
+     "Đánh giá thật của khách (xin phép), trước và sau thật."
+    ],
+    [
+     "Tỉ lệ vừa phải",
+     "1 bài bán hàng trong 7 bài, xen giữa các bài hữu ích."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Trưa nay ăn gì?' → combo trưa có sẵn canh"
+    ],
+    [
+     "Nails",
+     "'Móng hay gãy?' → gói đắp móng cứng cáp"
+    ],
+    [
+     "Tiệm tóc",
+     "'Tóc xơ sau Tết?' → gói phục hồi"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Da dầu ngại bết?' → kem chống nắng thấm nhanh"
+    ],
+    [
+     "Vlog",
+     "đồ mình dùng mỗi ngày (ghi rõ nếu có hoa hồng)"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Bài nào cũng bán. Người xem lướt qua trước khi đọc tới giá."
+   ]
+  },
+  {
+   "kicker": "Xoay vòng",
+   "title": "Bảng <m>7 ngày</m>",
+   "items": [
+    [
+     "Mỗi ngày 1 dạng",
+     "Thứ 2 hướng dẫn · thứ 3 danh sách · thứ 4 trước và sau · thứ 5 chuyện thật · thứ 6 hỏi đáp · thứ 7 hậu trường · Chủ nhật bán hàng nhẹ."
+    ],
+    [
+     "Không bao giờ bí",
+     "Hỏi 'hôm nay đăng dạng nào?' rồi điền nội dung vào."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "hậu trường bếp, trước và sau món"
+    ],
+    [
+     "Nails",
+     "trước và sau, danh sách mẫu"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau, hỏi đáp"
+    ],
+    [
+     "Mỹ phẩm",
+     "hướng dẫn, hỏi đáp"
+    ],
+    [
+     "Vlog",
+     "chuyện thật, danh sách"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Dạng nào được lưu nhiều nhất thì tuần sau làm thêm 1 bài."
+   ],
+   "ind_title": "Dạng hợp nhất với từng ngành"
+  }
+ ],
+ "final": {
+  "title": "<m>7 dạng</m> xoay vòng",
+  "check": [
+   "Hướng dẫn",
+   "Danh sách, tổng hợp",
+   "Trước và sau",
+   "Chuyện thật",
+   "Hỏi đáp",
+   "Hậu trường",
+   "Bán hàng (1 trong 7 bài)"
+  ],
+  "task": "Mở lịch tuần sau, ghi tên dạng bài vào từng ngày trước khi nghĩ nội dung.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "324",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me7",
+  "side": "L",
+  "palette": "pink",
+  "icons": [
+   "f:books",
+   "f:bookmark-tabs",
+   "f:card-index-dividers"
+  ]
+ }
+}

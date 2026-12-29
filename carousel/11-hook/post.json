@@ -1,0 +1,244 @@
+{
+ "slug": "11-hook",
+ "style": "B",
+ "bg": "480",
+ "cover": {
+  "lead": "bí câu mở đầu?",
+  "tiles": "hook",
+  "big": "10 mẫu<br>câu mở đầu<br>điền sẵn",
+  "note": "đọc to 1 hơi<br>là được"
+ },
+ "slides": [
+  {
+   "kicker": "Nhóm 1 · Nỗi lo",
+   "title": "Nói trúng <m>nỗi lo</m>",
+   "items": [
+    [
+     "'[Vấn đề] mãi không hết? Thử cách này.'",
+     "Gọi đúng điều khách đang khó chịu."
+    ],
+    [
+     "'Đừng [làm X] nếu chưa biết điều này.'",
+     "Chặn người xem trước một quyết định."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Gọi món mãi không ngon? Thử cách này.'"
+    ],
+    [
+     "Nails",
+     "'Đừng đắp gel nếu móng đang yếu.'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Tóc xơ mãi không hết? Thử cách này.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Đừng mua kem chống nắng nếu chưa biết loại da.'"
+    ],
+    [
+     "Vlog",
+     "'Đừng mua sổ kế hoạch nếu chưa biết điều này.'"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Chữ trên màn hình và lời nói ở giây đầu nên là cùng một câu."
+   ],
+   "ind_title": "Điền sẵn theo ngành"
+  },
+  {
+   "kicker": "Nhóm 2 · Sai lầm",
+   "title": "Chỉ ra <m>lỗi sai</m>",
+   "items": [
+    [
+     "'3 lỗi khiến [kết quả xấu].'",
+     "Người xem sợ mình đang mắc lỗi."
+    ],
+    [
+     "'Bạn đang [làm X] sai cách?'",
+     "Câu hỏi khiến người xem tự kiểm tra."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'3 lỗi khiến bánh xèo không giòn.'"
+    ],
+    [
+     "Nails",
+     "'Bạn đang sơn móng sai cách?'"
+    ],
+    [
+     "Tiệm tóc",
+     "'3 lỗi khiến tóc uốn nhanh duỗi.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Bạn đang rửa mặt sai cách?'"
+    ],
+    [
+     "Vlog",
+     "'3 lỗi khiến vlog bị lướt qua.'"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Câu càng ngắn càng tốt, đọc kịp trong 2 giây đầu. Dài quá thì tách xuống dòng phụ."
+   ]
+  },
+  {
+   "kicker": "Nhóm 3 · Con số",
+   "title": "<m>Con số</m> cụ thể",
+   "items": [
+    [
+     "'[Số] cách [đạt kết quả] trong [thời gian].'",
+     "Con số giúp người xem biết video dài bao nhiêu, được gì."
+    ],
+    [
+     "'Chỉ [số phút] để [kết quả].'",
+     "Hợp mẹo nhanh, hướng dẫn ngắn."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'5 món trưa nấu trong 15 phút.'"
+    ],
+    [
+     "Nails",
+     "'Chỉ 10 phút để móng gọn gàng.'"
+    ],
+    [
+     "Tiệm tóc",
+     "'3 cách sấy tóc phồng trong 5 phút.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Chỉ 3 bước skincare buổi sáng.'"
+    ],
+    [
+     "Vlog",
+     "'1 buổi sáng hiệu quả trong 30 phút.'"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Số phải thật. Hứa 5 phút thì làm được trong 5 phút."
+   ]
+  },
+  {
+   "kicker": "Nhóm 4 · Kết quả",
+   "title": "Cho thấy <m>kết quả</m> trước",
+   "items": [
+    [
+     "'Từ [trước] đến [sau] chỉ với [cách].'",
+     "Mở bằng cảnh kết quả, rồi quay lại từ đầu."
+    ],
+    [
+     "'Đây là [kết quả]. Cách làm ở cuối video.'",
+     "Giữ người xem tới cuối."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Từ nồi xương đến bát phở trong 60 giây.'"
+    ],
+    [
+     "Nails",
+     "'Từ móng gãy đến móng gọn chỉ với 1 lớp base.'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Từ tóc xơ đến tóc mềm sau 1 lần ủ.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Đây là lớp nền sau 1 tuần dùng kem này.'"
+    ],
+    [
+     "Vlog",
+     "'Đây là góc bàn sau 1 tháng sắp xếp.'"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Câu mở đầu hứa gì thì video phải trả đúng cái đó."
+   ]
+  },
+  {
+   "kicker": "Nhóm 5 · Tò mò",
+   "title": "Gợi <m>tò mò</m>",
+   "items": [
+    [
+     "'Thợ [ngành] ít khi nói điều này.'",
+     "Hứa một bí quyết trong nghề."
+    ],
+    [
+     "'Tui không ngờ [điều nhỏ] lại [kết quả lớn].'",
+     "Bất ngờ nhỏ nhưng có thật."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Đầu bếp ít khi nói điều này về nước dùng.'"
+    ],
+    [
+     "Nails",
+     "'Thợ nail ít khi nói điều này về lớp base.'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Thợ tóc ít khi nói điều này về dầu xả.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Người bán mỹ phẩm ít khi nói điều này.'"
+    ],
+    [
+     "Vlog",
+     "'Tui không ngờ dậy sớm 30 phút lại đổi cả ngày.'"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Dùng lại câu mở đầu làm chữ trên ảnh bìa, để lưới video cũng nói cùng một ý."
+   ]
+  }
+ ],
+ "final": {
+  "title": "<m>10 mẫu</m> câu mở đầu",
+  "check": [
+   "[Vấn đề] mãi không hết? Thử cách này.",
+   "Đừng [làm X] nếu chưa biết điều này.",
+   "3 lỗi khiến [kết quả xấu].",
+   "Bạn đang [làm X] sai cách?",
+   "[Số] cách [kết quả] trong [thời gian].",
+   "Chỉ [số phút] để [kết quả].",
+   "Từ [trước] đến [sau] chỉ với [cách].",
+   "Thợ [ngành] ít khi nói điều này.",
+   "Đây là [kết quả]. Cách làm ở cuối video.",
+   "Tui không ngờ [điều nhỏ] lại [kết quả lớn]."
+  ],
+  "task": "Viết 3 câu mở đầu cho video tiếp theo, đọc to, giữ câu đọc được 1 hơi.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "480",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me10",
+  "side": "R",
+  "palette": "butter",
+  "icons": [
+   "f:fishing-pole",
+   "f:light-bulb",
+   "f:magnet"
+  ]
+ }
+}

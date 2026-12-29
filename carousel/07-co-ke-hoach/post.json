@@ -1,0 +1,286 @@
+{
+ "slug": "07-co-ke-hoach",
+ "style": "A",
+ "bg": "17",
+ "cover": {
+  "lead": "lập kênh rồi đăng bừa?",
+  "w1": "đăng có",
+  "w2": "kế hoạch",
+  "cards": [
+   [
+    "tháng đầu",
+    "nghĩ gì ",
+    "đăng nấy",
+    ""
+   ],
+   [
+    "kết quả",
+    "1 tháng: 37 người theo dõi",
+    "",
+    ""
+   ]
+  ],
+  "pill": "lộ trình 4 tuần đầu",
+  "lines": [
+   [
+    "kế hoạch",
+    "k"
+   ],
+   [
+    "đăng bài",
+    "w"
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Bài học",
+   "title": "Đăng bừa và <m>có kế hoạch</m>",
+   "items": [
+    [
+     "Lần 1: đăng bừa",
+     "Nghĩ ra gì đăng nấy: mẹo bán hàng, chuyện đời tư, món ăn. 1 tháng: 37 người theo dõi, phần lớn là người quen."
+    ],
+    [
+     "Lần 2: có kế hoạch từng tuần",
+     "Cũng 30 ngày, kênh lên hơn 1.000 người theo dõi và đã có người nhắn hỏi dịch vụ."
+    ],
+    [
+     "Điều cần nhớ",
+     "30 ngày đầu không phải để nổi tiếng, mà để tìm ra nội dung người xem của mình thật sự cần."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "hôm nay món mới, mai ảnh đi chơi, mốt tâm sự"
+    ],
+    [
+     "Nails",
+     "mẫu móng, rồi mèo nhà, rồi nhạc trend lạc đề"
+    ],
+    [
+     "Tiệm tóc",
+     "video tóc, rồi review phim"
+    ],
+    [
+     "Mỹ phẩm",
+     "review son, rồi nấu ăn, rồi tâm sự"
+    ],
+    [
+     "Vlog",
+     "mỗi video một chủ đề, không ai biết kênh về gì"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Người xem không biết theo dõi kênh để được gì."
+   ],
+   "ind_title": "Đăng bừa trông như thế nào"
+  },
+  {
+   "kicker": "Tuần 1",
+   "title": "Chuẩn bị <m>nền móng</m>",
+   "items": [
+    [
+     "Chọn một ngách thật rõ",
+     "Kênh dạy ai, giúp họ điều gì."
+    ],
+    [
+     "Vẽ chân dung người xem",
+     "Họ là ai, lo gì, muốn gì."
+    ],
+    [
+     "Hoàn thiện trang + 30 ý tưởng",
+     "Ảnh đại diện, phần giới thiệu nói rõ 'theo dõi kênh này sẽ được gì'. Viết sẵn 30 ý để không bao giờ bí."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Món trưa ngon, giá văn phòng, quanh khu bạn làm'"
+    ],
+    [
+     "Nails",
+     "'Mẫu móng mỗi ngày + mẹo giữ móng bền'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Cứu tóc hư tại nhà, trước và sau thật'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Skincare cho da dầu, giải thích dễ hiểu'"
+    ],
+    [
+     "Vlog",
+     "'Một năm làm tự do, ghi chép thật'"
+    ]
+   ],
+   "tip": [
+    "BÀI TẬP",
+    "Viết 1 câu: 'Kênh tui giúp [ai] làm được [điều gì]'."
+   ],
+   "ind_title": "Câu giới thiệu kênh mẫu"
+  },
+  {
+   "kicker": "Tuần 2",
+   "title": "<m>Đăng đều</m> và thử nghiệm",
+   "items": [
+    [
+     "Đăng 4 – 5 bài trở lên",
+     "Mỗi ngày 1 bài, hoặc ít nhất 4 đến 5 bài trong tuần."
+    ],
+    [
+     "Thử nhiều định dạng",
+     "Video chữ, video nói, ảnh nhiều trang, bài viết."
+    ],
+    [
+     "Chưa cần nhìn số liệu",
+     "Việc chính là luyện tay và giữ nhịp."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "video chữ món mới · carousel thực đơn · bài chuyện bếp"
+    ],
+    [
+     "Nails",
+     "video tay sơn · carousel 6 mẫu · bài trước và sau"
+    ],
+    [
+     "Tiệm tóc",
+     "video sấy · carousel kiểu tóc theo mặt · bài hỏi đáp"
+    ],
+    [
+     "Mỹ phẩm",
+     "video kết cấu · carousel thành phần · bài review"
+    ],
+    [
+     "Vlog",
+     "video 1 ngày · carousel ảnh · bài nhật ký"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Giữ nhịp quan trọng hơn làm đẹp. Bài thứ 10 sẽ tốt hơn bài thứ 1."
+   ],
+   "ind_title": "Định dạng để thử"
+  },
+  {
+   "kicker": "Tuần 3",
+   "title": "<m>Nhân đôi</m> thứ hiệu quả",
+   "items": [
+    [
+     "Đọc số liệu",
+     "Xem bài nào được lưu, chia sẻ, bình luận nhiều nhất."
+    ],
+    [
+     "Làm thêm 2 – 3 bài cùng kiểu",
+     "Cùng chủ đề hoặc cùng dạng với bài tốt nhất."
+    ],
+    [
+     "Tương tác thật",
+     "Trả lời mọi bình luận, bình luận có tâm ở kênh cùng lĩnh vực."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "video sườn nướng → thêm sườn ram, sườn non chiên"
+    ],
+    [
+     "Nails",
+     "mẫu móng thạch → thêm 3 màu thạch khác"
+    ],
+    [
+     "Tiệm tóc",
+     "tóc tẩy trước và sau → thêm 2 ca phục hồi"
+    ],
+    [
+     "Mỹ phẩm",
+     "so sánh 2 kem → thêm so sánh 2 sữa rửa mặt"
+    ],
+    [
+     "Vlog",
+     "buổi sáng 5 giờ → thêm buổi tối trước khi ngủ"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Lượt lưu và chia sẻ cho thấy nội dung hữu ích rõ hơn lượt thích."
+   ],
+   "ind_title": "Nếu bài tốt nhất là…"
+  },
+  {
+   "kicker": "Tuần 4",
+   "title": "Bắt đầu <m>xây phễu</m>",
+   "items": [
+    [
+     "Chuẩn bị 1 món quà miễn phí",
+     "Tài liệu, danh sách kiểm tra, mẫu có sẵn."
+    ],
+    [
+     "Mời nhận quà cuối bài",
+     "Chuyển người xem thành người quan tâm."
+    ],
+    [
+     "Tổng kết tháng",
+     "Ghi 3 bài tốt nhất, 3 bài kém nhất và lý do."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "ưu đãi món cho lần đầu đến quán"
+    ],
+    [
+     "Nails",
+     "bảng 20 mẫu móng theo mùa"
+    ],
+    [
+     "Tiệm tóc",
+     "checklist chăm tóc 7 ngày sau uốn"
+    ],
+    [
+     "Mỹ phẩm",
+     "bảng chọn sản phẩm theo loại da"
+    ],
+    [
+     "Vlog",
+     "mẫu sổ kế hoạch tuần"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Quà nhỏ mà dùng được ngay tốt hơn tài liệu dài không ai đọc."
+   ],
+   "ind_title": "Quà miễn phí theo ngành"
+  }
+ ],
+ "final": {
+  "title": "Lộ trình <m>30 ngày</m>",
+  "check": [
+   "Tuần 1: ngách, chân dung người xem, trang, 30 ý",
+   "Tuần 2: 4 – 5 bài, thử nhiều định dạng",
+   "Tuần 3: đọc số liệu, nhân đôi bài tốt",
+   "Tuần 4: quà miễn phí, tổng kết tháng"
+  ],
+  "task": "Viết câu 'Kênh tui giúp [ai] làm được [điều gì]' và sửa phần giới thiệu trang ngay hôm nay.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "17",
+  "cx": 800,
+  "flip": 0,
+  "sticker": "me10",
+  "side": "R",
+  "palette": "lilac",
+  "icons": [
+   "f:spiral-calendar",
+   "f:pushpin",
+   "f:chart-increasing"
+  ]
+ }
+}

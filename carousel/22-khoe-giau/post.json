@@ -1,0 +1,264 @@
+{
+ "slug": "22-khoe-giau",
+ "style": "D",
+ "theme": {
+  "bg": "bg_tree2",
+  "sticker": "me10",
+  "palette": "butter"
+ },
+ "cover": {
+  "kind": "D",
+  "photo": "pho-dem.jpg",
+  "cx": 0.5,
+  "cy": 0,
+  "y0": 230,
+  "fs": 112,
+  "lines": [
+   "Khoe gì để khách tin?",
+   "Giữ kín gì",
+   "để an toàn?"
+  ],
+  "sub": "mạng xã hội của người hướng nội"
+ },
+ "slides": [
+  {
+   "kicker": "Nên khoe · phần 1",
+   "title": "Khoe <m>quá trình</m>, không cần khoe mặt",
+   "items": [
+    [
+     "Quá trình làm việc",
+     "Đôi tay, đồ nghề, các bước. Người xem tin người thấy được quy trình."
+    ],
+    [
+     "Kiến thức nghề",
+     "Mẹo, lỗi hay gặp, cách chọn. Mỗi bài giải 1 vấn đề."
+    ],
+    [
+     "Kết quả của khách",
+     "Trước – sau, đánh giá. Luôn xin phép khách."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "quy trình ninh nước dùng"
+    ],
+    [
+     "Nails",
+     "các bước làm móng gel"
+    ],
+    [
+     "Tiệm tóc",
+     "trước – sau có xin phép"
+    ],
+    [
+     "Mỹ phẩm",
+     "cách đọc bảng thành phần"
+    ],
+    [
+     "Vlog",
+     "quy trình làm 1 video"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Khoe quá trình giúp người xem tin bạn mà không cần thấy mặt."
+   ]
+  },
+  {
+   "kicker": "Nên khoe · phần 2",
+   "title": "Khoe <m>con người</m> bạn",
+   "items": [
+    [
+     "Gu và sở thích",
+     "Góc làm việc, cuốn sách, ly cà phê quen. Người xem nhớ bạn qua chi tiết."
+    ],
+    [
+     "Sai lầm và bài học",
+     "Kể lần làm sai và điều bạn học được."
+    ],
+    [
+     "Cột mốc nhỏ",
+     "Khách thứ 100, bài được lưu nhiều nhất, tháng đầu tiên."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "món ăn sáng yêu thích của chủ quán"
+    ],
+    [
+     "Nails",
+     "lần đầu làm hỏng bộ móng"
+    ],
+    [
+     "Tiệm tóc",
+     "cột mốc 1 năm mở tiệm"
+    ],
+    [
+     "Mỹ phẩm",
+     "sản phẩm từng nhập sai"
+    ],
+    [
+     "Vlog",
+     "góc bàn làm việc"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Chi tiết nhỏ lặp lại (cái cốc, màu khăn) chính là dấu ấn riêng."
+   ]
+  },
+  {
+   "kicker": "Nên giấu · phần 1",
+   "title": "Giấu <m>thông tin riêng</m>",
+   "items": [
+    [
+     "Nơi ở, lịch trình",
+     "Địa chỉ nhà, đường đi hằng ngày, vị trí đang ở theo thời gian thực."
+    ],
+    [
+     "Giấy tờ, biển số",
+     "Căn cước, hoá đơn có tên, biển số xe, mã vạch vé."
+    ],
+    [
+     "Thông tin khách",
+     "Tên, số điện thoại, ảnh đại diện trong tin nhắn chụp màn hình."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "che tên khách trên phiếu đặt bàn"
+    ],
+    [
+     "Nails",
+     "không quay mặt khách khi chưa xin phép"
+    ],
+    [
+     "Tiệm tóc",
+     "che số điện thoại trong sổ hẹn"
+    ],
+    [
+     "Mỹ phẩm",
+     "che địa chỉ trên đơn giao hàng"
+    ],
+    [
+     "Vlog",
+     "đăng chỗ đi chơi sau khi đã về"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Đăng địa điểm sau khi rời đi, không đăng lúc đang ở đó."
+   ]
+  },
+  {
+   "kicker": "Nên giấu · phần 2",
+   "title": "Giấu những điều <m>dễ hối hận</m>",
+   "items": [
+    [
+     "Chuyện gia đình riêng tư",
+     "Mâu thuẫn, chuyện con nhỏ, người thân chưa đồng ý xuất hiện."
+    ],
+    [
+     "Drama, so sánh đối thủ",
+     "Chê tiệm khác, cãi nhau với khách công khai."
+    ],
+    [
+     "Cảm xúc lúc nóng giận",
+     "Viết nháp, để qua đêm, sáng mai đọc lại rồi mới đăng."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "không đăng bài chê quán bên cạnh"
+    ],
+    [
+     "Nails",
+     "khách khó tính: nhắn riêng, không đăng"
+    ],
+    [
+     "Tiệm tóc",
+     "không đăng ảnh con khi chưa hỏi gia đình"
+    ],
+    [
+     "Mỹ phẩm",
+     "không so sánh hàng của shop khác"
+    ],
+    [
+     "Vlog",
+     "không đăng lúc đang buồn bực"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Câu hỏi trước khi đăng: 1 năm sau mình có ngại khi đọc lại không?"
+   ]
+  },
+  {
+   "kicker": "Ranh giới của bạn",
+   "title": "Tự đặt <m>ranh giới</m>",
+   "items": [
+    [
+     "Viết danh sách 'không đăng'",
+     "3 – 5 điều bạn không bao giờ đăng, dán cạnh bàn làm việc."
+    ],
+    [
+     "Tách tài khoản",
+     "Tài khoản kênh riêng, tài khoản cá nhân riêng."
+    ],
+    [
+     "Chỉ khoe điều giúp người xem",
+     "Trước khi đăng, hỏi: bài này giúp người xem điều gì?"
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "không đăng doanh thu ngày"
+    ],
+    [
+     "Nails",
+     "không đăng giá nhập vật liệu"
+    ],
+    [
+     "Tiệm tóc",
+     "không đăng chuyện nhân viên"
+    ],
+    [
+     "Mỹ phẩm",
+     "không đăng thông tin nhà cung cấp"
+    ],
+    [
+     "Vlog",
+     "không đăng mặt người thân"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Hướng nội không phải điểm yếu. Bạn chọn khoe điều gì, giữ điều gì."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Nên <m>khoe</m>, nên <m>giấu</m>",
+  "check": [
+   "Khoe: quá trình làm việc",
+   "Khoe: kiến thức nghề",
+   "Khoe: kết quả khách (có xin phép)",
+   "Khoe: gu, bài học, cột mốc",
+   "Giấu: nơi ở, lịch trình, giấy tờ",
+   "Giấu: thông tin khách",
+   "Giấu: drama, lúc nóng giận"
+  ],
+  "task": "Viết danh sách 3 – 5 điều bạn không bao giờ đăng, dán cạnh bàn làm việc.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

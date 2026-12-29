@@ -1,0 +1,264 @@
+{
+ "slug": "04-quy-trinh",
+ "style": "B",
+ "bg": "480",
+ "cover": {
+  "lead": "mỗi video 2 tiếng?",
+  "tiles": "content",
+  "big": "quy trình<br>làm video<br>1 buổi<br>cho cả tuần",
+  "note": "chọn · viết · quay<br>dựng · hẹn giờ"
+ },
+ "slides": [
+  {
+   "kicker": "Vì sao làm theo lô",
+   "title": "Bỏ vòng <m>2 tiếng</m> mỗi tối",
+   "items": [
+    [
+     "Làm lẻ tốn thời gian ở đâu",
+     "Mỗi tối một vòng nghĩ, viết, quay, dựng, đăng: gần 2 tiếng, một nửa là ngồi nghĩ hôm nay đăng gì."
+    ],
+    [
+     "Làm theo lô",
+     "Dồn vào 1 buổi chiều cuối tuần. Không phải bật tắt đèn, dựng máy, đổi tâm trạng 7 lần."
+    ],
+    [
+     "Kết quả",
+     "Tổng thời gian chưa bằng một nửa, kênh không đứt nhịp vào ngày bận."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "buổi chiều vắng khách giữa tuần"
+    ],
+    [
+     "Nails",
+     "sáng sớm trước giờ mở tiệm"
+    ],
+    [
+     "Tiệm tóc",
+     "ngày tiệm nghỉ trong tuần"
+    ],
+    [
+     "Mỹ phẩm",
+     "buổi chiều hàng mới về, quay luôn"
+    ],
+    [
+     "Vlog",
+     "chiều Chủ nhật"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Lần đầu sẽ lâu, có khi cả buổi tối. Tuần thứ 3 quen tay, 4 tiếng là dư dả."
+   ],
+   "ind_title": "Buổi nào hợp để làm lô (gợi ý)"
+  },
+  {
+   "kicker": "Bước 1 · 30 phút",
+   "title": "<m>Chọn</m> 7 chủ đề",
+   "items": [
+    [
+     "Mở sổ câu hỏi khách",
+     "Chọn 7 câu khách hỏi nhiều nhất tuần qua."
+    ],
+    [
+     "Xếp xen kẽ",
+     "3 bài hướng dẫn, 2 bài chuyện thật, 1 bài bán hàng, 1 bài hỏi đáp."
+    ],
+    [
+     "Tránh trùng kiểu",
+     "Không để 2 bài cùng kiểu đứng liền nhau."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "ăn đúng vị · chuyện bếp sáng · combo trưa · hỏi: có ship?"
+    ],
+    [
+     "Nails",
+     "giữ móng lâu · khách khó tính · ưu đãi tuần · hỏi: móng yếu làm gel?"
+    ],
+    [
+     "Tiệm tóc",
+     "sấy tại nhà · cứu tóc hỏng · gói phục hồi · hỏi: uốn có hư?"
+    ],
+    [
+     "Mỹ phẩm",
+     "thứ tự skincare · khách da nhạy cảm · set quà · hỏi: bầu dùng được?"
+    ],
+    [
+     "Vlog",
+     "dậy sớm · tuần tệ nhất · đồ mình dùng · hỏi: quay bằng gì?"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Tạo ghi chú 'Câu khách hỏi' trong điện thoại. Khách hỏi gì ghi ngay."
+   ],
+   "ind_title": "Chủ đề mẫu trong tuần"
+  },
+  {
+   "kicker": "Bước 2 · 60 phút",
+   "title": "Viết <m>7 kịch bản</m> một lượt",
+   "items": [
+    [
+     "Một khung cho cả 7 video",
+     "Câu mở đầu · 3 ý chính · lời kêu gọi."
+    ],
+    [
+     "Viết câu mở đầu sau cùng",
+     "Mỗi video viết 3 phương án, chọn câu ngắn và trúng nỗi lo nhất."
+    ],
+    [
+     "Đọc to từng kịch bản",
+     "Chỗ nào vấp thì sửa ngay."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "Ăn bún chả bị ngấy? · 3 cách ăn đúng vị · lưu lại đi ăn thử"
+    ],
+    [
+     "Nails",
+     "Móng bong sau 5 ngày? · 3 lỗi khi sơn · lưu lại hỏi thợ"
+    ],
+    [
+     "Tiệm tóc",
+     "Sấy xong tóc xẹp? · 3 bước sấy phồng · thử tối nay"
+    ],
+    [
+     "Mỹ phẩm",
+     "Bôi đủ mà vẫn mụn? · sai thứ tự 3 bước · lưu lại đối chiếu"
+    ],
+    [
+     "Vlog",
+     "Dậy sớm không nổi? · 3 việc tối hôm trước · thử 1 tuần"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Câu mở đầu hứa gì thì video phải trả đúng cái đó."
+   ],
+   "ind_title": "Khung kịch bản mẫu"
+  },
+  {
+   "kicker": "Bước 3 – 4 · 90 + 60 phút",
+   "title": "<m>Quay</m> rồi <m>dựng</m>",
+   "items": [
+    [
+     "Giữ nguyên góc máy, ánh sáng",
+     "Quay xong video này mới chuyển video kia. Đổi 2 – 3 áo khác màu để không lộ quay cùng ngày."
+    ],
+    [
+     "Quay dư 1 video",
+     "Để dành cho tuần bận."
+    ],
+    [
+     "Dựng bằng 1 mẫu cố định",
+     "Sẵn kiểu chữ, màu chữ, vị trí chữ, nhạc nền. Cắt khoảng lặng, tiếng 'ờ, à'. Đặt tên tệp theo ngày đăng."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "5 cảnh cận món, 2 cảnh bếp, 1 cảnh mặt tiền"
+    ],
+    [
+     "Nails",
+     "10 bộ móng đẹp nhất tuần, cận tay"
+    ],
+    [
+     "Tiệm tóc",
+     "cảnh sấy, cảnh cắt, trước và sau 3 khách (xin phép)"
+    ],
+    [
+     "Mỹ phẩm",
+     "kết cấu 5 sản phẩm bán chạy, cảnh đóng gói"
+    ],
+    [
+     "Vlog",
+     "cảnh buổi sáng, bàn làm việc, đường đi"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Không lộ mặt thì đổi khăn, tay áo, đồ trên bàn giữa các video."
+   ],
+   "ind_title": "Cảnh nên quay sẵn cho cả tuần"
+  },
+  {
+   "kicker": "Bước 5 · 15 phút",
+   "title": "<m>Hẹn giờ</m> cả tuần",
+   "items": [
+    [
+     "Viết mô tả 7 video một lượt",
+     "Cùng một giọng, cùng một lời kêu gọi cuối bài."
+    ],
+    [
+     "Dùng hẹn giờ đăng",
+     "Facebook và Instagram trong Meta Business Suite, TikTok khi đăng từ máy tính."
+    ],
+    [
+     "Ghi vào lịch nội dung",
+     "Tuần sau mở lại xem số liệu từng bài."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "Lưu lại, lần sau đi ăn mở ra xem"
+    ],
+    [
+     "Nails",
+     "Lưu mẫu này, đi làm móng đưa thợ xem"
+    ],
+    [
+     "Tiệm tóc",
+     "Lưu lại trước khi đi uốn tóc"
+    ],
+    [
+     "Mỹ phẩm",
+     "Lưu lại, lần mua sắm tới đối chiếu"
+    ],
+    [
+     "Vlog",
+     "Bạn thử 1 việc rồi kể tui nghe"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Đừng sửa tất cả cùng lúc. Tuần sau đổi 1 thứ rồi so kết quả."
+   ],
+   "ind_title": "Lời kêu gọi cuối video theo ngành"
+  }
+ ],
+ "final": {
+  "title": "Lịch <m>1 buổi chiều</m>",
+  "check": [
+   "Chọn chủ đề: 30 phút",
+   "Viết kịch bản: 60 phút",
+   "Quay: 90 phút",
+   "Dựng: 60 phút",
+   "Hẹn giờ: 15 phút",
+   "Khoảng 4 tiếng cho 7 video, tuần 3 sẽ nhanh hơn"
+  ],
+  "task": "Mở ghi chú, ghi 7 câu khách hỏi tuần này. Đó là 7 chủ đề cho buổi chiều cuối tuần.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "480",
+  "cx": 1012,
+  "flip": 0,
+  "sticker": "me3",
+  "side": "L",
+  "palette": "lilac",
+  "icons": [
+   "f:gear",
+   "f:spiral-notepad",
+   "f:check-mark-button"
+  ]
+ }
+}

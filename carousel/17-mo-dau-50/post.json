@@ -1,0 +1,281 @@
+{
+ "slug": "17-mo-dau-50",
+ "style": "E",
+ "theme": {
+  "bg": "bg_wall",
+  "sticker": "me5",
+  "palette": "pink"
+ },
+ "cover": {
+  "kind": "E",
+  "photo": "hem-o-do.jpg",
+  "cx": 0.5,
+  "cy": 0,
+  "rows": [
+   [
+    "big",
+    "50",
+    {
+     "y": 160,
+     "fs": 210
+    }
+   ],
+   [
+    "big",
+    "MỞ ĐẦU",
+    {
+     "y": 400,
+     "fs": 160
+    }
+   ],
+   [
+    "out",
+    "STORYTELLING",
+    {
+     "y": 592,
+     "fs": 92,
+     "dx": 0
+    }
+   ],
+   [
+    "mid",
+    "NGƯỜI XEM",
+    {
+     "y": 935,
+     "fs": 150,
+     "dx": 0
+    }
+   ],
+   [
+    "out2",
+    "KHÔNG THỂ BỎ QUA",
+    {
+     "y": 1120,
+     "fs": 64,
+     "dx": 0
+    }
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Câu 1 – 10 · Mở bằng thời điểm",
+   "title": "Mở bằng <m>một khoảnh khắc</m>",
+   "items": [
+    [
+     "1 – 5",
+     "\"Hôm đó là…\" · \"9 giờ tối, tiệm vừa…\" · \"Ngày đầu tiên tui…\" · \"Còn đúng 1 tiếng…\" · \"Sáng nay có khách…\""
+    ],
+    [
+     "6 – 10",
+     "\"Năm ngoái giờ này…\" · \"Lần cuối tui…\" · \"Đúng lúc tui định bỏ…\" · \"Khoảnh khắc tui biết mình sai…\" · \"Chuyện xảy ra lúc…\""
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "\"Còn đúng 1 tiếng là tiệc 30 khách…\""
+    ],
+    [
+     "Nails",
+     "\"Sáng nay có khách vào, xoè tay ra…\""
+    ],
+    [
+     "Tiệm tóc",
+     "\"9 giờ tối, tiệm vừa đóng cửa thì…\""
+    ],
+    [
+     "Mỹ phẩm",
+     "\"Năm ngoái giờ này da tui…\""
+    ],
+    [
+     "Vlog",
+     "\"Đúng lúc tui định bỏ kênh…\""
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Câu đầu đọc trong 2 giây. Dài quá thì tách xuống dòng phụ."
+   ]
+  },
+  {
+   "kicker": "Câu 11 – 20 · Mở bằng lời thú nhận",
+   "title": "Mở bằng <m>lời thú nhận</m>",
+   "items": [
+    [
+     "11 – 15",
+     "\"Tui từng nghĩ…\" · \"Nói thật là…\" · \"Tui đã sai khi…\" · \"Chưa ai biết chuyện…\" · \"Tui ngại kể chuyện này nhưng…\""
+    ],
+    [
+     "16 – 20",
+     "\"Lần đầu tui làm hỏng…\" · \"Tui mất … vì…\" · \"Ngày đó tui không dám…\" · \"Tui đã định bỏ cuộc khi…\" · \"Điều tui hối hận nhất…\""
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "\"Tui từng nghĩ quán đông là do rẻ…\""
+    ],
+    [
+     "Nails",
+     "\"Lần đầu tui làm hỏng bộ móng của khách…\""
+    ],
+    [
+     "Tiệm tóc",
+     "\"Nói thật là ngày đầu tui run tay…\""
+    ],
+    [
+     "Mỹ phẩm",
+     "\"Tui đã sai khi nhập hàng theo trend…\""
+    ],
+    [
+     "Vlog",
+     "\"Tui ngại kể chuyện này nhưng…\""
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Thú nhận thật, không bịa chuyện để gây chú ý."
+   ]
+  },
+  {
+   "kicker": "Câu 21 – 30 · Mở bằng câu khách nói",
+   "title": "Mở bằng <m>lời của khách</m>",
+   "items": [
+    [
+     "21 – 25",
+     "\"Có khách hỏi tui…\" · \"Chị khách nhắn lúc 11 giờ đêm…\" · \"Khách bảo: em ơi…\" · \"Câu khách hỏi nhiều nhất…\" · \"Một bạn comment…\""
+    ],
+    [
+     "26 – 30",
+     "\"Khách quay lại và nói…\" · \"Có người hỏi tui có sợ…\" · \"Khách chê tui…\" · \"Tin nhắn làm tui nhớ mãi…\" · \"Khách đưa tui tấm ảnh và nói…\""
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "\"Khách bảo: em ơi, món này hồi xưa…\""
+    ],
+    [
+     "Nails",
+     "\"Khách đưa tui tấm ảnh và nói…\""
+    ],
+    [
+     "Tiệm tóc",
+     "\"Khách quay lại và nói…\""
+    ],
+    [
+     "Mỹ phẩm",
+     "\"Câu khách hỏi nhiều nhất…\""
+    ],
+    [
+     "Vlog",
+     "\"Một bạn comment…\""
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Che tên, ảnh đại diện khi chụp tin nhắn của khách."
+   ]
+  },
+  {
+   "kicker": "Câu 31 – 40 · Mở bằng sự đối lập",
+   "title": "Mở bằng <m>sự đối lập</m>",
+   "items": [
+    [
+     "31 – 35",
+     "\"Ai cũng nói … nhưng…\" · \"Tui làm ngược lại và…\" · \"Đừng làm … nếu chưa…\" · \"Đắt hơn mà khách vẫn chọn…\" · \"Từ … đến … chỉ vì…\""
+    ],
+    [
+     "36 – 40",
+     "\"Không phải … mà là…\" · \"Tui bỏ … và…\" · \"Nhỏ thôi nhưng…\" · \"Trước tui làm …, giờ tui…\" · \"Điều tưởng sai hoá ra đúng…\""
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "\"Ai cũng nói bán rẻ mới đông, nhưng…\""
+    ],
+    [
+     "Nails",
+     "\"Đắt hơn mà khách vẫn chọn…\""
+    ],
+    [
+     "Tiệm tóc",
+     "\"Tui bỏ khuyến mãi và…\""
+    ],
+    [
+     "Mỹ phẩm",
+     "\"Không phải da bạn xấu, mà là…\""
+    ],
+    [
+     "Vlog",
+     "\"Trước tui quay mỗi ngày, giờ tui…\""
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Câu đối lập phải có thật. Kết quả nói ra phải chứng minh được."
+   ]
+  },
+  {
+   "kicker": "Câu 41 – 50 · Mở bằng câu hỏi",
+   "title": "Mở bằng <m>câu hỏi</m>",
+   "items": [
+    [
+     "41 – 45",
+     "\"Bạn có bao giờ…?\" · \"Nếu chỉ còn …, bạn sẽ…?\" · \"Vì sao tui không…?\" · \"Điều gì khiến…?\" · \"Bạn đoán xem…?\""
+    ],
+    [
+     "46 – 50",
+     "\"Có nên … không?\" · \"Làm sao để…?\" · \"Bạn chọn A hay B?\" · \"Chuyện gì xảy ra nếu…?\" · \"Ai từng … giống tui?\""
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "\"Bạn đoán xem nồi nước dùng ninh mấy tiếng?\""
+    ],
+    [
+     "Nails",
+     "\"Bạn chọn móng ngắn hay móng dài?\""
+    ],
+    [
+     "Tiệm tóc",
+     "\"Có nên cắt tóc ngắn khi mặt tròn không?\""
+    ],
+    [
+     "Mỹ phẩm",
+     "\"Bạn có bao giờ mua kem vì bao bì?\""
+    ],
+    [
+     "Vlog",
+     "\"Ai từng ngại quay giống tui?\""
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Câu hỏi càng dễ trả lời, người xem càng dễ bình luận."
+   ]
+  }
+ ],
+ "final": {
+  "title": "<m>50 câu</m> mở đầu",
+  "check": [
+   "Thời điểm: 1 – 10",
+   "Thú nhận: 11 – 20",
+   "Lời của khách: 21 – 30",
+   "Đối lập: 31 – 40",
+   "Câu hỏi: 41 – 50",
+   "Câu đầu đọc trong 2 giây",
+   "Hứa gì thì trả đúng cái đó"
+  ],
+  "task": "Chọn 3 câu mở đầu, điền chuyện của bạn vào, đọc to, giữ câu đọc được 1 hơi.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "slug": "19-lich-dang-nen-tang",
+ "style": "E",
+ "theme": {
+  "bg": "bg_pave",
+  "sticker": "me11",
+  "palette": "lilac"
+ },
+ "cover": {
+  "kind": "E",
+  "rows": [
+   [
+    "big",
+    "LỊCH ĐĂNG"
+   ],
+   [
+    "out",
+    "TỐI ƯU"
+   ],
+   [
+    "mid",
+    "CHO TỪNG"
+   ],
+   [
+    "big",
+    "NỀN TẢNG"
+   ],
+   [
+    "out2",
+    "FACEBOOK · INSTAGRAM · TIKTOK"
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Facebook",
+   "title": "<m>Facebook</m>: bài dài, tối trong tuần",
+   "items": [
+    [
+     "Khung thử",
+     "Trưa 11:30 – 13:30 và tối 19:00 – 22:00. Thứ 3, 4 thường tốt."
+    ],
+    [
+     "Dạng hợp",
+     "Bài chữ dài, album, video ngắn, livestream."
+    ],
+    [
+     "Nhịp đăng",
+     "1 bài mỗi ngày, hẹn giờ cả tuần."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "thực đơn tuần, trưa thứ 2"
+    ],
+    [
+     "Nails",
+     "album mẫu mới, tối thứ 4"
+    ],
+    [
+     "Tiệm tóc",
+     "trước – sau, 20:00 thứ 5"
+    ],
+    [
+     "Mỹ phẩm",
+     "review dài, tối thứ 3"
+    ],
+    [
+     "Vlog",
+     "chuyện dài, tối thứ 4"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Đây là khung để thử. Giữ khung nào thắng theo thống kê trang bạn."
+   ]
+  },
+  {
+   "kicker": "Instagram",
+   "title": "<m>Instagram</m>: chiều và tối",
+   "items": [
+    [
+     "Khung thử",
+     "Trưa 12:00 – 14:00, tối 19:00 – 21:00. Giữa tuần thường tốt."
+    ],
+    [
+     "Dạng hợp",
+     "Carousel lưu lại, Reels, Story mỗi ngày."
+    ],
+    [
+     "Nhịp đăng",
+     "3 – 4 bài mỗi tuần + Story hằng ngày."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "Reels món mới, 12:00"
+    ],
+    [
+     "Nails",
+     "carousel mẫu móng, 20:00"
+    ],
+    [
+     "Tiệm tóc",
+     "Reels trước – sau, 19:30"
+    ],
+    [
+     "Mỹ phẩm",
+     "carousel chọn sản phẩm, 13:00"
+    ],
+    [
+     "Vlog",
+     "Reels hậu trường, 21:00"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Đăng xong ở lại 15 phút trả lời bình luận, Story chia sẻ lại bài."
+   ]
+  },
+  {
+   "kicker": "TikTok",
+   "title": "<m>TikTok</m>: tối là giờ vàng",
+   "items": [
+    [
+     "Khung thử",
+     "Sáng 6:30 – 9:00, trưa 11:30 – 13:30, tối 19:00 – 22:00."
+    ],
+    [
+     "Dạng hợp",
+     "Video dọc 15 – 60 giây, câu mở đầu rõ."
+    ],
+    [
+     "Nhịp đăng",
+     "1 video mỗi ngày nếu được, tối thiểu 4 video mỗi tuần."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "video nấu nhanh, 11:30"
+    ],
+    [
+     "Nails",
+     "quá trình làm móng, 21:00"
+    ],
+    [
+     "Tiệm tóc",
+     "biến hình tóc, 20:00"
+    ],
+    [
+     "Mỹ phẩm",
+     "test sản phẩm trên tay, 19:30"
+    ],
+    [
+     "Vlog",
+     "một ngày làm việc, 7:00"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Video được thử với nhóm nhỏ trước. Giờ đăng chỉ giúp video tốt không bị chìm."
+   ]
+  },
+  {
+   "kicker": "YouTube · Threads",
+   "title": "<m>YouTube</m> và <m>Threads</m>",
+   "items": [
+    [
+     "YouTube Shorts",
+     "Chiều tối 17:00 – 21:00. Shorts sống lâu, không cần đăng đúng giờ tuyệt đối."
+    ],
+    [
+     "YouTube video dài",
+     "Cuối tuần, sáng thứ 7, chủ nhật. 1 video mỗi tuần là đủ."
+    ],
+    [
+     "Threads",
+     "Sáng sớm và tối. Bài chữ ngắn, câu hỏi, chia sẻ nhanh."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "Shorts món ăn, 18:00"
+    ],
+    [
+     "Nails",
+     "Threads: hỏi màu móng tuần này"
+    ],
+    [
+     "Tiệm tóc",
+     "video dài hướng dẫn tự chăm tóc, thứ 7"
+    ],
+    [
+     "Mỹ phẩm",
+     "video dài review, chủ nhật"
+    ],
+    [
+     "Vlog",
+     "Threads: suy nghĩ cuối ngày"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "1 video quay 1 lần, đăng nhiều nơi bằng file gốc, không đăng lại bản có logo."
+   ]
+  },
+  {
+   "kicker": "Tìm giờ của riêng bạn",
+   "title": "Tìm <m>giờ vàng</m> của kênh bạn",
+   "items": [
+    [
+     "Xem thống kê",
+     "Mỗi nền tảng có mục người theo dõi online theo giờ."
+    ],
+    [
+     "Thử 2 tuần",
+     "Mỗi khung đăng 3 – 4 bài cùng dạng, ghi bảng lượt xem sau 24 giờ."
+    ],
+    [
+     "Giữ khung thắng",
+     "Khung nào cao nhất thì giữ, thử lại sau 1 tháng."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "khách xem nhiều lúc 11:00"
+    ],
+    [
+     "Nails",
+     "khách xem nhiều lúc 21:00"
+    ],
+    [
+     "Tiệm tóc",
+     "khách xem nhiều tối thứ 6"
+    ],
+    [
+     "Mỹ phẩm",
+     "khách xem nhiều sau 22:00"
+    ],
+    [
+     "Vlog",
+     "khách xem nhiều sáng sớm"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Lấy nguyên giờ của nước ngoài áp vào kênh Việt mà không kiểm lại."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Lịch đăng <m>từng nền tảng</m>",
+  "check": [
+   "Facebook: trưa và tối trong tuần",
+   "Instagram: trưa, tối giữa tuần",
+   "TikTok: tối 19:00 – 22:00",
+   "YouTube Shorts: chiều tối",
+   "YouTube dài: cuối tuần",
+   "Threads: sáng sớm, tối",
+   "Thử 2 tuần, giữ khung thắng"
+  ],
+  "task": "Mở thống kê kênh chính, ghi 2 khung giờ người theo dõi online nhiều nhất.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

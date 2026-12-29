@@ -1,0 +1,297 @@
+{
+ "slug": "14-checklist",
+ "style": "B",
+ "bg": "17",
+ "cover": {
+  "lead": "chắc bị bóp rồi?",
+  "tiles": "checklist",
+  "big": "20 lỗi<br>tự kiểm<br>trong 5 phút",
+  "note": "kiểm trước<br>thứ mình làm chủ được"
+ },
+ "slides": [
+  {
+   "kicker": "Nhóm 1 · Giây đầu",
+   "title": "Lỗi <m>1 – 5</m>",
+   "items": [
+    [
+     "2 giây đầu chưa vào ý chính",
+     "Người xem lướt qua trước khi biết video nói gì."
+    ],
+    [
+     "Chào hỏi, giới thiệu tiệm trước",
+     "Để sau, nói nỗi lo của khách trước."
+    ],
+    [
+     "Cảnh đầu tối, mờ, rung",
+     "Cảnh đầu phải là cảnh đẹp nhất."
+    ],
+    [
+     "Chữ mở đầu không khớp lời nói",
+     "Người bật hay tắt tiếng đều phải hiểu."
+    ],
+    [
+     "Ảnh bìa nói ý khác",
+     "Ảnh bìa dùng lại câu mở đầu."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "mở bằng mặt tiền quán thay vì món đang xèo"
+    ],
+    [
+     "Nails",
+     "mở bằng 'Chào cả nhà' thay vì bộ móng xong"
+    ],
+    [
+     "Tiệm tóc",
+     "cảnh đầu tóc ướt, ánh sáng tối"
+    ],
+    [
+     "Mỹ phẩm",
+     "chữ 'da dầu' nhưng lời nói 'da khô'"
+    ],
+    [
+     "Vlog",
+     "ảnh bìa 'một ngày của tui', video về mẹo học"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Xem lại trên điện thoại, đúng như người xem, âm lượng vừa phải."
+   ],
+   "ind_title": "Lỗi thường gặp theo ngành"
+  },
+  {
+   "kicker": "Nhóm 2 · Chữ và hình",
+   "title": "Lỗi <m>6 – 10</m>",
+   "items": [
+    [
+     "Chữ bị nút bấm che",
+     "Tránh mép phải và phần đáy màn hình."
+    ],
+    [
+     "Chữ mảnh, nhỏ, không có nền",
+     "Chọn chữ từ Bold trở lên, có nền hoặc viền."
+    ],
+    [
+     "Chữ thiếu dấu, lỗi font",
+     "Chữ 'ữ' thành ô vuông, dấu lệch."
+    ],
+    [
+     "Khung hình bừa bộn",
+     "Dọn đồ thừa trước khi quay."
+    ],
+    [
+     "Video ngang, viền đen",
+     "Quay dọc 9:16 ngay từ đầu."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "giá món nằm đúng chỗ nút thích"
+    ],
+    [
+     "Nails",
+     "tên màu sơn chữ mảnh, không đọc kịp"
+    ],
+    [
+     "Tiệm tóc",
+     "'Uốn – Nhuộm – Phục hồi' bị lỗi dấu"
+    ],
+    [
+     "Mỹ phẩm",
+     "kệ phía sau đầy hộp rỗng"
+    ],
+    [
+     "Vlog",
+     "quay ngang rồi cắt dọc, mất nửa khung"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Chỉ kiểm trên máy tính. Nhiều lỗi chữ bị che chỉ thấy trên điện thoại."
+   ]
+  },
+  {
+   "kicker": "Nhóm 3 · Âm thanh",
+   "title": "Lỗi <m>11 – 15</m>",
+   "items": [
+    [
+     "Nhạc to át giọng",
+     "Nhạc nền nhỏ hơn giọng và tiếng động thật."
+    ],
+    [
+     "Tiếng ồn nền",
+     "Quạt, xe, tiếng người nói chen vào."
+    ],
+    [
+     "Khoảng lặng, tiếng 'ờ, à'",
+     "Cắt hết khi dựng."
+    ],
+    [
+     "Âm lượng không đều",
+     "Đoạn to, đoạn nhỏ làm người xem khó chịu."
+    ],
+    [
+     "Nhạc không hợp nhịp",
+     "Cảnh nhanh nhạc chậm, cảnh chậm nhạc dồn."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "tiếng máy hút mùi át tiếng xèo"
+    ],
+    [
+     "Nails",
+     "tiếng máy mài móng quá to"
+    ],
+    [
+     "Tiệm tóc",
+     "tiếng máy sấy át lời nói"
+    ],
+    [
+     "Mỹ phẩm",
+     "nhạc sôi động cho video chăm da nhẹ nhàng"
+    ],
+    [
+     "Vlog",
+     "tiếng gió ngoài đường khi nói"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Đeo tai nghe nghe lại 1 lần trước khi đăng."
+   ]
+  },
+  {
+   "kicker": "Nhóm 4 · Đăng bài",
+   "title": "Lỗi <m>16 – 20</m>",
+   "items": [
+    [
+     "Video có logo nền tảng khác",
+     "Đăng nhiều nơi thì dùng file gốc."
+    ],
+    [
+     "Mô tả không nói video về gì",
+     "Câu đầu mô tả nhắc lại ý chính."
+    ],
+    [
+     "Đăng sai khung giờ",
+     "Xem giờ người theo dõi hoạt động trong thống kê."
+    ],
+    [
+     "Không trả lời bình luận giờ đầu",
+     "Tương tác ban đầu giúp video đi tiếp."
+    ],
+    [
+     "Hứa một đằng, nói một nẻo",
+     "Người xem bỏ ngang và lần sau lướt qua kênh."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "Reels tải từ TikTok còn logo"
+    ],
+    [
+     "Nails",
+     "mô tả chỉ có hashtag, không có ý"
+    ],
+    [
+     "Tiệm tóc",
+     "đăng món trưa lúc 3 giờ chiều"
+    ],
+    [
+     "Mỹ phẩm",
+     "khách hỏi giá, 2 ngày sau mới trả lời"
+    ],
+    [
+     "Vlog",
+     "bìa 'mẹo tiết kiệm', video là vlog đi chơi"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Kiểm tra những thứ mình làm chủ được trước khi nghĩ tới thuật toán."
+   ]
+  },
+  {
+   "kicker": "So kết quả",
+   "title": "So cho <m>đúng cách</m>",
+   "items": [
+    [
+     "Cùng kênh, cùng dạng video",
+     "So với kênh khác hay dạng khác dễ hiểu sai."
+    ],
+    [
+     "Nhìn 5 – 10 video gần nhất",
+     "Một video thấp chưa nói lên gì."
+    ],
+    [
+     "Xem nguồn lượt xem",
+     "Lượt xem chủ yếu từ người theo dõi, ít từ trang đề xuất: video chưa giữ được người lạ."
+    ],
+    [
+     "Sửa từng lỗi một",
+     "Sửa 1 lỗi rồi so kết quả, đừng sửa tất cả cùng lúc."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "so video món với video món, không so với hậu trường"
+    ],
+    [
+     "Nails",
+     "nhìn 10 video mẫu móng gần nhất"
+    ],
+    [
+     "Tiệm tóc",
+     "xem video trước và sau có lên trang đề xuất không"
+    ],
+    [
+     "Mỹ phẩm",
+     "tuần này chỉ sửa câu mở đầu"
+    ],
+    [
+     "Vlog",
+     "tuần này chỉ đổi giờ đăng"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Một video thấp không phải là bị bóp. Nhìn xu hướng."
+   ],
+   "ind_title": "Ví dụ theo ngành"
+  }
+ ],
+ "final": {
+  "title": "<m>20 lỗi</m> trong 5 phút",
+  "check": [
+   "Giây đầu: vào ý chính ngay",
+   "Chữ: đậm, có nền, tránh nút bấm",
+   "Âm thanh: nhạc nhỏ hơn giọng",
+   "Đăng bài: file gốc, đúng giờ, trả lời bình luận",
+   "So cùng dạng, nhìn 5 – 10 video",
+   "Sửa từng lỗi một"
+  ],
+  "task": "Mở video thấp nhất tuần này, dò 20 lỗi, chọn đúng 1 lỗi để sửa ở video sau.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "17",
+  "cx": 1225,
+  "flip": 1,
+  "sticker": "me9",
+  "side": "L",
+  "palette": "lilac",
+  "icons": [
+   "f:clipboard",
+   "f:magnifying-glass-tilted-left",
+   "f:check-mark-button"
+  ]
+ }
+}

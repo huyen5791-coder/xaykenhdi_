@@ -1,0 +1,293 @@
+{
+ "slug": "21-kich-thuoc",
+ "style": "E",
+ "theme": {
+  "bg": "bg_road",
+  "sticker": "me7",
+  "palette": "cream"
+ },
+ "cover": {
+  "kind": "E",
+  "photo": "ban-cong.jpg",
+  "zoom": 1.2,
+  "cx": 0.4836,
+  "cy": 0,
+  "rows": [
+   [
+    "big",
+    "KÍCH THƯỚC",
+    {
+     "y": 130,
+     "fs": 170
+    }
+   ],
+   [
+    "out",
+    "CÁC DẠNG BÀI",
+    {
+     "y": 340,
+     "dx": -60
+    }
+   ],
+   [
+    "mid",
+    "TRÊN MỌI",
+    {
+     "y": 470,
+     "fs": 120,
+     "dx": -90
+    }
+   ],
+   [
+    "big",
+    "NỀN TẢNG",
+    {
+     "y": 645,
+     "fs": 170,
+     "dx": -170
+    }
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Instagram",
+   "title": "<m>Instagram</m>",
+   "items": [
+    [
+     "Bài ảnh, carousel",
+     "Dọc 1080 × 1350 (4:5) · vuông 1080 × 1080 · dọc mới 1080 × 1440 (3:4)."
+    ],
+    [
+     "Reels, Story",
+     "1080 × 1920 (9:16). Giữ chữ trong vùng giữa, tránh 250px trên và dưới."
+    ],
+    [
+     "Ảnh bìa Reels trên lưới",
+     "Lưới trang cắt dạng 3:4. Đặt chữ ở giữa ảnh bìa."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "carousel thực đơn 1080 × 1350"
+    ],
+    [
+     "Nails",
+     "Reels quá trình 1080 × 1920"
+    ],
+    [
+     "Tiệm tóc",
+     "ảnh trước – sau 1080 × 1350"
+    ],
+    [
+     "Mỹ phẩm",
+     "Story khuyến mãi 1080 × 1920"
+    ],
+    [
+     "Vlog",
+     "bìa Reels chữ ở giữa"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Carousel dọc 4:5 chiếm nhiều màn hình hơn ảnh vuông khi lướt."
+   ]
+  },
+  {
+   "kicker": "Facebook",
+   "title": "<m>Facebook</m>",
+   "items": [
+    [
+     "Bài ảnh",
+     "1080 × 1350 (4:5) hoặc 1080 × 1080."
+    ],
+    [
+     "Reels, Story",
+     "1080 × 1920 (9:16)."
+    ],
+    [
+     "Ảnh bìa trang",
+     "Thiết kế 1640 × 624, hiển thị khác nhau trên máy tính và điện thoại. Chữ đặt ở giữa."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "ảnh bìa: món đặc trưng + giờ mở cửa"
+    ],
+    [
+     "Nails",
+     "album mẫu móng 1080 × 1350"
+    ],
+    [
+     "Tiệm tóc",
+     "Reels 1080 × 1920"
+    ],
+    [
+     "Mỹ phẩm",
+     "ảnh bìa: câu 'giúp da dầu…'"
+    ],
+    [
+     "Vlog",
+     "bài ảnh vuông 1080 × 1080"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Ảnh đại diện hiển thị hình tròn. Đặt logo hoặc món đồ chính ở giữa."
+   ]
+  },
+  {
+   "kicker": "TikTok",
+   "title": "<m>TikTok</m>",
+   "items": [
+    [
+     "Video",
+     "1080 × 1920 (9:16)."
+    ],
+    [
+     "Bài ảnh (photo mode)",
+     "1080 × 1920 hoặc 1080 × 1350, chữ để giữa ảnh."
+    ],
+    [
+     "Vùng an toàn",
+     "Tránh cạnh phải (nút bấm) và 1/5 dưới cùng (caption)."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "video món 1080 × 1920"
+    ],
+    [
+     "Nails",
+     "bài ảnh 5 mẫu móng"
+    ],
+    [
+     "Tiệm tóc",
+     "chữ câu mở đầu ở 1/3 trên"
+    ],
+    [
+     "Mỹ phẩm",
+     "giá đặt giữa, tránh cạnh phải"
+    ],
+    [
+     "Vlog",
+     "phụ đề đặt trên vùng caption"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Đặt chữ sát đáy, bị caption và nút che mất."
+   ]
+  },
+  {
+   "kicker": "YouTube",
+   "title": "<m>YouTube</m>",
+   "items": [
+    [
+     "Video dài",
+     "1920 × 1080 (16:9)."
+    ],
+    [
+     "Ảnh thu nhỏ",
+     "1280 × 720, chữ to, ít chữ, đọc được khi ảnh còn nhỏ."
+    ],
+    [
+     "Shorts · ảnh bìa kênh",
+     "Shorts 1080 × 1920 · ảnh bìa kênh 2560 × 1440, chữ trong vùng giữa 1546 × 423."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "video dài công thức 16:9"
+    ],
+    [
+     "Nails",
+     "Shorts quá trình 9:16"
+    ],
+    [
+     "Tiệm tóc",
+     "ảnh thu nhỏ trước – sau 1280 × 720"
+    ],
+    [
+     "Mỹ phẩm",
+     "video review 16:9"
+    ],
+    [
+     "Vlog",
+     "ảnh bìa kênh chữ ở giữa"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Xem ảnh thu nhỏ ở kích thước nhỏ nhất trước khi đăng."
+   ]
+  },
+  {
+   "kicker": "Quay 1 lần, đăng nhiều nơi",
+   "title": "Quay <m>1 lần</m>, đăng nhiều nơi",
+   "items": [
+    [
+     "Quay dọc 9:16",
+     "Dùng được cho Reels, TikTok, Shorts, Story."
+    ],
+    [
+     "Thiết kế ảnh 4:5",
+     "Dùng cho Instagram, Facebook. Cắt thêm bản 9:16 cho Story."
+    ],
+    [
+     "Giữ file gốc",
+     "Đăng bằng file gốc ở mọi nơi, không tải video có logo nền tảng khác."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "1 video món: TikTok, Reels, Shorts"
+    ],
+    [
+     "Nails",
+     "1 album: Instagram, Facebook"
+    ],
+    [
+     "Tiệm tóc",
+     "1 video biến hình, 3 nơi"
+    ],
+    [
+     "Mỹ phẩm",
+     "carousel 4:5 + Story 9:16"
+    ],
+    [
+     "Vlog",
+     "1 video dài cắt 3 Shorts"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Nền tảng thay đổi kích thước thường xuyên. Kiểm lại trong mục trợ giúp khi thấy ảnh bị cắt."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Bảng <m>kích thước</m>",
+  "check": [
+   "Instagram ảnh: 1080 × 1350",
+   "Reels, Story, TikTok: 1080 × 1920",
+   "Facebook ảnh: 1080 × 1350",
+   "Ảnh bìa Facebook: 1640 × 624",
+   "YouTube: 1920 × 1080",
+   "Ảnh thu nhỏ: 1280 × 720",
+   "Chữ trong vùng giữa"
+  ],
+  "task": "Lưu bảng này, tạo sẵn 3 khung trống 1080 × 1350, 1080 × 1920, 1280 × 720 trong app thiết kế.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

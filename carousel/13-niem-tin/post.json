@@ -1,0 +1,281 @@
+{
+ "slug": "13-niem-tin",
+ "style": "A",
+ "bg": "478",
+ "cover": {
+  "lead": "Cách xây niềm tin cho kênh",
+  "w1": "cách xây",
+  "w2": "niềm tin",
+  "cards": [
+   [
+    "người mới",
+    "khách có ",
+    "tin",
+    " không?"
+   ],
+   [
+    "chủ tiệm nail",
+    "giấu mặt thì bán sao?",
+    "",
+    ""
+   ]
+  ],
+  "pill": "6 cách kiếm tiền cho kênh giấu mặt",
+  "lines": [
+   [
+    "hướng nội",
+    "k"
+   ],
+   [
+    "giấu mặt",
+    "k"
+   ]
+  ],
+  "pdy": 150
+ },
+ "slides": [
+  {
+   "kicker": "Sự thật",
+   "title": "Khách cần thấy bạn <m>giúp được họ</m>",
+   "items": [
+    [
+     "Không cần thấy mặt",
+     "Người ta không cần thấy mặt bạn để mua, người ta cần thấy bạn giúp được họ."
+    ],
+    [
+     "Mỗi video đều hữu ích",
+     "Kênh giấu mặt mà video nào cũng hữu ích thì đã có sẵn niềm tin."
+    ],
+    [
+     "Thấy được quy trình",
+     "Người xem tin khi thấy rõ sản phẩm được làm ra thế nào."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "quay quy trình nấu từ nguyên liệu tươi"
+    ],
+    [
+     "Nails",
+     "quay cận từng bước làm móng"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau thật của khách đồng ý"
+    ],
+    [
+     "Mỹ phẩm",
+     "quay tem, hạn dùng, cách bảo quản"
+    ],
+    [
+     "Vlog",
+     "chia sẻ số liệu thật của kênh"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Bằng chứng thật (trước và sau, đánh giá có xin phép) thay cho khuôn mặt."
+   ],
+   "ind_title": "Cách cho khách thấy"
+  },
+  {
+   "kicker": "Cách 1 – 2",
+   "title": "<m>Tài liệu</m> và tiếp thị liên kết",
+   "items": [
+    [
+     "Bán tài liệu, mẫu có sẵn",
+     "Mẫu lịch đăng bài, câu lệnh AI, danh sách kiểm tra, bảng tính. Làm 1 lần, bán nhiều lần. Nên bắt đầu từ đây."
+    ],
+    [
+     "Thử trước khi làm",
+     "Tặng miễn phí bản rút gọn, xem bao nhiêu người quan tâm rồi mới làm bản đầy đủ."
+    ],
+    [
+     "Tiếp thị liên kết",
+     "Chỉ giới thiệu thứ mình thật sự dùng, nói rõ có hoa hồng để giữ lòng tin."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "bộ công thức nước chấm"
+    ],
+    [
+     "Nails",
+     "bảng mẫu móng theo mùa"
+    ],
+    [
+     "Tiệm tóc",
+     "checklist chăm tóc sau uốn"
+    ],
+    [
+     "Mỹ phẩm",
+     "bảng chọn sản phẩm theo loại da"
+    ],
+    [
+     "Vlog",
+     "mẫu sổ kế hoạch tuần, đồ quay vlog mình dùng"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Không giới thiệu thứ mình chưa dùng, dù hoa hồng cao."
+   ],
+   "ind_title": "Tài liệu có thể bán"
+  },
+  {
+   "kicker": "Cách 3 – 4",
+   "title": "<m>Dịch vụ</m> và khoá học nhỏ",
+   "items": [
+    [
+     "Nhận làm dịch vụ",
+     "Viết nội dung, dựng video, quản lý kênh cho shop. Kênh của bạn là hồ sơ năng lực rõ nhất."
+    ],
+    [
+     "Khoá học nhỏ",
+     "Quay màn hình hướng dẫn từng bước là đủ. Bắt đầu bằng khoá ngắn, giá vừa phải, giải đúng 1 vấn đề."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "dạy nấu 3 món bán chạy cho người mở quán"
+    ],
+    [
+     "Nails",
+     "khoá vẽ móng cơ bản cho người mới"
+    ],
+    [
+     "Tiệm tóc",
+     "dạy sấy, tạo kiểu tại nhà"
+    ],
+    [
+     "Mỹ phẩm",
+     "tư vấn chọn sản phẩm 1:1"
+    ],
+    [
+     "Vlog",
+     "dựng vlog cho người khác"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Khoá học chỉ giải 1 vấn đề sẽ dễ bán hơn khoá dạy 'tất cả'."
+   ],
+   "ind_title": "Dịch vụ, khoá học theo ngành"
+  },
+  {
+   "kicker": "Cách 5 – 6",
+   "title": "<m>Hợp tác</m> và sản phẩm của mình",
+   "items": [
+    [
+     "Hợp tác với thương hiệu",
+     "Thương hiệu nhìn mức tương tác và độ đúng người xem, không chỉ số người theo dõi. Kênh nhỏ có ngách rõ vẫn nhận được hợp tác."
+    ],
+    [
+     "Bán sản phẩm của chính mình",
+     "Tiệm bánh, xưởng thủ công, đồ handmade: quay tay và quy trình là đủ."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "hợp tác với thương hiệu gia vị, dụng cụ bếp"
+    ],
+    [
+     "Nails",
+     "hợp tác với hãng sơn móng"
+    ],
+    [
+     "Tiệm tóc",
+     "hợp tác với hãng chăm sóc tóc"
+    ],
+    [
+     "Mỹ phẩm",
+     "hợp tác với thương hiệu mỹ phẩm hợp ngách"
+    ],
+    [
+     "Vlog",
+     "hợp tác với app, đồ dùng hằng ngày"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Bài hợp tác ghi rõ là hợp tác. Giữ lòng tin quan trọng hơn 1 hợp đồng."
+   ],
+   "ind_title": "Hợp tác hợp ngành"
+  },
+  {
+   "kicker": "Thứ tự",
+   "title": "Đi từ <m>miễn phí</m> đến trả phí",
+   "items": [
+    [
+     "Bước 1: tài liệu miễn phí",
+     "Xem người xem có quan tâm thật không."
+    ],
+    [
+     "Bước 2: tài liệu trả phí",
+     "Thử xem người xem có sẵn sàng trả tiền chưa."
+    ],
+    [
+     "Bước 3: dịch vụ hoặc khoá học",
+     "Khi đã có người tin và mua bước 2."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "công thức miễn phí → bộ công thức → lớp dạy nấu"
+    ],
+    [
+     "Nails",
+     "bảng mẫu miễn phí → bộ mẫu theo mùa → khoá vẽ móng"
+    ],
+    [
+     "Tiệm tóc",
+     "checklist miễn phí → hướng dẫn chi tiết → tư vấn"
+    ],
+    [
+     "Mỹ phẩm",
+     "bảng chọn miễn phí → bộ chu trình → tư vấn 1:1"
+    ],
+    [
+     "Vlog",
+     "mẫu sổ miễn phí → bộ mẫu → khoá dựng vlog"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Mỗi bước là một lần thử. Đừng làm khoá học trước khi có người hỏi."
+   ],
+   "ind_title": "Bậc thang theo ngành"
+  }
+ ],
+ "final": {
+  "title": "<m>6 cách</m> kiếm tiền",
+  "check": [
+   "Bán tài liệu, mẫu có sẵn",
+   "Tiếp thị liên kết",
+   "Nhận làm dịch vụ",
+   "Khoá học nhỏ",
+   "Hợp tác thương hiệu",
+   "Bán sản phẩm của mình"
+  ],
+  "task": "Chọn 1 tài liệu nhỏ bạn làm được trong 1 buổi, tặng miễn phí cuối bài tuần này.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "478",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me2",
+  "side": "R",
+  "palette": "pink",
+  "icons": [
+   "f:handshake",
+   "k:heart3d",
+   "f:money-bag"
+  ]
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "slug": "01-ngai-quay",
+ "style": "A",
+ "bg": "324",
+ "cover": {
+  "lead": "bật quay rồi lại tắt?",
+  "w1": "người",
+  "w2": "ngại quay",
+  "cards": [
+   [
+    "người mới",
+    "thấy mặt mình là ",
+    "muốn trốn",
+    ""
+   ],
+   [
+    "chủ tiệm tóc",
+    "không quay mặt thì quay gì?",
+    "",
+    ""
+   ]
+  ],
+  "pill": "7 bước ra video đầu tiên, không lộ mặt"
+ },
+ "slides": [
+  {
+   "kicker": "Bước 1–2",
+   "title": "Đổi <m>nhân vật chính</m>",
+   "items": [
+    [
+     "Cho đôi tay làm nhân vật",
+     "Người xem cần thấy việc được làm, không cần thấy mặt bạn. Quay từ trên xuống hoặc ngang vai, khung hình chỉ có tay và đồ vật."
+    ],
+    [
+     "Chọn việc tay đã quen",
+     "Việc làm mỗi ngày thì động tác tự nhiên, không gượng. Đừng dựng cảnh mới, quay đúng việc đang làm ở tiệm."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "tay rưới nước sốt lên đĩa cơm, cận từ trên xuống"
+    ],
+    [
+     "Nails",
+     "tay sơn lớp top coat, cận sát móng"
+    ],
+    [
+     "Tiệm tóc",
+     "tay chải và tỉa ngọn tóc, quay ngang vai thợ"
+    ],
+    [
+     "Mỹ phẩm",
+     "nhỏ serum lên mu bàn tay rồi thoa đều"
+    ],
+    [
+     "Vlog",
+     "tay pha cà phê buổi sáng, rót vào ly"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Dọn đồ thừa khỏi khung trước khi quay. Mặt bàn gọn là video nhìn chuyên nghiệp hơn hẳn."
+   ]
+  },
+  {
+   "kicker": "Bước 3",
+   "title": "<m>Ánh sáng</m> cửa sổ",
+   "items": [
+    [
+     "Quay cạnh cửa sổ",
+     "Ánh sáng tự nhiên chiếu ngang làm đồ vật rõ khối và đúng màu, không cần mua đèn."
+    ],
+    [
+     "Tránh nắng gắt",
+     "Kéo rèm mỏng để tản sáng, hoặc quay buổi sáng, buổi chiều khi nắng dịu."
+    ],
+    [
+     "Tắt đèn trần vàng",
+     "Đèn vàng trộn với ánh sáng cửa sổ làm màu da, màu món bị lệch."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "bày món ở bàn sát cửa, quay trước giờ mở bán"
+    ],
+    [
+     "Nails",
+     "kê bàn làm móng gần cửa, màu sơn lên đúng màu thật"
+    ],
+    [
+     "Tiệm tóc",
+     "khách ngồi quay lưng ra cửa, tóc bắt sáng óng"
+    ],
+    [
+     "Mỹ phẩm",
+     "quay kết cấu kem dưới ánh cửa sổ, thấy rõ độ bóng"
+    ],
+    [
+     "Vlog",
+     "góc bàn làm việc lúc 8 giờ sáng"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Quay ngược sáng (cửa sổ nằm sau đồ vật) làm đồ vật bị tối đen."
+   ]
+  },
+  {
+   "kicker": "Bước 4",
+   "title": "<m>3 dòng chữ</m> thay lời nói",
+   "items": [
+    [
+     "Công thức 1 cảnh + 3 dòng",
+     "Dòng 1 nêu vấn đề, dòng 2 cách làm, dòng 3 kết quả hoặc lời nhắn. Video 15 giây là đủ."
+    ],
+    [
+     "Đọc to 1 lần",
+     "Viết xong đọc to. Câu nào phải lấy hơi giữa chừng là còn dài, cắt đến khi đọc 1 hơi là xong."
+    ]
+   ],
+   "ind_title": "Mẫu 3 dòng chữ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "Sườn khô, không thấm? · bí quyết ở lúc ướp · mềm tới miếng cuối"
+    ],
+    [
+     "Nails",
+     "Móng tróc sau 1 tuần? · lỗi nằm ở lớp base · làm đúng giữ lâu hơn"
+    ],
+    [
+     "Tiệm tóc",
+     "Tóc xơ sau tẩy · 3 bước ủ tại tiệm · trước và sau 1 lần"
+    ],
+    [
+     "Mỹ phẩm",
+     "Da dầu sợ bết? · xem kết cấu này · thấm sau 1 phút"
+    ],
+    [
+     "Vlog",
+     "Làm ở nhà vẫn năng suất · 3 việc trước 9 giờ · thử 1 việc thôi"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Câu mở đầu nói đúng nỗi lo của khách, không chào hỏi, không giới thiệu tiệm."
+   ]
+  },
+  {
+   "kicker": "Bước 5–6",
+   "title": "Chữ dễ đọc, <m>âm thanh</m> thật",
+   "items": [
+    [
+     "Chữ đậm, có nền",
+     "Chọn chữ từ Bold trở lên, có nền hoặc viền. Đặt ở khoảng giữa màn hình, tránh mép phải và đáy vì bị nút bấm che."
+    ],
+    [
+     "Giữ tiếng động thật",
+     "Tiếng xào, tiếng kéo, tiếng giũa móng giữ người xem lại. Nhạc nền để nhỏ hơn tiếng động."
+    ],
+    [
+     "Cần lời thì thu riêng",
+     "Thu giọng đọc sau khi quay, hoặc dùng giọng đọc chữ. Không phải nói trước máy."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "tiếng chảo xèo khi đổ trứng"
+    ],
+    [
+     "Nails",
+     "tiếng giũa móng, tiếng cạch nắp chai sơn"
+    ],
+    [
+     "Tiệm tóc",
+     "tiếng kéo cắt, tiếng máy sấy"
+    ],
+    [
+     "Mỹ phẩm",
+     "tiếng mở nắp hũ, bóp tuýp kem"
+    ],
+    [
+     "Vlog",
+     "tiếng mưa ngoài cửa, tiếng gõ phím"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Xem lại trên điện thoại, âm lượng vừa phải, đúng như người xem. Chữ bị che chỉ thấy khi xem kiểu này."
+   ]
+  },
+  {
+   "kicker": "Bước 7",
+   "title": "Đăng <m>video đầu tiên</m>",
+   "items": [
+    [
+     "Ngại người quen? Tách tài khoản",
+     "Lập tài khoản mới, tách khỏi tài khoản cá nhân. Khi đủ tự tin mới chia sẻ cho bạn bè cũng chưa muộn."
+    ],
+    [
+     "Mục tiêu là đăng, không phải viral",
+     "3 video đầu để luyện tay. Đăng xong mới biết cần sửa gì."
+    ],
+    [
+     "Chốt lịch cố định",
+     "Ví dụ thứ 2, 4, 6, cùng một khung giờ, để thành thói quen."
+    ]
+   ],
+   "ind_title": "Video đầu tiên nên là",
+   "ind": [
+    [
+     "Nhà hàng",
+     "món bán chạy nhất, từ sơ chế đến lên đĩa"
+    ],
+    [
+     "Nails",
+     "1 mẫu móng từ đầu đến cuối, tua nhanh"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau 1 kiểu uốn"
+    ],
+    [
+     "Mỹ phẩm",
+     "1 sản phẩm, 3 lý do nên dùng"
+    ],
+    [
+     "Vlog",
+     "buổi sáng của tui trong 15 giây"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Video hữu ích được lưu nhiều hơn video có mặt người. Người xem cần nội dung, không cần thấy mặt."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Tóm lại <m>7 bước</m>",
+  "check": [
+   "Cho đôi tay làm nhân vật",
+   "Chọn việc tay đã quen",
+   "Quay cạnh cửa sổ",
+   "1 cảnh + 3 dòng chữ",
+   "Chữ đậm, tránh vùng nút bấm",
+   "Giữ tiếng động thật, nhạc nhỏ",
+   "Đăng, không chờ hoàn hảo"
+  ],
+  "task": "Hôm nay quay 15 giây đôi tay đang làm việc quen nhất, chèn 3 dòng chữ, đăng lên.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cảnh quay đầu tiên."
+ },
+ "theme": {
+  "bg": "324",
+  "cx": 1012,
+  "flip": 0,
+  "sticker": "me9",
+  "side": "R",
+  "palette": "pink",
+  "icons": [
+   "k:camera",
+   "k:clapper",
+   "f:movie-camera"
+  ]
+ }
+}

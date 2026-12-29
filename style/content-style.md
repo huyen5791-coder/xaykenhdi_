@@ -41,6 +41,7 @@ Ba trụ chủ đề:
 
 ## Caption đăng
 2–3 câu: nhắc lại lợi ích + CTA (nếu có) + 3–5 hashtag (#xaykenh #tiktoktips #kenhgiaumat …).
+Riêng caption carousel: không hashtag, CTA chung "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết." (xem `style/carousel-style.md`).
 
 ## Carousel
-_Chưa có dữ liệu từ đoạn chat carousel._ Khi chủ kênh gửi tóm tắt hoặc link artifact, bổ sung mục này (số slide, bố cục, font, cách đặt hook slide 1, slide CTA).
+Xem `style/carousel-style.md` (style guide carousel, rút từ 12 bài đã làm + số liệu Fanpage 09–12/2026).

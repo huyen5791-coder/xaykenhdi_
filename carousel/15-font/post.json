@@ -1,0 +1,278 @@
+{
+ "slug": "15-font",
+ "style": "B",
+ "bg": "568",
+ "cover": {
+  "photo": "bookshop.png",
+  "rows": [
+   [
+    "w",
+    "14 font",
+    {
+     "fs": 190,
+     "adv": 170,
+     "hl": 1
+    }
+   ],
+   [
+    "s",
+    "tiếng Việt đẹp",
+    {
+     "dx": 90,
+     "dy": 0,
+     "fs": 160,
+     "adv": 150
+    }
+   ]
+  ],
+  "box": "đủ dấu, đọc rõ<br>trên điện thoại",
+  "y0": 330,
+  "bx": 70,
+  "by": 170
+ },
+ "slides": [
+  {
+   "kicker": "Vì sao lỗi",
+   "title": "Font <m>thiếu dấu</m> tiếng Việt",
+   "items": [
+    [
+     "Font nước ngoài đẹp nhưng thiếu dấu",
+     "Chữ 'ữ' thành ô vuông, dấu hỏi lệch sang chữ bên cạnh."
+    ],
+    [
+     "Câu thử 5 giây",
+     "Gõ câu có nhiều dấu trước khi chọn font. Đủ dấu, dấu nằm đúng chỗ mới dùng."
+    ],
+    [
+     "Sửa sau mất thêm nửa tiếng",
+     "Kiểm tra trước khi xuất ảnh, đỡ phải làm lại."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Bún chả nướng – đặt bàn hôm nay'"
+    ],
+    [
+     "Nails",
+     "'Sơn thạch, đính đá – ưu đãi cuối tuần'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Uốn, nhuộm, phục hồi tóc hư'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Kem chống nắng dưỡng ẩm, không bết'"
+    ],
+    [
+     "Vlog",
+     "'Một ngày ở Đà Lạt: mưa, sương, cà phê'"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Nhìn trên máy tính thấy ổn mà không xem lại trên điện thoại."
+   ],
+   "ind_title": "Câu thử nên gõ theo ngành"
+  },
+  {
+   "kicker": "Kiểu 1 – 2",
+   "title": "<m>Sang trọng</m> và <m>hiện đại</m>",
+   "items": [
+    [
+     "Sang trọng (có chân)",
+     "Playfair Display, Lora, Cormorant Garamond. Hợp tiêu đề, menu, bảng giá cao cấp."
+    ],
+    [
+     "Hiện đại (không chân)",
+     "Be Vietnam Pro, Montserrat, Inter. Hợp bảng giá, hướng dẫn, chữ trên video."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "menu nhà hàng: Playfair Display + Be Vietnam Pro"
+    ],
+    [
+     "Nails",
+     "bảng giá tiệm nail: Lora + Montserrat"
+    ],
+    [
+     "Tiệm tóc",
+     "bảng dịch vụ tóc: Cormorant Garamond + Inter"
+    ],
+    [
+     "Mỹ phẩm",
+     "bao bì, bảng thành phần: Be Vietnam Pro"
+    ],
+    [
+     "Vlog",
+     "phụ đề vlog: Montserrat đậm"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Font có chân nét mảnh chỉ dùng cho chữ lớn. Chữ nhỏ dùng font không chân."
+   ],
+   "ind_title": "Ví dụ phối theo ngành"
+  },
+  {
+   "kicker": "Kiểu 3 – 4",
+   "title": "<m>Dễ thương</m> và <m>viết tay</m>",
+   "items": [
+    [
+     "Dễ thương",
+     "Quicksand, Nunito, Baloo 2. Nét tròn, mềm, hợp nội dung vui."
+    ],
+    [
+     "Viết tay",
+     "Dancing Script, Pacifico, Patrick Hand. Chỉ dùng 1 – 3 chữ để nhấn, không dùng cho đoạn dài."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "bảng món tráng miệng: Baloo 2"
+    ],
+    [
+     "Nails",
+     "tên bộ sưu tập móng: Dancing Script"
+    ],
+    [
+     "Tiệm tóc",
+     "chữ 'trước – sau': Patrick Hand"
+    ],
+    [
+     "Mỹ phẩm",
+     "nhãn 'mới về': Pacifico"
+    ],
+    [
+     "Vlog",
+     "tiêu đề nhật ký: Quicksand"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Viết cả đoạn bằng font viết tay. Đẹp nhưng không ai đọc kịp."
+   ],
+   "ind_title": "Ví dụ theo ngành"
+  },
+  {
+   "kicker": "Kiểu 5",
+   "title": "<m>Tiêu đề</m> và cách phối",
+   "items": [
+    [
+     "Font tiêu đề",
+     "Oswald, Barlow Condensed, Be Vietnam Pro bản đậm nhất. Chữ cao, gọn, đọc nhanh."
+    ],
+    [
+     "Phối tối đa 2 font",
+     "1 font tiêu đề + 1 font nội dung. Thêm font thứ 3 dễ rối."
+    ],
+    [
+     "Thử dấu với chữ in hoa",
+     "Một số font tiêu đề thiếu dấu ở chữ in hoa như 'Ấ', 'Ữ'."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'COMBO TRƯA' bằng Oswald"
+    ],
+    [
+     "Nails",
+     "'ƯU ĐÃI THỨ 4' bằng Barlow Condensed"
+    ],
+    [
+     "Tiệm tóc",
+     "'PHỤC HỒI TÓC' bằng Be Vietnam Pro đậm"
+    ],
+    [
+     "Mỹ phẩm",
+     "'SALE CUỐI TUẦN' bằng Oswald"
+    ],
+    [
+     "Vlog",
+     "'MỘT NGÀY CỦA TUI' bằng Barlow Condensed"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Gõ thử chữ in hoa có dấu trước khi chốt font tiêu đề."
+   ],
+   "ind_title": "Tiêu đề in hoa theo ngành"
+  },
+  {
+   "kicker": "Đọc rõ",
+   "title": "Chữ <m>đọc kịp</m> trên điện thoại",
+   "items": [
+    [
+     "Độ đậm từ Bold trở lên",
+     "Nét mảnh đẹp trên máy tính, lên điện thoại khi video đang chạy thì gần như không đọc kịp."
+    ],
+    [
+     "Có viền hoặc nền mờ",
+     "Chữ trắng trên nền sáng sẽ biến mất."
+    ],
+    [
+     "Tránh vùng nút bấm",
+     "Không đặt chữ ở mép phải và phần đáy màn hình."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "chữ trắng viền đen trên cảnh bếp"
+    ],
+    [
+     "Nails",
+     "chữ trên nền khung màu nhạt"
+    ],
+    [
+     "Tiệm tóc",
+     "chữ đặt 1/3 trên, tránh vùng mặt khách"
+    ],
+    [
+     "Mỹ phẩm",
+     "chữ trên khung nền mờ cạnh sản phẩm"
+    ],
+    [
+     "Vlog",
+     "phụ đề giữa màn hình, nền mờ"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Xem lại trên điện thoại trước khi đăng, đúng như người xem."
+   ],
+   "ind_title": "Ví dụ theo ngành"
+  }
+ ],
+ "final": {
+  "title": "Chọn font <m>đủ dấu</m>",
+  "check": [
+   "Gõ câu thử nhiều dấu trước khi chọn",
+   "Tối đa 2 font mỗi thiết kế",
+   "Chữ nhỏ dùng font không chân",
+   "Viết tay chỉ cho 1 – 3 chữ",
+   "Chữ trên video từ Bold, có viền hoặc nền",
+   "Thử chữ in hoa có dấu"
+  ],
+  "task": "Mở ảnh bìa gần nhất, gõ câu thử nhiều dấu bằng font đang dùng, đổi font nếu lỗi.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "568",
+  "cx": 640,
+  "flip": 0,
+  "sticker": "me5",
+  "side": "R",
+  "palette": "lav",
+  "icons": [
+   "f:memo",
+   "f:pencil",
+   "f:artist-palette"
+  ]
+ }
+}

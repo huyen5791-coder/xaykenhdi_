@@ -1,0 +1,286 @@
+{
+ "slug": "09-khong-can-noi",
+ "style": "A",
+ "bg": "471",
+ "cover": {
+  "w1": "video",
+  "w2": "không nói",
+  "cards": [
+   [
+    "người mới",
+    "ngại ",
+    "người quen",
+    " xem"
+   ],
+   [
+    "chủ tiệm mỹ phẩm",
+    "ý tưởng nằm im trong máy",
+    "",
+    ""
+   ]
+  ],
+  "pill": "30 ngày, chỉ cần chữ, tay, màn hình",
+  "lines": [
+   [
+    "ngại",
+    "w"
+   ],
+   [
+    "lộ giọng",
+    "k"
+   ]
+  ],
+  "sub": "12 kiểu video không cần nói"
+ },
+ "slides": [
+  {
+   "kicker": "Tuần 1",
+   "title": "<m>Giới thiệu</m> bản thân",
+   "items": [
+    [
+     "Kênh giúp ai, làm gì",
+     "Video chữ: 'Kênh này dành cho…'. Người xem biết ngay theo dõi để được gì."
+    ],
+    [
+     "Không gian làm việc",
+     "Quay góc làm việc, đồ nghề, không cần mặt."
+    ],
+    [
+     "Vì sao bắt đầu",
+     "Chữ kể lý do trên cảnh tay đang làm việc."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "góc bếp lúc mở cửa + 'quán nhỏ, nấu như ở nhà'"
+    ],
+    [
+     "Nails",
+     "bàn làm móng, bảng màu + 'làm kỹ từng ngón'"
+    ],
+    [
+     "Tiệm tóc",
+     "dụng cụ trên bàn + 'chuyên cứu tóc hư'"
+    ],
+    [
+     "Mỹ phẩm",
+     "kệ hàng + 'chỉ bán món tự dùng thử'"
+    ],
+    [
+     "Vlog",
+     "bàn làm việc + 'ghi lại 1 năm làm tự do'"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Chưa tự tin thì lập tài khoản riêng. Đủ tự tin rồi chia sẻ bạn bè cũng chưa muộn."
+   ],
+   "ind_title": "Video tuần 1 (ví dụ)"
+  },
+  {
+   "kicker": "Tuần 2",
+   "title": "Chia sẻ <m>kiến thức</m>",
+   "items": [
+    [
+     "1 mẹo, 1 video",
+     "Cận tay làm mẫu, chữ ghi từng bước."
+    ],
+    [
+     "Danh sách",
+     "5 lỗi, 10 mẫu, 3 cách. Dễ lưu."
+    ],
+    [
+     "Quay màn hình",
+     "Cách đặt lịch, tra thông tin, dùng ứng dụng."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "mẹo giữ rau sống giòn lâu"
+    ],
+    [
+     "Nails",
+     "5 lỗi làm móng nhanh bong"
+    ],
+    [
+     "Tiệm tóc",
+     "3 cách buộc tóc khi tóc mỏng"
+    ],
+    [
+     "Mỹ phẩm",
+     "quay màn hình cách đọc thành phần"
+    ],
+    [
+     "Vlog",
+     "10 app dùng mỗi ngày"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Chữ hiện theo nhịp: mỗi dòng cách nhau chưa tới nửa giây và ở lại trên màn hình."
+   ]
+  },
+  {
+   "kicker": "Tuần 3",
+   "title": "<m>Kết nối</m> người xem",
+   "items": [
+    [
+     "Trả lời bình luận bằng chữ",
+     "Chụp bình luận, trả lời trên cảnh quay."
+    ],
+    [
+     "Cho người xem chọn",
+     "A hay B? Người xem bình luận để chọn."
+    ],
+    [
+     "Chuyện khách",
+     "Kể bằng chữ, chỉ quay tay và sản phẩm, xin phép khách trước."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "A hay B: phở bò tái hay chín?"
+    ],
+    [
+     "Nails",
+     "A hay B: móng nude hay móng thạch?"
+    ],
+    [
+     "Tiệm tóc",
+     "trả lời: 'tóc mỏng có uốn được không?'"
+    ],
+    [
+     "Mỹ phẩm",
+     "chuyện khách da nhạy cảm tìm được kem hợp"
+    ],
+    [
+     "Vlog",
+     "trả lời: 'bạn ghi sổ kiểu gì?'"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Câu hỏi càng dễ trả lời, người xem càng dễ bình luận."
+   ]
+  },
+  {
+   "kicker": "Tuần 4",
+   "title": "<m>Giữ nhịp</m>",
+   "items": [
+    [
+     "Làm lại bài tốt nhất",
+     "Cùng chủ đề, đổi cách thể hiện."
+    ],
+    [
+     "Ngày 19 và 26: số liệu thật",
+     "Dùng số liệu thật của kênh, kể cả khi còn ít. Người xem thích theo dõi hành trình thật hơn con số đẹp."
+    ],
+    [
+     "Tổng kết tháng",
+     "3 bài tốt nhất, 3 bài kém nhất và lý do."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'tháng đầu kênh quán: X lượt xem, Y khách nhắc tới video'"
+    ],
+    [
+     "Nails",
+     "'30 ngày làm kênh tiệm nail: điều tui học được'"
+    ],
+    [
+     "Tiệm tóc",
+     "'video trước và sau nào được lưu nhiều nhất'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'3 sản phẩm người xem hỏi nhiều nhất tháng'"
+    ],
+    [
+     "Vlog",
+     "'1 tháng vlog: con số thật'"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Số liệu phải thật. Không làm tròn cho đẹp."
+   ],
+   "ind_title": "Bài số liệu thật (ví dụ khung)"
+  },
+  {
+   "kicker": "Để video vẫn cuốn",
+   "title": "Chữ, <m>âm thanh</m>, quay hàng loạt",
+   "items": [
+    [
+     "Chữ hiện theo nhịp",
+     "Mỗi dòng hiện cách nhau chưa tới nửa giây và ở lại. Người xem đọc kịp mà không thấy chậm."
+    ],
+    [
+     "Âm thanh vẫn cần",
+     "Tiếng gõ phím, tiếng lật giấy, nhạc nền nhẹ giúp video không bị trống."
+    ],
+    [
+     "Quay hàng loạt",
+     "1 buổi quay đủ cảnh tay và màn hình cho cả tuần, ngày đăng chỉ cần ghép chữ."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "tiếng dao thớt, tiếng chảo xèo"
+    ],
+    [
+     "Nails",
+     "tiếng giũa, tiếng nắp chai sơn"
+    ],
+    [
+     "Tiệm tóc",
+     "tiếng kéo, tiếng máy sấy"
+    ],
+    [
+     "Mỹ phẩm",
+     "tiếng mở nắp hũ, xịt khoáng"
+    ],
+    [
+     "Vlog",
+     "tiếng mưa, gõ phím, lật sổ"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Nhạc quá to át tiếng động thật."
+   ],
+   "ind_title": "Âm thanh nên giữ"
+  }
+ ],
+ "final": {
+  "title": "<m>30 ngày</m> không cần nói",
+  "check": [
+   "Tuần 1: giới thiệu bản thân",
+   "Tuần 2: chia sẻ kiến thức",
+   "Tuần 3: kết nối người xem",
+   "Tuần 4: giữ nhịp, số liệu thật",
+   "Chữ theo nhịp, âm thanh nhẹ",
+   "Quay hàng loạt 1 buổi"
+  ],
+  "task": "Ngày 1: quay 10 giây góc làm việc, chèn 1 dòng 'Kênh này dành cho…' và đăng.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "471",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me2",
+  "side": "L",
+  "palette": "butter",
+  "icons": [
+   "f:zipper-mouth-face",
+   "k:chat3d",
+   "f:pencil"
+  ]
+ }
+}

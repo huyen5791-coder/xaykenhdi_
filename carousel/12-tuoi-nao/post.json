@@ -1,0 +1,281 @@
+{
+ "slug": "12-tuoi-nao",
+ "style": "A",
+ "bg": "923",
+ "cover": {
+  "w1": "kênh cho",
+  "w2": "mọi tuổi",
+  "cards": [
+   [
+    "chủ tiệm tóc",
+    "lớn tuổi rồi, ",
+    "ai xem",
+    ""
+   ],
+   [
+    "chị bán mỹ phẩm",
+    "không rành điện thoại",
+    "",
+    ""
+   ]
+  ],
+  "pill": "không cần trẻ, không cần lộ mặt",
+  "lines": [
+   [
+    "U40-50",
+    "k"
+   ],
+   [
+    "mới làm kênh",
+    "k"
+   ]
+  ],
+  "sub": "5 kênh cho mọi lứa tuổi"
+ },
+ "slides": [
+  {
+   "kicker": "Lợi thế",
+   "title": "<m>Kinh nghiệm</m> là nội dung",
+   "items": [
+    [
+     "Bạn biết điều người mới chưa biết",
+     "Nhiều năm đứng bếp, đứng tiệm là kho mẹo, kho chuyện."
+    ],
+    [
+     "Người xem tin người có nghề",
+     "Giải thích rõ, ví dụ thật, không cần chạy theo trend."
+    ],
+    [
+     "Không cần lộ mặt",
+     "Tay, đồ nghề, giọng nói là đủ."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "cách chọn thịt tươi của người đi chợ lâu năm"
+    ],
+    [
+     "Nails",
+     "cách giữ móng bền của thợ lâu năm"
+    ],
+    [
+     "Tiệm tóc",
+     "nhìn ngọn tóc đoán lỗi chăm tóc"
+    ],
+    [
+     "Mỹ phẩm",
+     "đọc bảng thành phần trong 1 phút"
+    ],
+    [
+     "Vlog",
+     "nhật ký trồng rau, nấu cơm mỗi ngày"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Đừng cố bắt trend của người trẻ. Nói điều bạn rành nhất bằng giọng của bạn."
+   ],
+   "ind_title": "Kinh nghiệm thành nội dung"
+  },
+  {
+   "kicker": "Dạng 1 – 3",
+   "title": "Dạng kênh <m>hợp</m> người có nghề",
+   "items": [
+    [
+     "Mẹo nghề",
+     "1 mẹo, 1 video, cận tay làm mẫu."
+    ],
+    [
+     "Hỏi đáp",
+     "Trả lời câu khách hỏi bằng kinh nghiệm thật."
+    ],
+    [
+     "Hậu trường",
+     "Một ngày ở tiệm, ở bếp, qua đôi tay."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "mẹo ninh xương trong veo"
+    ],
+    [
+     "Nails",
+     "'móng yếu có nên làm gel?'"
+    ],
+    [
+     "Tiệm tóc",
+     "hậu trường pha thuốc nhuộm"
+    ],
+    [
+     "Mỹ phẩm",
+     "'bôi kem trước hay sau serum?'"
+    ],
+    [
+     "Vlog",
+     "một ngày ở vườn qua đôi tay"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Mỗi câu khách hỏi là 1 video. Ghi lại ngay khi nghe."
+   ]
+  },
+  {
+   "kicker": "Dạng 4 – 5",
+   "title": "<m>Chuyện nghề</m> và nhật ký",
+   "items": [
+    [
+     "Chuyện nghề",
+     "Lần đầu vào nghề, vị khách nhớ nhất, bài học đắt giá. Kể bằng chữ hoặc giọng đọc."
+    ],
+    [
+     "Nhật ký chậm",
+     "Một việc mỗi ngày, quay cùng góc, cùng giờ. Người xem theo dõi vì sự đều đặn."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "chuyện mở quán từ một xe đẩy"
+    ],
+    [
+     "Nails",
+     "vị khách làm móng nhiều năm"
+    ],
+    [
+     "Tiệm tóc",
+     "bài học từ ca tóc hỏng đầu tiên"
+    ],
+    [
+     "Mỹ phẩm",
+     "lần đầu nhập hàng bị lỗ"
+    ],
+    [
+     "Vlog",
+     "nhật ký 100 ngày trồng rau ban công"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Chuyện thật phải thật. Xin phép khách trước khi kể."
+   ]
+  },
+  {
+   "kicker": "Đồ nghề",
+   "title": "Chỉ cần <m>điện thoại</m>",
+   "items": [
+    [
+     "Điện thoại + giá đỡ",
+     "Quay từ trên xuống hoặc ngang vai, để máy cố định."
+    ],
+    [
+     "Ánh sáng cửa sổ",
+     "Không cần đèn, quay ban ngày cạnh cửa."
+    ],
+    [
+     "Mic cài áo nếu có lời",
+     "Giọng rõ quan trọng hơn hình đẹp."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "giá đỡ trên kệ bếp, quay từ trên xuống"
+    ],
+    [
+     "Nails",
+     "giá kẹp trên đèn bàn làm móng"
+    ],
+    [
+     "Tiệm tóc",
+     "chân máy cạnh gương"
+    ],
+    [
+     "Mỹ phẩm",
+     "khay trắng đặt cạnh cửa sổ"
+    ],
+    [
+     "Vlog",
+     "giá đỡ trên bàn làm việc"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Lau camera trước khi quay. Ống kính dính dầu tay là hình mờ."
+   ],
+   "ind_title": "Cách đặt máy theo ngành"
+  },
+  {
+   "kicker": "Học dùng app",
+   "title": "Học từng <m>1 thao tác</m>",
+   "items": [
+    [
+     "Mỗi tuần học 1 việc",
+     "Tuần 1 cắt cảnh, tuần 2 chèn chữ, tuần 3 thêm nhạc, tuần 4 hẹn giờ đăng."
+    ],
+    [
+     "Nhờ người trẻ 1 buổi",
+     "Con cháu, nhân viên trẻ chỉ 1 buổi, bạn ghi lại các bước."
+    ],
+    [
+     "Lưu video hướng dẫn",
+     "Lưu lại để xem lại khi quên."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "video đầu: món tủ từ sơ chế đến lên đĩa"
+    ],
+    [
+     "Nails",
+     "video đầu: 1 bộ móng từ đầu đến cuối"
+    ],
+    [
+     "Tiệm tóc",
+     "video đầu: trước và sau 1 khách quen"
+    ],
+    [
+     "Mỹ phẩm",
+     "video đầu: 3 món bán chạy nhất tiệm"
+    ],
+    [
+     "Vlog",
+     "video đầu: 1 buổi sáng của tui"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Video đầu không cần đẹp. Đăng xong mới biết cần học gì tiếp."
+   ],
+   "ind_title": "Video đầu tiên nên là"
+  }
+ ],
+ "final": {
+  "title": "Bắt đầu ở <m>tuổi nào</m> cũng được",
+  "check": [
+   "Lấy kinh nghiệm làm nội dung",
+   "Chọn 1 trong 5 dạng: mẹo, hỏi đáp, hậu trường, chuyện nghề, nhật ký",
+   "Điện thoại, giá đỡ, ánh sáng cửa sổ",
+   "Mỗi tuần học 1 thao tác",
+   "Đăng video đầu khi chưa hoàn hảo"
+  ],
+  "task": "Ghi 5 câu khách hỏi bạn nhiều nhất. Đó là 5 video đầu tiên.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "923",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me11",
+  "side": "L",
+  "palette": "cream",
+  "icons": [
+   "f:glasses",
+   "f:potted-plant",
+   "k:star3d"
+  ]
+ }
+}

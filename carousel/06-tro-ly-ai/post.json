@@ -1,0 +1,260 @@
+{
+ "slug": "06-tro-ly-ai",
+ "style": "B",
+ "bg": "478",
+ "cover": {
+  "lead": "làm kênh một mình?",
+  "tiles": "trợ lý AI",
+  "big": "6 việc<br>giao AI<br>làm ngay",
+  "note": "dán ghi chú lộn xộn,<br>ra bản nháp gọn"
+ },
+ "slides": [
+  {
+   "kicker": "Việc 1 – 2",
+   "title": "<m>Ý tưởng</m> và <m>kịch bản</m>",
+   "items": [
+    [
+     "Lên 30 ý tưởng",
+     "Đưa trợ lý AI thông tin ngành, khách hàng và 10 câu khách hay hỏi, xin 30 ý chia theo dạng bài."
+    ],
+    [
+     "Viết kịch bản theo khung",
+     "Yêu cầu đúng khung: câu mở đầu, 3 ý chính, lời kêu gọi. Xin 3 phương án câu mở đầu để chọn."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'Quán bún chả, khách văn phòng 25 – 35 tuổi. Cho 30 ý video không lộ mặt.'"
+    ],
+    [
+     "Nails",
+     "'Viết kịch bản 30 giây: 3 lỗi khiến móng gel bong sớm.'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Cho 3 câu mở đầu cho video trước và sau phục hồi tóc.'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Liệt kê 10 câu khách da dầu hay hỏi khi chọn kem chống nắng.'"
+    ],
+    [
+     "Vlog",
+     "'Lên 7 ý vlog một ngày làm việc ở nhà.'"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Nói rõ ngành, khách, giọng văn. Càng rõ, bản nháp càng dùng được ngay."
+   ],
+   "ind_title": "Câu lệnh mẫu theo ngành"
+  },
+  {
+   "kicker": "Việc 3",
+   "title": "Caption <m>3 bản</m>",
+   "items": [
+    [
+     "Một nội dung, 3 bản",
+     "Bản ngắn, bản kể chuyện, bản kiến thức. Chọn bản hợp nền tảng."
+    ],
+    [
+     "Mở bằng 1 cảnh quen",
+     "Yêu cầu câu đầu là 1 cảnh khách nhận ra mình, ví dụ '9 giờ tối, tiệm vừa đóng cửa…'."
+    ],
+    [
+     "Tự sửa lại giọng",
+     "Đọc lại, đổi từ cho giống cách bạn nói, bỏ câu sáo rỗng."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "'12 giờ trưa, cả phòng vẫn chưa biết ăn gì…'"
+    ],
+    [
+     "Nails",
+     "'Mới làm móng 5 ngày đã bong 1 ngón…'"
+    ],
+    [
+     "Tiệm tóc",
+     "'Sấy xong 10 phút, tóc lại xẹp lép…'"
+    ],
+    [
+     "Mỹ phẩm",
+     "'Đứng trước kệ kem chống nắng 20 phút vẫn chưa chọn được…'"
+    ],
+    [
+     "Vlog",
+     "'Chuông báo thức kêu lần thứ 3…'"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Đăng nguyên bản AI viết. Đọc lên không giống bạn, người xem nhận ra ngay."
+   ],
+   "ind_title": "Cảnh quen để mở caption"
+  },
+  {
+   "kicker": "Việc 4",
+   "title": "Slide, <m>ảnh bìa</m>, carousel",
+   "items": [
+    [
+     "Ghi chú lộn xộn thành slide",
+     "Dán ghi chú vào, xin bố cục từng slide: tiêu đề, 3 ý, ví dụ."
+    ],
+    [
+     "Ấn phẩm marketing",
+     "Ảnh bìa, tài liệu giới thiệu 1 trang, carousel Instagram."
+    ],
+    [
+     "Kiểm tra dấu tiếng Việt",
+     "Xem lại chữ có dấu trên điện thoại trước khi đăng."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "thực đơn 1 trang, ảnh combo trưa"
+    ],
+    [
+     "Nails",
+     "bảng giá và 6 mẫu móng đang được chọn nhiều"
+    ],
+    [
+     "Tiệm tóc",
+     "bảng giá dịch vụ, ảnh trước và sau"
+    ],
+    [
+     "Mỹ phẩm",
+     "carousel chọn kem theo loại da"
+    ],
+    [
+     "Vlog",
+     "ảnh bìa đồng bộ cho 9 video gần nhất"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Dùng lại câu mở đầu của video làm chữ trên ảnh bìa."
+   ],
+   "ind_title": "Ấn phẩm nên làm trước"
+  },
+  {
+   "kicker": "Việc 5",
+   "title": "<m>Lịch đăng</m> cả tháng",
+   "items": [
+    [
+     "Xin lịch 4 tuần",
+     "Đưa số bài mỗi tuần và giờ đăng, xin lịch xen kẽ dạng bài."
+    ],
+    [
+     "Gắn ngày đặc biệt",
+     "Thêm ngày lễ, mùa cao điểm của ngành vào lịch."
+    ],
+    [
+     "Xuất ra bảng",
+     "Xin dạng bảng để dán vào bảng tính theo dõi."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "mùa liên hoan cuối năm, Tết"
+    ],
+    [
+     "Nails",
+     "trước 8/3, 20/10 và Tết"
+    ],
+    [
+     "Tiệm tóc",
+     "tháng Chạp trước Tết, mùa tốt nghiệp"
+    ],
+    [
+     "Mỹ phẩm",
+     "mùa hè cho kem chống nắng, các ngày sale lớn"
+    ],
+    [
+     "Vlog",
+     "đầu tháng, đầu năm: video kế hoạch"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Lịch chỉ là khung. Tuần nào có câu khách hỏi mới thì thay vào."
+   ],
+   "ind_title": "Ngày nên đưa vào lịch"
+  },
+  {
+   "kicker": "Việc 6",
+   "title": "Trả lời <m>câu khách hay hỏi</m>",
+   "items": [
+    [
+     "Soạn 5 câu trả lời mẫu",
+     "Lưu làm tin nhắn nhanh. Trả lời bình luận, tin nhắn chỉ còn vài giây."
+    ],
+    [
+     "Đưa thông tin thật",
+     "Đưa AI giá, giờ mở cửa, chính sách thật. Không để AI tự đoán."
+    ],
+    [
+     "Câu hỏi thành ý tưởng",
+     "Mỗi câu khách hỏi là 1 video mới."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "có giao hàng không, có chỗ để xe không"
+    ],
+    [
+     "Nails",
+     "giữ được bao lâu, móng yếu làm được không"
+    ],
+    [
+     "Tiệm tóc",
+     "uốn có hư tóc không, mất bao lâu"
+    ],
+    [
+     "Mỹ phẩm",
+     "da nhạy cảm dùng được không, hàng có chính hãng không"
+    ],
+    [
+     "Vlog",
+     "quay bằng máy gì, dựng bằng app gì"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Kiểm tra lại mọi con số, giá, thông tin AI viết trước khi đăng."
+   ],
+   "ind_title": "Câu khách hay hỏi (ví dụ)"
+  }
+ ],
+ "final": {
+  "title": "6 việc giao <m>trợ lý AI</m>",
+  "check": [
+   "Lên 30 ý tưởng",
+   "Viết kịch bản theo khung",
+   "Caption 3 bản",
+   "Slide, ảnh bìa, carousel",
+   "Lịch đăng cả tháng",
+   "Trả lời câu khách hay hỏi"
+  ],
+  "task": "Giao thử 1 việc hôm nay: xin 30 ý tưởng cho ngành của bạn, chọn ra 5 ý quay tuần này.",
+  "cta": "Lưu lại để làm theo. Comment \"AI\", tui gửi file câu lệnh mẫu cho 6 việc này."
+ },
+ "theme": {
+  "bg": "478",
+  "cx": 1012,
+  "flip": 0,
+  "sticker": "me11",
+  "side": "R",
+  "palette": "rose",
+  "icons": [
+   "f:robot",
+   "f:sparkles",
+   "f:laptop"
+  ]
+ }
+}

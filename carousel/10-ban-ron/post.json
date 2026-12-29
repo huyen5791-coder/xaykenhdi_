@@ -1,0 +1,276 @@
+{
+ "slug": "10-ban-ron",
+ "style": "A",
+ "bg": "568",
+ "cover": {
+  "lead": "Xây kênh cho",
+  "w1": "người",
+  "w2": "bận rộn",
+  "cards": [
+   [
+    "chủ tiệm",
+    "mai mình cũng ",
+    "phải làm",
+    ""
+   ],
+   [
+    "hôm sau",
+    "rồi lại đông khách",
+    "",
+    ""
+   ]
+  ],
+  "pill": "2 tiếng mỗi tuần ra 6 – 8 bài",
+  "lines": [
+   [
+    "người",
+    "w"
+   ],
+   [
+    "bận rộn",
+    "k"
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "kicker": "Sự thật",
+   "title": "Không thiếu thời gian, <m>chọn sai dạng</m>",
+   "items": [
+    [
+     "Dạng tốn thời gian",
+     "Video phải dựng cảnh riêng, nói nhiều, quay đi quay lại."
+    ],
+    [
+     "Dạng quay trong lúc làm",
+     "Quay ngay khi đang làm việc, dựng trong 5 – 20 phút."
+    ],
+    [
+     "2 tiếng mỗi tuần",
+     "Đủ cho 6 – 8 bài nếu chọn đúng dạng nội dung."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "điện thoại trên kệ, quay cảnh ra món giờ trưa"
+    ],
+    [
+     "Nails",
+     "kẹp điện thoại trên đèn bàn, quay tay làm móng (xin phép)"
+    ],
+    [
+     "Tiệm tóc",
+     "chân máy cạnh gương, quay lúc sấy tạo kiểu"
+    ],
+    [
+     "Mỹ phẩm",
+     "quay tay đóng đơn trong lúc soạn hàng"
+    ],
+    [
+     "Vlog",
+     "để máy quay tua nhanh cả buổi làm việc"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Luôn xin phép khách trước khi quay, chỉ quay tay, tóc, móng."
+   ],
+   "ind_title": "Quay ngay trong lúc làm"
+  },
+  {
+   "kicker": "Kế hoạch",
+   "title": "Chia <m>2 tiếng</m> thế nào",
+   "items": [
+    [
+     "Trong tuần: quay rải",
+     "Mỗi ngày quay 2 – 3 cảnh ngắn trong lúc làm, không tính vào 2 tiếng."
+    ],
+    [
+     "1 buổi tối: 2 tiếng",
+     "Khoảng 30 phút chọn cảnh, 60 phút dựng 6 – 8 video, 30 phút viết mô tả và hẹn giờ (gợi ý)."
+    ],
+    [
+     "Dựng bằng 1 mẫu",
+     "Kiểu chữ, màu, nhạc cố định để mỗi video chỉ 5 – 20 phút."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "món đầu tiên ra lò · bếp lúc cao điểm"
+    ],
+    [
+     "Nails",
+     "mỗi bộ móng xong quay cận 5 giây"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau của khách đồng ý quay"
+    ],
+    [
+     "Mỹ phẩm",
+     "hàng mới về · đơn đặc biệt"
+    ],
+    [
+     "Vlog",
+     "cảnh buổi sáng · cảnh buổi tối"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Tạo album 'Quay tuần này' trong điện thoại, quay xong bỏ vào ngay."
+   ],
+   "ind_title": "Cảnh quay rải trong tuần"
+  },
+  {
+   "kicker": "Tiết kiệm 1 – 2",
+   "title": "<m>Hẹn giờ</m> và <m>file gốc</m>",
+   "items": [
+    [
+     "Hẹn giờ đăng cả tuần",
+     "Facebook và Instagram trong Meta Business Suite, TikTok khi đăng từ máy tính."
+    ],
+    [
+     "Đăng nhiều nơi bằng file gốc",
+     "Video tải về từ TikTok có logo. Instagram từng nói sẽ ít đề xuất video mang logo ứng dụng khác."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "TikTok + Reels + trang Facebook của quán"
+    ],
+    [
+     "Nails",
+     "TikTok + Reels + nhóm khách quen"
+    ],
+    [
+     "Tiệm tóc",
+     "TikTok + Reels + Facebook"
+    ],
+    [
+     "Mỹ phẩm",
+     "TikTok + Reels + video trên sàn"
+    ],
+    [
+     "Vlog",
+     "TikTok + Reels + Shorts"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Tải video từ TikTok về đăng Reels, dính logo nên được đề xuất ít."
+   ],
+   "ind_title": "1 video, 3 nơi đăng"
+  },
+  {
+   "kicker": "Tiết kiệm 3 – 4",
+   "title": "<m>Tin nhắn nhanh</m> và ghi chú",
+   "items": [
+    [
+     "Lưu sẵn 5 tin nhắn nhanh",
+     "Cho 5 câu khách hay hỏi. Trả lời bình luận, tin nhắn chỉ còn vài giây."
+    ],
+    [
+     "Ghi chú 'Câu khách hỏi'",
+     "Khách hỏi gì ghi lại ngay. Cuối tuần đó là danh sách ý tưởng."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "giờ mở cửa + thực đơn"
+    ],
+    [
+     "Nails",
+     "bảng giá + cách đặt lịch"
+    ],
+    [
+     "Tiệm tóc",
+     "giá theo độ dài tóc + giờ còn trống"
+    ],
+    [
+     "Mỹ phẩm",
+     "cách chọn theo loại da + phí giao hàng"
+    ],
+    [
+     "Vlog",
+     "danh sách đồ mình dùng"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Đến giờ bài tự lên, bạn chỉ cần vào trả lời bình luận."
+   ],
+   "ind_title": "Tin nhắn nhanh mẫu"
+  },
+  {
+   "kicker": "Tuần mẫu",
+   "title": "<m>6 – 8 bài</m> từ 1 tuần làm việc",
+   "items": [
+    [
+     "Xen kẽ dạng bài",
+     "Hướng dẫn, hậu trường, trước và sau, hỏi đáp, bán hàng."
+    ],
+    [
+     "Ưu tiên dạng quay trong lúc làm",
+     "Không cần cảnh dựng riêng, không cần nói trước máy."
+    ]
+   ],
+   "ind": [
+    [
+     "Nhà hàng",
+     "món mới · bếp sáng sớm · combo trưa · hỏi đáp · bàn tiệc · chuyện khách"
+    ],
+    [
+     "Nails",
+     "5 mẫu tuần · tay sơn · trước và sau · hỏi đáp · ưu đãi · màu mới"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau · sấy · pha màu · hỏi đáp · gói phục hồi · khách quen"
+    ],
+    [
+     "Mỹ phẩm",
+     "hàng mới · kết cấu · đóng đơn · hỏi đáp · set quà · review"
+    ],
+    [
+     "Vlog",
+     "sáng · làm việc · ăn trưa · tối · hỏi đáp · tổng kết"
+    ]
+   ],
+   "tip": [
+    "NHỚ",
+    "Các bạn không thiếu thời gian, chỉ đang chọn dạng nội dung tốn thời gian."
+   ],
+   "ind_title": "Tuần mẫu theo ngành"
+  }
+ ],
+ "final": {
+  "title": "<m>2 tiếng</m> mỗi tuần",
+  "check": [
+   "Chọn dạng quay trong lúc làm",
+   "Quay rải 2 – 3 cảnh mỗi ngày",
+   "1 buổi tối: chọn, dựng, hẹn giờ",
+   "Đăng nhiều nơi bằng file gốc",
+   "5 tin nhắn nhanh",
+   "Ghi chú 'Câu khách hỏi'"
+  ],
+  "task": "Tạo album 'Quay tuần này' và ghi chú 'Câu khách hỏi' ngay bây giờ.",
+  "cta": "Lưu lại để làm theo. Bạn làm ngành gì? Comment để tui gợi ý cho đúng ngành."
+ },
+ "theme": {
+  "bg": "568",
+  "cx": 1012,
+  "flip": 1,
+  "sticker": "me7",
+  "side": "R",
+  "palette": "berry",
+  "icons": [
+   "f:hot-beverage",
+   "f:stopwatch",
+   "k:phone"
+  ]
+ }
+}

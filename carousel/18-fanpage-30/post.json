@@ -1,0 +1,258 @@
+{
+ "slug": "18-fanpage-30",
+ "style": "D",
+ "theme": {
+  "bg": "bg_cafe_mid",
+  "sticker": "me9",
+  "palette": "pink"
+ },
+ "cover": {
+  "kind": "D",
+  "lines": [
+   "Lộ trình 30 ngày",
+   "xây kênh Fanpage"
+  ],
+  "sub": "từ số 0, mỗi ngày 1 việc"
+ },
+ "slides": [
+  {
+   "kicker": "Ngày 1 – 3",
+   "title": "Dựng <m>nền móng</m> trang",
+   "items": [
+    [
+     "Ngày 1: chọn ngách",
+     "Viết 1 câu: 'Trang này giúp [ai] làm được [điều gì]'."
+    ],
+    [
+     "Ngày 2: hoàn thiện trang",
+     "Ảnh đại diện rõ, ảnh bìa nói đúng câu trên, phần giới thiệu, số điện thoại, giờ mở cửa."
+    ],
+    [
+     "Ngày 3: 30 ý tưởng",
+     "Ghi 30 câu khách hay hỏi. Đó là 30 bài đầu tiên."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "giúp dân văn phòng ăn trưa ngon, nhanh"
+    ],
+    [
+     "Nails",
+     "giúp chị em có móng bền 3 tuần"
+    ],
+    [
+     "Tiệm tóc",
+     "giúp người tóc mỏng chọn kiểu hợp"
+    ],
+    [
+     "Mỹ phẩm",
+     "giúp da dầu chọn đúng sản phẩm"
+    ],
+    [
+     "Vlog",
+     "giúp người hướng nội xây kênh"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Ảnh bìa trang là biển hiệu. Người xem nhìn 2 giây phải hiểu trang làm gì."
+   ]
+  },
+  {
+   "kicker": "Ngày 4 – 10",
+   "title": "Đăng <m>đều</m> mỗi ngày",
+   "items": [
+    [
+     "Mỗi ngày 1 bài",
+     "Xoay vòng: hướng dẫn, trước – sau, hỏi đáp, hậu trường, chuyện khách."
+    ],
+    [
+     "Thử 3 định dạng",
+     "Ảnh đơn, album nhiều ảnh, video ngắn. Chưa cần nhìn số liệu."
+    ],
+    [
+     "Mời người quen đầu tiên",
+     "Mời bạn bè, khách cũ thích trang. Nhắn riêng, không spam nhóm."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "album món mới, video nấu nhanh"
+    ],
+    [
+     "Nails",
+     "album 6 mẫu móng tuần này"
+    ],
+    [
+     "Tiệm tóc",
+     "video trước – sau 15 giây"
+    ],
+    [
+     "Mỹ phẩm",
+     "hỏi đáp: da dầu có cần dưỡng ẩm?"
+    ],
+    [
+     "Vlog",
+     "hậu trường 1 buổi quay"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Giữ nhịp quan trọng hơn làm đẹp. Bài thứ 10 sẽ tốt hơn bài thứ 1."
+   ]
+  },
+  {
+   "kicker": "Ngày 11 – 17",
+   "title": "Đọc <m>số liệu</m> đầu tiên",
+   "items": [
+    [
+     "Xem bài nào chạy",
+     "Mở thống kê trang: bài nào nhiều lượt tiếp cận, lưu, chia sẻ, bình luận."
+    ],
+    [
+     "Nhân đôi bài tốt",
+     "Làm thêm 2 – 3 bài cùng dạng với bài tốt nhất."
+    ],
+    [
+     "Trả lời mọi bình luận",
+     "Trả lời trong giờ đầu. Hỏi lại khách để câu chuyện kéo dài."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "video món chạy tốt, làm thêm 2 món"
+    ],
+    [
+     "Nails",
+     "album pastel được lưu nhiều, làm tiếp"
+    ],
+    [
+     "Tiệm tóc",
+     "trước – sau tóc xoăn, làm thêm"
+    ],
+    [
+     "Mỹ phẩm",
+     "hỏi đáp nhiều bình luận, làm phần 2"
+    ],
+    [
+     "Vlog",
+     "hậu trường được chia sẻ, làm series"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Chỉ so bài cùng dạng. So khác dạng thì kết quả không công bằng."
+   ]
+  },
+  {
+   "kicker": "Ngày 18 – 24",
+   "title": "Kéo <m>tương tác</m> thật",
+   "items": [
+    [
+     "Bài hỏi ý kiến",
+     "Cho người xem chọn: A hay B, món nào, màu nào."
+    ],
+    [
+     "Bài chuyện thật",
+     "Kể 1 chuyện khách hoặc chuyện nghề có xin phép."
+    ],
+    [
+     "Livestream ngắn (tuỳ chọn)",
+     "15 phút làm việc thật, trả lời câu hỏi trực tiếp."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "chọn món cho thực đơn tuần sau"
+    ],
+    [
+     "Nails",
+     "chọn màu móng Tết"
+    ],
+    [
+     "Tiệm tóc",
+     "live cắt tóc 15 phút"
+    ],
+    [
+     "Mỹ phẩm",
+     "chuyện khách hết mụn sau 1 tháng (có xin phép)"
+    ],
+    [
+     "Vlog",
+     "chọn chủ đề video tiếp theo"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Câu hỏi càng dễ trả lời, người xem càng dễ bình luận."
+   ]
+  },
+  {
+   "kicker": "Ngày 25 – 30",
+   "title": "Bắt đầu <m>xây phễu</m>",
+   "items": [
+    [
+     "Chuẩn bị 1 món quà",
+     "Tài liệu nhỏ dùng được ngay: bảng giá, checklist, mẫu tin nhắn."
+    ],
+    [
+     "Mời nhận quà cuối bài",
+     "Ghi rõ cách nhận: bình luận hoặc nhắn tin trang."
+    ],
+    [
+     "Tổng kết tháng",
+     "Ghi 3 bài tốt nhất, 1 điều sẽ đổi tháng sau."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "thực đơn tuần gửi qua tin nhắn"
+    ],
+    [
+     "Nails",
+     "bảng màu móng hợp da"
+    ],
+    [
+     "Tiệm tóc",
+     "checklist giữ màu nhuộm"
+    ],
+    [
+     "Mỹ phẩm",
+     "bảng chọn sản phẩm theo loại da"
+    ],
+    [
+     "Vlog",
+     "lịch đăng 1 tuần"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Quà nhỏ mà dùng được ngay tốt hơn tài liệu dài không ai đọc."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Lộ trình <m>30 ngày</m>",
+  "check": [
+   "Ngày 1 – 3: nền móng trang",
+   "Ngày 4 – 10: đăng đều",
+   "Ngày 11 – 17: đọc số liệu",
+   "Ngày 18 – 24: kéo tương tác",
+   "Ngày 25 – 30: xây phễu",
+   "Trả lời bình luận giờ đầu",
+   "Tổng kết cuối tháng"
+  ],
+  "task": "Hôm nay viết câu 'Trang này giúp [ai] làm được [điều gì]' và sửa phần giới thiệu trang.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

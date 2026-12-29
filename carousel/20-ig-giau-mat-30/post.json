@@ -1,0 +1,259 @@
+{
+ "slug": "20-ig-giau-mat-30",
+ "style": "D",
+ "theme": {
+  "bg": "bg_shutter",
+  "sticker": "me6",
+  "palette": "lav"
+ },
+ "cover": {
+  "kind": "D",
+  "lines": [
+   "30 ngày xây kênh",
+   "Instagram",
+   "giấu mặt"
+  ],
+  "sub": "không lộ mặt, không lộ tên"
+ },
+ "slides": [
+  {
+   "kicker": "Ngày 1 – 3",
+   "title": "Chuẩn bị <m>trang</m> giấu mặt",
+   "items": [
+    [
+     "Tên và ảnh đại diện",
+     "Tên dễ nhớ, có từ khoá nghề. Ảnh đại diện là logo, đôi tay hoặc món đồ đặc trưng."
+    ],
+    [
+     "Tiểu sử 3 dòng",
+     "Bạn giúp ai · làm được gì · nhận quà/đặt lịch ở đâu."
+    ],
+    [
+     "Dấu ấn riêng",
+     "Chọn 1 màu chủ đạo, 1 font, 1 món đồ xuất hiện trong mọi bài."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "đôi đũa gỗ trong mọi video"
+    ],
+    [
+     "Nails",
+     "ảnh đại diện là bàn tay cầm cọ"
+    ],
+    [
+     "Tiệm tóc",
+     "chiếc lược màu hồng đặc trưng"
+    ],
+    [
+     "Mỹ phẩm",
+     "nền khăn trắng, màu chủ đạo be"
+    ],
+    [
+     "Vlog",
+     "chiếc cốc quen thuộc trên bàn"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Lập tài khoản riêng, không đồng bộ danh bạ nếu chưa muốn người quen biết."
+   ]
+  },
+  {
+   "kicker": "Ngày 4 – 10",
+   "title": "<m>9 bài</m> đầu tiên trên lưới",
+   "items": [
+    [
+     "3 bài giới thiệu",
+     "Trang giúp ai · góc làm việc · vì sao bắt đầu. Ghim lên đầu trang."
+    ],
+    [
+     "3 carousel kiến thức",
+     "Mỗi bài giải 1 vấn đề, có ví dụ cụ thể."
+    ],
+    [
+     "3 Reels không lộ mặt",
+     "Đôi tay làm việc, quay màn hình, chữ trên cảnh quay."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "Reels tay gói nem"
+    ],
+    [
+     "Nails",
+     "carousel 5 lỗi làm móng nhanh hỏng"
+    ],
+    [
+     "Tiệm tóc",
+     "Reels tay tết tóc"
+    ],
+    [
+     "Mỹ phẩm",
+     "carousel thứ tự dưỡng da"
+    ],
+    [
+     "Vlog",
+     "Reels quay màn hình lịch tuần"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Ảnh bìa Reels cùng tông màu để lưới trang nhìn gọn."
+   ]
+  },
+  {
+   "kicker": "Ngày 11 – 17",
+   "title": "Story mỗi ngày, <m>không cần mặt</m>",
+   "items": [
+    [
+     "Story hằng ngày",
+     "Bàn làm việc, đồ vật, màn hình, câu hỏi bình chọn."
+    ],
+    [
+     "Hộp câu hỏi",
+     "Mở hộp câu hỏi 1 lần mỗi tuần, trả lời bằng chữ."
+    ],
+    [
+     "Highlight",
+     "Gom Story thành 3 – 4 mục: giới thiệu, hỏi đáp, khách, quà."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "bình chọn món ngày mai"
+    ],
+    [
+     "Nails",
+     "hỏi: móng ngắn hay dài?"
+    ],
+    [
+     "Tiệm tóc",
+     "highlight trước – sau"
+    ],
+    [
+     "Mỹ phẩm",
+     "hộp câu hỏi về da"
+    ],
+    [
+     "Vlog",
+     "story lịch quay tuần"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Story không cần đẹp. Quan trọng là xuất hiện đều."
+   ]
+  },
+  {
+   "kicker": "Ngày 18 – 24",
+   "title": "<m>Nhân đôi</m> bài hiệu quả",
+   "items": [
+    [
+     "Đọc số liệu",
+     "Bài nào nhiều lượt lưu, chia sẻ thì làm thêm cùng dạng."
+    ],
+    [
+     "Trả lời bình luận bằng chữ",
+     "Biến câu hỏi của người xem thành Reels hoặc carousel."
+    ],
+    [
+     "Bắt chuyện cùng ngách",
+     "Bình luận có ích dưới bài của tài khoản cùng ngách."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "phần 2 của bài được lưu nhiều"
+    ],
+    [
+     "Nails",
+     "trả lời bình luận: móng yếu làm gì?"
+    ],
+    [
+     "Tiệm tóc",
+     "carousel từ câu hỏi khách"
+    ],
+    [
+     "Mỹ phẩm",
+     "bình luận dưới bài chuyên gia da"
+    ],
+    [
+     "Vlog",
+     "series từ Reels tốt nhất"
+    ]
+   ],
+   "tip": [
+    "LƯU Ý",
+    "Lượt lưu và chia sẻ cho thấy nội dung hữu ích rõ hơn lượt thích."
+   ]
+  },
+  {
+   "kicker": "Ngày 25 – 30",
+   "title": "Từ người xem thành <m>khách</m>",
+   "items": [
+    [
+     "Quà miễn phí",
+     "1 tài liệu nhỏ, nhận bằng bình luận từ khoá hoặc nhắn tin."
+    ],
+    [
+     "Bằng chứng thật",
+     "Trước – sau, đánh giá có xin phép, thay cho khuôn mặt."
+    ],
+    [
+     "Tổng kết 30 ngày",
+     "Ghi 3 bài tốt nhất, chọn dạng bài chính cho tháng sau."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "mã giảm giá khi nhắn tin trang"
+    ],
+    [
+     "Nails",
+     "bảng màu móng theo màu da"
+    ],
+    [
+     "Tiệm tóc",
+     "checklist chăm tóc sau nhuộm"
+    ],
+    [
+     "Mỹ phẩm",
+     "bảng chọn sản phẩm theo loại da"
+    ],
+    [
+     "Vlog",
+     "mẫu lịch đăng 1 tuần"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Giấu mặt thì bù bằng 2 thứ: nội dung thật hữu ích và dấu ấn riêng thật rõ."
+   ]
+  }
+ ],
+ "final": {
+  "title": "<m>30 ngày</m> Instagram giấu mặt",
+  "check": [
+   "Ngày 1 – 3: tên, tiểu sử, dấu ấn",
+   "Ngày 4 – 10: 9 bài đầu",
+   "Ngày 11 – 17: Story mỗi ngày",
+   "Ngày 18 – 24: nhân đôi bài tốt",
+   "Ngày 25 – 30: quà và bằng chứng",
+   "Không lộ mặt, không lộ tên",
+   "Tổng kết cuối tháng"
+  ],
+  "task": "Hôm nay viết tiểu sử 3 dòng và chọn 1 món đồ đặc trưng cho kênh.",
+  "cta": "Comment PLAN để nhận bộ hướng dẫn xây kênh cực chi tiết."
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "slug": "02-gio-dang",
+ "style": "B",
+ "bg": "471",
+ "cover": {
+  "lead": "đăng 11h đêm?",
+  "tiles": "giờ đăng",
+  "big": "đổi giờ đăng,<br>view tăng<br>gấp mấy lần",
+  "note": "cùng 1 video,<br>chỉ đổi giờ đăng"
+ },
+ "slides": [
+  {
+   "kicker": "Vì sao",
+   "title": "Giờ đăng quyết định <m>phút đầu</m>",
+   "items": [
+    [
+     "Video được thử với nhóm nhỏ trước",
+     "Nền tảng ưu tiên tương tác ban đầu. Nhóm đầu tiên đang online và tương tác thì video mới được đẩy tiếp."
+    ],
+    [
+     "Giờ đăng không làm video hay hơn",
+     "Nhưng nó quyết định video có kịp đến tay người xem trong những phút đầu hay không."
+    ],
+    [
+     "Chuyện thật của tui",
+     "Đăng lúc 11h đêm, vài trăm lượt xem. Đăng lại đúng video đó lúc 8h tối, lượt xem gấp mấy lần."
+    ]
+   ],
+   "ind_title": "Khách của bạn lướt lúc nào? (gợi ý, tự kiểm lại)",
+   "ind": [
+    [
+     "Nhà hàng",
+     "trước bữa trưa, lúc dân văn phòng tìm quán"
+    ],
+    [
+     "Nails",
+     "tối sau giờ làm, khi khách rảnh tay lướt"
+    ],
+    [
+     "Tiệm tóc",
+     "tối thứ 5, 6, lúc khách tính làm tóc cuối tuần"
+    ],
+    [
+     "Mỹ phẩm",
+     "tối muộn, giờ skincare trước khi ngủ"
+    ],
+    [
+     "Vlog",
+     "sáng sớm, trên đường đi làm, đi học"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Nội dung vẫn là số 1. Giờ đăng chỉ giúp nội dung tốt không bị chìm."
+   ]
+  },
+  {
+   "kicker": "TikTok · người xem Việt Nam",
+   "title": "3 <m>khung giờ</m> ngày thường",
+   "items": [
+    [
+     "Sáng 6:30 – 9:00",
+     "Giờ đi học, đi làm, lướt trên đường hoặc lúc ăn sáng."
+    ],
+    [
+     "Trưa 11:30 – 13:30",
+     "Giờ nghỉ trưa, lướt nhiều nhưng xem nhanh."
+    ],
+    [
+     "Tối 19:00 – 22:00",
+     "Hiệu quả nhất trong cả 7 ngày: sau giờ học, giờ làm."
+    ]
+   ],
+   "ind_title": "Ngành nào đăng khung nào (gợi ý)",
+   "ind": [
+    [
+     "Nhà hàng",
+     "11:30 món trưa, 19:00 món tối, món nhậu"
+    ],
+    [
+     "Nails",
+     "20:00 mẫu móng mới trong tuần"
+    ],
+    [
+     "Tiệm tóc",
+     "19:30 video trước và sau"
+    ],
+    [
+     "Mỹ phẩm",
+     "21:00 chu trình skincare buổi tối"
+    ],
+    [
+     "Vlog",
+     "7:00 vlog buổi sáng, 20:00 vlog cả ngày"
+    ]
+   ],
+   "tip": [
+    "MẸO",
+    "Hẹn giờ đăng ở đầu khung để video có cả khung giờ đó mà chạy."
+   ]
+  },
+  {
+   "kicker": "Facebook · Instagram",
+   "title": "<m>Giờ vàng</m> theo từng ngày",
+   "items": [
+    [
+     "Facebook",
+     "Thứ 3, 4: 12:00 – 20:00 · Thứ 2: 12:00 – 13:00 · Thứ 5: 12:00 – 14:00 và 20:00. Tương tác kéo dài sang tối, bài dài có thể đăng tối."
+    ],
+    [
+     "Instagram",
+     "Thứ 2: 14:00 – 16:00 · Thứ 3: 13:00 – 19:00 · Thứ 4: 12:00 – 21:00 · Thứ 5: 12:00 – 14:00."
+    ],
+    [
+     "Lưu ý",
+     "Đây là số liệu toàn cầu, chủ yếu từ tài khoản doanh nghiệp. Với người xem Việt, khung tối thường mạnh hơn. Coi là điểm xuất phát."
+    ]
+   ],
+   "ind_title": "Ví dụ theo ngành",
+   "ind": [
+    [
+     "Nhà hàng",
+     "bài thực đơn tuần trên Facebook, trưa thứ 2"
+    ],
+    [
+     "Nails",
+     "carousel mẫu móng trên Instagram, tối thứ 4"
+    ],
+    [
+     "Tiệm tóc",
+     "album trước và sau trên Facebook, 20:00 thứ 5"
+    ],
+    [
+     "Mỹ phẩm",
+     "bài review dài trên Facebook, tối thứ 3"
+    ],
+    [
+     "Vlog",
+     "Reels trên Instagram, chiều thứ 4"
+    ]
+   ],
+   "tip": [
+    "LỖI HAY GẶP",
+    "Lấy nguyên giờ của nước ngoài áp vào kênh Việt mà không kiểm lại."
+   ]
+  },
+  {
+   "kicker": "Chủ nhật · hẹn giờ",
+   "title": "Ngày nên <m>đăng nhẹ</m>",
+   "items": [
+    [
+     "Chủ nhật tương tác thấp nhất",
+     "Đúng với hầu hết nền tảng lớn. Vẫn muốn đăng thì chọn bài nhẹ như tổng kết tuần."
+    ],
+    [
+     "Hẹn giờ cả tuần 1 lần",
+     "Facebook và Instagram hẹn giờ trong Meta Business Suite. TikTok hẹn giờ được khi đăng từ máy tính."
+    ],
+    [
+     "Đến giờ chỉ việc trả lời",
+     "Bài tự lên đúng khung, bạn chỉ cần vào trả lời bình luận trong giờ đầu."
+    ]
+   ],
+   "ind_title": "Bài nhẹ cho Chủ nhật",
+   "ind": [
+    [
+     "Nhà hàng",
+     "3 món khách gọi nhiều nhất tuần này"
+    ],
+    [
+     "Nails",
+     "5 mẫu móng khách chọn nhiều nhất tuần"
+    ],
+    [
+     "Tiệm tóc",
+     "ảnh khách xinh trong tuần (xin phép khách)"
+    ],
+    [
+     "Mỹ phẩm",
+     "hỏi nhanh đáp nhanh 3 câu khách hay hỏi"
+    ],
+    [
+     "Vlog",
+     "tổng kết 1 tuần trong 30 giây"
+    ]
+   ],
+   "tip": [
+    "LỜI KHUYÊN",
+    "Trả lời bình luận trong giờ đầu sau khi đăng, tương tác ban đầu sẽ tốt hơn."
+   ]
+  },
+  {
+   "kicker": "Tự kiểm tra",
+   "title": "Tìm giờ vàng <m>của kênh bạn</m>",
+   "items": [
+    [
+     "Xem thống kê người theo dõi",
+     "Vào phần thống kê, xem mục người theo dõi hoạt động vào giờ nào, ngày nào."
+    ],
+    [
+     "Thử 2 tuần, ghi bảng",
+     "Cùng 1 dạng video, đổi 2–3 khung giờ. Ghi lượt xem sau 24 giờ cho từng video."
+    ],
+    [
+     "Giữ khung thắng",
+     "Đăng theo khung tốt nhất, mỗi tháng thử lại 1 lần vì thói quen người xem có thể đổi."
+    ]
+   ],
+   "ind_title": "Cặp giờ để thử (ví dụ)",
+   "ind": [
+    [
+     "Nhà hàng",
+     "video món trưa: 11:00 so với 11:30"
+    ],
+    [
+     "Nails",
+     "mẫu móng: 20:00 so với 21:30"
+    ],
+    [
+     "Tiệm tóc",
+     "trước và sau: tối thứ 5 so với tối thứ 6"
+    ],
+    [
+     "Mỹ phẩm",
+     "skincare: 21:00 so với 22:00"
+    ],
+    [
+     "Vlog",
+     "7:00 so với 19:00"
+    ]
+   ],
+   "tip": [
+    "QUY TẮC VÀNG",
+    "Chỉ so video cùng dạng, cùng kênh. So khác dạng thì kết quả không công bằng."
+   ]
+  }
+ ],
+ "final": {
+  "title": "Lịch đăng <m>7 ngày</m>",
+  "check": [
+   "Thứ 2 – 6: TikTok 19:00 – 22:00",
+   "Trưa 11:30 cho món ăn, deal trưa",
+   "Facebook bài dài: tối thứ 3, 4",
+   "Instagram: chiều, tối thứ 4",
+   "Thứ 7: khung tối",
+   "Chủ nhật: bài nhẹ, tổng kết tuần",
+   "Hẹn giờ cả tuần 1 lần"
+  ],
+  "task": "Đăng lại 1 video cũ vào khung 19:00 – 22:00, so lượt xem sau 24 giờ với lần đăng trước.",
+  "cta": "Lưu lại để làm theo. Kênh bạn đang đăng mấy giờ? Comment để tui góp ý khung giờ."
+ },
+ "theme": {
+  "bg": "471",
+  "cx": 1012,
+  "flip": 0,
+  "sticker": "me8",
+  "side": "R",
+  "palette": "butter",
+  "icons": [
+   "f:alarm-clock",
+   "f:tear-off-calendar",
+   "f:hourglass-not-done"
+  ]
+ }
+}
