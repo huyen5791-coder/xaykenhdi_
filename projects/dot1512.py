@@ -1125,48 +1125,49 @@ Lưu lại, tuần này chọn 2 ý làm thử.
 CTA_PLAN = 'Comment "PLAN" để nhận bộ hướng dẫn xây kênh cực chi tiết.'
 V.append(dict(num=54, slug='mau-carousel-huong-noi-xay-kenh', clip='V15', name='Xanh rêu kem', style='circle', cta=CTA_PLAN, hook_y=[1600, 1930, 2150],
  pal=((40,54,30),(250,247,236),(222,232,206),(92,120,62),(255,200,120)), emojis=('bust-in-silhouette','bookmark'),
- hook=('NGƯỜI HƯỚNG NỘI\nXÂY KÊNH','20 cách làm theo\nkiểu của mình','kiểu của mình','Không cần diễn, không cần nói nhiều'),
+ hook=('XÂY KÊNH\nHƯỚNG NỘI','20 cách làm đều mỗi tuần','làm đều','Không cạn năng lượng'),
  outro=('Lưu lại,','làm dần','làm dần'),
- groups=[G('Quay không cần diễn','''Quay đôi tay đang làm việc
-Làm video chữ trên màn hình
-Quay trước, lồng tiếng sau
-Quay màn hình điện thoại, máy tính
-Quay góc lưng, góc nghiêng'''),
- G('Giữ sức','''Quay gộp nhiều video trong 1 buổi
-Hẹn giờ 45 phút rồi nghỉ
-Chừa ngày nghỉ trong lịch đăng
-Hẹn giờ đăng sẵn cả tuần
-Tắt thông báo sau khi đăng'''),
- G('Nội dung tự đến','''Mỗi câu khách hỏi là một video
-Ghi ý tưởng ngay vào điện thoại
-Biến tin nhắn khách thành bài hỏi đáp
-Kể lại một ngày làm việc
-Làm lại bài cũ theo cách mới'''),
- G('Tương tác kiểu của mình','''Đặt giờ cố định trả lời tin nhắn
-Hỏi kiểu A hay B cho dễ trả lời
-Soạn sẵn câu trả lời hay dùng
-Trả lời bình luận bằng video
-Ghim câu hỏi thường gặp''')],
- caption='''Người hướng nội làm kênh hay mệt vì cứ nghĩ phải giống người khác: lên hình nói nhiều, đăng liên tục, trả lời tin nhắn cả ngày. Làm được vài tuần là cạn sức, rồi bỏ.
+ groups=[G('Quay không cần diễn','''Quay tay và đồ nghề
+Video chữ trên cảnh quay
+Lồng tiếng sau
+Quay màn hình
+Đặt máy một góc cố định'''),
+ G('Giữ sức, không cạn pin','''Quay gộp một buổi
+Hẹn giờ cho buổi quay
+Chừa ngày nghỉ trong lịch
+Quay lúc còn nhiều năng lượng
+Giữ 3 video dự phòng'''),
+ G('Nội dung tự đến','''Ghi lại câu khách hỏi
+Kể việc đang làm
+Một ý làm 3 video
+Dùng tài quan sát
+Viết nhiều hơn nói'''),
+ G('Tương tác kiểu của mình','''Trả lời bình luận bằng video
+Đặt giờ trả lời tin nhắn
+Soạn sẵn câu trả lời
+Hỏi kiểu A hay B
+Chưa cần livestream''')],
+ caption='''Xây kênh hướng nội, không cạn năng lượng: 20 cách làm đều mỗi tuần, chia 4 nhóm:
 
-Tui gom 20 cách xây kênh theo kiểu của người hướng nội, chia 4 nhóm: quay không cần diễn, giữ sức, nội dung tự đến, tương tác kiểu của mình.
+1. Quay không cần diễn: quay tay và đồ nghề, video chữ trên cảnh quay, lồng tiếng sau, quay màn hình, đặt máy một góc cố định.
+2. Giữ sức, không cạn pin: quay gộp một buổi, hẹn giờ cho buổi quay, chừa ngày nghỉ trong lịch, quay lúc còn nhiều năng lượng, giữ 3 video dự phòng.
+3. Nội dung tự đến: ghi lại câu khách hỏi, kể việc đang làm, một ý làm 3 video, dùng tài quan sát, viết nhiều hơn nói.
+4. Tương tác kiểu của mình: trả lời bình luận bằng video, đặt giờ trả lời tin nhắn, soạn sẵn câu trả lời, hỏi kiểu A hay B, chưa cần livestream.
 
-Mẹo nhỏ không kịp ghi trong video: mỗi tuần chọn đúng 1 buổi quay gộp, đặt hẹn giờ 45 phút. Hết giờ là dừng, quay được bao nhiêu đăng bấy nhiêu.
+Lời khuyên: Chọn 1 cách dễ nhất với các bạn, làm đủ 10 video rồi mới thử cách khác.
 
-Kênh của người hướng nội không cần ồn ào, cần đều và đúng sức mình. Các sốp lưu ý thêm:
+Quy tắc vàng: Đều quan trọng hơn nhiều. 3 video mỗi tuần suốt 3 tháng hơn hẳn 1 tuần 10 video rồi bỏ.
 
-1. Quay tay, video chữ, lồng tiếng sau đều là cách quay chính thức, không phải cách tạm.
-2. Chừa ngày nghỉ trong lịch để không bỏ kênh giữa chừng.
-3. Câu khách hỏi là nguồn ý tưởng không bao giờ hết.
-4. Trả lời tin nhắn theo giờ cố định, không cần trực cả ngày.
+Mẹo: Tạo ghi chú tên "Khách hỏi". Cuối tuần chọn 3 câu hỏi nhiều nhất để quay.
+
+Bài tập: Tuần này chọn 1 cách ở mỗi nhóm, tổng 4 cách. Làm đủ 2 tuần rồi mới thêm.
+
+Đừng làm hết 20 cách một lúc. Mỗi tuần thử 1 nhóm, giữ lại cách hợp với mình.
 
 Lưu lại, làm dần.
 
-''' + CTA_PLAN + '''
-
-#nguoihuongnoi #xaykenh #kenhgiaumat #lamcontent #banhangonline''',
- source='Chuyển từ carousel bài 2 "Người hướng nội xây kênh" (tóm tắt gửi 30/12: 4 nhóm + ví dụ quay tay, video chữ, lồng tiếng sau, quay gộp, hẹn giờ 45 phút, chừa ngày nghỉ, câu khách hỏi, giờ trả lời tin nhắn, hỏi A hay B). Các dòng còn lại tự bổ sung cho đủ 20 [xác nhận khớp carousel].'))
-
+''' + CTA_PLAN,
+ source='Chữ y hệt carousel Canva "Xây Kênh Đi · Bài 2 · Người hướng nội xây kênh (mẫu sổ)" (đọc 30/12). Video chỉ hiện tên 20 cách; phần giải thích, lời khuyên, quy tắc vàng, mẹo, bài tập đưa vào caption. Bỏ khối ví dụ theo ngành vì video ngắn.'))
 
 def fmt(x): return (f'{x:.1f}'.rstrip('0').rstrip('.')).replace('.', ',')
 

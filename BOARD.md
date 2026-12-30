@@ -85,7 +85,7 @@ Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/
 | 51 | NGƯỜI HƯỚNG NỘI QUAY VIDEO LẦN ĐẦU: 20 bước từ sợ máy quay đến bấm đăng | Bạc hà hồng | ~17,5 s | 1112_V12.mov | ✅ đã dựng; chờ góp ý |
 | 52 | 100 Ý TƯỞNG CONTENT TIỆM NAIL, TÓC: đăng cả năm không cạn ý | Tím mận | ~45,5 s | 1112_V13.mov | ✅ đã dựng; chờ góp ý |
 | 53 | 100 Ý TƯỞNG CONTENT GIA SƯ, LỚP HỌC: đăng cả năm không cạn ý | Xanh bảng lớp | ~45,5 s | 1112_V14.mov | ✅ đã dựng; chờ góp ý |
-| 54 | MẪU chuyển carousel bài 2 → video: Người hướng nội xây kênh, 20 cách (CTA PLAN) | Xanh rêu kem | ~17,5 s | 1112_V15.mov | ✅ mẫu thử 30/12, chờ duyệt trước khi làm 29 bài còn lại; 15 dòng tự bổ sung [xác nhận khớp carousel] |
+| 54 | MẪU chuyển carousel bài 2 → video: Xây kênh hướng nội, 20 cách làm đều mỗi tuần (CTA PLAN) | Xanh rêu kem | ~17,5 s | 1112_V15.mov | ✅ mẫu thử 30/12, chữ y hệt carousel Canva (bản sửa); chờ duyệt trước khi làm 29 bài còn lại |
 
 ## Đang chờ quay
 - Edit video cực nhanh bằng AI (~60 s, 5 bước, CTA "PHẦN 2") — kịch bản trong Project "Edit video" trên claude.ai.
