@@ -1121,6 +1121,52 @@ Lưu lại, tuần này chọn 2 ý làm thử.
 #giasu #lophoc #ytuongcontent #xaykenh #lamcontent''',
  source='Trục "100 ý tưởng content các ngành" chủ kênh chốt 15/12.'))
 
+# ---------------------------------------------------------------- Mẫu chuyển carousel → video (30/12): carousel bài 2
+CTA_PLAN = 'Comment "PLAN" để nhận bộ hướng dẫn xây kênh cực chi tiết.'
+V.append(dict(num=54, slug='mau-carousel-huong-noi-xay-kenh', clip='V15', name='Xanh rêu kem', style='circle', cta=CTA_PLAN, hook_y=[1600, 1930, 2150],
+ pal=((40,54,30),(250,247,236),(222,232,206),(92,120,62),(255,200,120)), emojis=('bust-in-silhouette','bookmark'),
+ hook=('NGƯỜI HƯỚNG NỘI\nXÂY KÊNH','20 cách làm theo\nkiểu của mình','kiểu của mình','Không cần diễn, không cần nói nhiều'),
+ outro=('Lưu lại,','làm dần','làm dần'),
+ groups=[G('Quay không cần diễn','''Quay đôi tay đang làm việc
+Làm video chữ trên màn hình
+Quay trước, lồng tiếng sau
+Quay màn hình điện thoại, máy tính
+Quay góc lưng, góc nghiêng'''),
+ G('Giữ sức','''Quay gộp nhiều video trong 1 buổi
+Hẹn giờ 45 phút rồi nghỉ
+Chừa ngày nghỉ trong lịch đăng
+Hẹn giờ đăng sẵn cả tuần
+Tắt thông báo sau khi đăng'''),
+ G('Nội dung tự đến','''Mỗi câu khách hỏi là một video
+Ghi ý tưởng ngay vào điện thoại
+Biến tin nhắn khách thành bài hỏi đáp
+Kể lại một ngày làm việc
+Làm lại bài cũ theo cách mới'''),
+ G('Tương tác kiểu của mình','''Đặt giờ cố định trả lời tin nhắn
+Hỏi kiểu A hay B cho dễ trả lời
+Soạn sẵn câu trả lời hay dùng
+Trả lời bình luận bằng video
+Ghim câu hỏi thường gặp''')],
+ caption='''Người hướng nội làm kênh hay mệt vì cứ nghĩ phải giống người khác: lên hình nói nhiều, đăng liên tục, trả lời tin nhắn cả ngày. Làm được vài tuần là cạn sức, rồi bỏ.
+
+Tui gom 20 cách xây kênh theo kiểu của người hướng nội, chia 4 nhóm: quay không cần diễn, giữ sức, nội dung tự đến, tương tác kiểu của mình.
+
+Mẹo nhỏ không kịp ghi trong video: mỗi tuần chọn đúng 1 buổi quay gộp, đặt hẹn giờ 45 phút. Hết giờ là dừng, quay được bao nhiêu đăng bấy nhiêu.
+
+Kênh của người hướng nội không cần ồn ào, cần đều và đúng sức mình. Các sốp lưu ý thêm:
+
+1. Quay tay, video chữ, lồng tiếng sau đều là cách quay chính thức, không phải cách tạm.
+2. Chừa ngày nghỉ trong lịch để không bỏ kênh giữa chừng.
+3. Câu khách hỏi là nguồn ý tưởng không bao giờ hết.
+4. Trả lời tin nhắn theo giờ cố định, không cần trực cả ngày.
+
+Lưu lại, làm dần.
+
+''' + CTA_PLAN + '''
+
+#nguoihuongnoi #xaykenh #kenhgiaumat #lamcontent #banhangonline''',
+ source='Chuyển từ carousel bài 2 "Người hướng nội xây kênh" (tóm tắt gửi 30/12: 4 nhóm + ví dụ quay tay, video chữ, lồng tiếng sau, quay gộp, hẹn giờ 45 phút, chừa ngày nghỉ, câu khách hỏi, giờ trả lời tin nhắn, hỏi A hay B). Các dòng còn lại tự bổ sung cho đủ 20 [xác nhận khớp carousel].'))
+
 
 def fmt(x): return (f'{x:.1f}'.rstrip('0').rstrip('.')).replace('.', ',')
 
@@ -1142,7 +1188,7 @@ def build(v):
         for it in items: md.append(f"- **{k}.** {it}"); k += 1
         md.append(''); t += pd
     l1, l2, ohl = v['outro']
-    md += [f"### {fmt(t)}–{fmt(t + 2.5)}s CHỐT", '', f"- Câu chốt: {l1} {l2}   ← chữ tô nổi: \"{ohl}\"", f"- CTA: {CTA}", '',
+    md += [f"### {fmt(t)}–{fmt(t + 2.5)}s CHỐT", '', f"- Câu chốt: {l1} {l2}   ← chữ tô nổi: \"{ohl}\"", f"- CTA: {v.get('cta', CTA)}", '',
            f"**Tổng thời lượng: ~{fmt(t + 2.5)} s**", '', '## Caption đăng', '', v['caption'], '', '## Nguồn / kiểm tra',
            f"- {v['source']}", f"- {total} dòng, {len(gs)} trang × {per}; mỗi trang {fmt(pd)} s (≥ 0,4 s/dòng)."]
     open(d + '/noi-dung.md', 'w', encoding='utf-8').write('\n'.join(md) + '\n')
@@ -1160,7 +1206,7 @@ import rowstyles
 MD = open(os.path.join(HERE, 'noi-dung.md'), encoding='utf-8').read()
 prepare, draw_row = rowstyles.make({v['style']!r}, {C!r}{', wrap=True' if wrap else ''})
 run(dict(num={n}, src=sys.argv[1], out=sys.argv[2], preview=len(sys.argv) > 3, dur={t + 2.5}, page_durs={[pd] * len(gs)}, rstep={0.1 if per >= 10 else 0.12}, rowh={rowh},
-         page_low=True, hook_y=[1450, 1790, 2010], big_size=140,
+         page_low=True, hook_y={v.get('hook_y', [1450, 1790, 2010])}, big_size=140,
          theme={TH!r}, styles={[(p1, 'plain'), (p2, 'plain')]!r},
          hook=({big!r}, {acc!r}, {hl!r}, {sub!r}),
          outro={v['outro']!r}, emojis={v['emojis']!r},
@@ -1170,4 +1216,6 @@ run(dict(num={n}, src=sys.argv[1], out=sys.argv[2], preview=len(sys.argv) > 3, d
     return d, t + 2.5, total
 
 if __name__ == '__main__':
-    for v in V: print(*build(v))
+    import sys
+    for v in V:
+        if len(sys.argv) < 2 or str(v['num']) in sys.argv[1:]: print(*build(v))

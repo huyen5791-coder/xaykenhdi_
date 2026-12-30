@@ -68,7 +68,7 @@ Clip lấy từ thư mục chủ kênh gửi 08/12 (folder 1l07fh3KA5_VwcR89kPlW
 | 38 | 50 câu mở đầu kể chuyện | Cà phê sữa | ~25,5 s | [mở](https://drive.google.com/drive/folders/1EZHc2ryv08fLlfNY4oM2VI-RqG-4aAqP) | [Doc](https://docs.google.com/document/d/19rgAlmzbG2guYxWhuHxNCd3CpSdtqfpVuwNSCNYkjuE/edit) | 1b_oVTso1hEzqHSBAOpp2X9skdoMchDpB | chờ duyệt script + chờ clip |
 | 39 | 20 công thức kể chuyện dễ làm, dễ lan toả | Đêm xanh | ~17,7 s | [mở](https://drive.google.com/drive/folders/1yrEDy2oCdIDxeipJsxOhOibLe8T0v4NM) | [Doc](https://docs.google.com/document/d/1fMtcY6DQEsELSE2H-8pvBISte6uVWB4c1polpXtKqKE/edit) | 18sJMkxk3bAaTv1ow9aWOeKnApB2tBYjg | chờ duyệt script + chờ clip |
 ### Đợt 15/12 · chủ kênh duyệt 14 ý (bỏ H3, K4) — dựng thẳng, không tạo Doc/thư mục Drive (chủ kênh dặn 15/12)
-Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/dot1512.py`. Video dài hơn clip 12 s thì clip lặp lại (listvid tự lặp). Clip còn dư: 1112_V15.mov, 1206(9).mov.
+Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/dot1512.py`. Video dài hơn clip 12 s thì clip lặp lại (listvid tự lặp). Clip còn dư: 1206(9).mov (V15 dùng cho #54).
 | # | Video | Bộ màu | Dài | Clip | Trạng thái |
 |---|---|---|---|---|---|
 | 40 | 100 Ý TƯỞNG CONTENT SHOP QUẦN ÁO: đăng cả năm không cạn ý | Ổ cherry | ~45,5 s | 1112_V01.mov | ✅ đã dựng; chờ góp ý |
@@ -85,6 +85,7 @@ Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/
 | 51 | NGƯỜI HƯỚNG NỘI QUAY VIDEO LẦN ĐẦU: 20 bước từ sợ máy quay đến bấm đăng | Bạc hà hồng | ~17,5 s | 1112_V12.mov | ✅ đã dựng; chờ góp ý |
 | 52 | 100 Ý TƯỞNG CONTENT TIỆM NAIL, TÓC: đăng cả năm không cạn ý | Tím mận | ~45,5 s | 1112_V13.mov | ✅ đã dựng; chờ góp ý |
 | 53 | 100 Ý TƯỞNG CONTENT GIA SƯ, LỚP HỌC: đăng cả năm không cạn ý | Xanh bảng lớp | ~45,5 s | 1112_V14.mov | ✅ đã dựng; chờ góp ý |
+| 54 | MẪU chuyển carousel bài 2 → video: Người hướng nội xây kênh, 20 cách (CTA PLAN) | Xanh rêu kem | ~17,5 s | 1112_V15.mov | ✅ mẫu thử 30/12, chờ duyệt trước khi làm 29 bài còn lại; 15 dòng tự bổ sung [xác nhận khớp carousel] |
 
 ## Đang chờ quay
 - Edit video cực nhanh bằng AI (~60 s, 5 bước, CTA "PHẦN 2") — kịch bản trong Project "Edit video" trên claude.ai.
