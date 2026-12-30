@@ -85,13 +85,48 @@ Nội dung + caption ở `projects/NN-*/noi-dung.md`; cấu hình ở `projects/
 | 51 | NGƯỜI HƯỚNG NỘI QUAY VIDEO LẦN ĐẦU: 20 bước từ sợ máy quay đến bấm đăng | Bạc hà hồng | ~17,5 s | 1112_V12.mov | ✅ đã dựng; chờ góp ý |
 | 52 | 100 Ý TƯỞNG CONTENT TIỆM NAIL, TÓC: đăng cả năm không cạn ý | Tím mận | ~45,5 s | 1112_V13.mov | ✅ đã dựng; chờ góp ý |
 | 53 | 100 Ý TƯỞNG CONTENT GIA SƯ, LỚP HỌC: đăng cả năm không cạn ý | Xanh bảng lớp | ~45,5 s | 1112_V14.mov | ✅ đã dựng; chờ góp ý |
-| 54 | MẪU chuyển carousel bài 2 → video: Xây kênh hướng nội, 20 cách làm đều mỗi tuần (CTA PLAN) | Xanh rêu kem | ~17,5 s | 1112_V15.mov | ✅ mẫu thử 30/12, chữ y hệt carousel Canva (bản sửa); chờ duyệt trước khi làm 29 bài còn lại |
+| 54 | MẪU chuyển carousel bài 2 → video: Xây kênh hướng nội, 20 cách làm đều mỗi tuần (CTA PLAN) | Xanh rêu kem | ~17,5 s | 1112_V15.mov | ✅ mẫu 30/12, chữ y hệt carousel Canva (bản sửa) — chủ kênh duyệt mẫu, làm tiếp 29 bài (#55–83) |
 
 ## Đang chờ quay
 - Edit video cực nhanh bằng AI (~60 s, 5 bước, CTA "PHẦN 2") — kịch bản trong Project "Edit video" trên claude.ai.
 - Bài viết dùng AI đọc là nhận ra (bản thay thế, cùng cấu trúc).
 
 ## Ý tưởng chờ duyệt
+### Đợt 30/12 · carousel bài 1, 3–30 → video #55–83 (chủ kênh duyệt mẫu #54: "làm tiếp hết, dùng đa dạng video ko dùng trùng")
+Mỗi video 1 clip riêng (không trùng trong đợt, không dùng V15). Clip lấy từ kho cũ đã dùng ở #16–53 vì clip mới không đủ 29; bỏ IMG_1427–1431 (quay màn hình laptop, có người khác trong khung). Caption: `captions/caption-55-83.md`.
+
+| # | Video | Style | Dài | Clip | Trạng thái |
+|---|---|---|---|---|---|
+| 55 | Carousel bài 1 → video: AI: QUY TRÌNH TỰ ĐỘNG CHO SHOP: 20 việc giao mỗi tuần (CTA PLAN) | Hồng sữa | ~23,5 s | 1112_V01.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 56 | Carousel bài 3 → video: KẾ HOẠCH CONTENT 1 THÁNG: tiệm chỉ có 1 người (CTA PLAN) | Xanh biển cát | ~12,5 s | 1206(9).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 57 | Carousel bài 4 → video: GIỜ ĐĂNG CỦA RIÊNG KÊNH BẠN: Đăng đúng giờ để view tốt nhất (CTA PLAN) | Cam đất | ~14,5 s | 0922.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 58 | Carousel bài 5 → video: EDIT VIDEO BẰNG AI: 15 việc AI làm thay (CTA PLAN) | Tím khoai | ~17,5 s | 1112_V02.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 59 | Carousel bài 6 → video: 22 CÔNG THỨC VIẾT BÀI BÁN HÀNG: kèm mẫu điền sẵn (CTA PLAN) | Đỏ Tết | ~29 s | 1206.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 60 | Carousel bài 7 → video: KÊNH GIẤU MẶT MÙA TẾT: 10 ý tưởng video Tết không cần lộ mặt (CTA PLAN) | Xanh bạc hà | ~14,5 s | 1206(1).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 61 | Carousel bài 8 → video: AI TRẢ LỜI TIN NHẮN MÙA TẾT: 6 câu lệnh mẫu (CTA PLAN) | Vàng mù tạt | ~12,5 s | 1112_V03.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 62 | Carousel bài 9 → video: 20 KIỂU HOOK LÀM VIEW LẸT ĐẸT: và cách sửa (CTA PLAN) | Nâu cà phê | ~17,5 s | 1206(2).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 63 | Carousel bài 10 → video: 100 Ý TƯỞNG CONTENT MÙA TẾT: cho tiệm nhỏ (CTA PLAN) | Xanh rêu chanh | ~45,5 s | 1206(3).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 64 | Carousel bài 11 → video: KHUNG KỂ CHUYỆN CÔNG THỨC 3 HỒI: Áp dụng cho mọi ngành, dễ lan toả (CTA PLAN) | Đen hồng neon | ~13 s | 1206(4).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 65 | Carousel bài 12 → video: AI QUẢN LÝ ĐƠN & TỒN KHO: làm mỗi tối (CTA PLAN) | Xanh navy đỏ | ~15 s | 1112_V04.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 66 | Carousel bài 13 → video: THƯƠNG HIỆU CÁ NHÂN CHO CHỦ TIỆM NHỎ: 20 điều khách muốn biết về bạn (CTA PLAN) | Đào cam | ~17,5 s | 1206(5).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 67 | Carousel bài 14 → video: 7 DẠNG KÊNH CHO MẸ BẬN RỘN: xây kênh bán hàng mà không cần rảnh cả ngày (CTA PLAN) | Hồng sữa | ~13 s | 1206(6).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 68 | Carousel bài 15 → video: DÙNG AI LÀM SỔ TAY NHÂN VIÊN TẾT: quy trình 5 bước + 10 thứ cần có (CTA PLAN) | Xanh biển cát | ~16 s | 1112_V11.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 69 | Carousel bài 16 → video: 5 SAI LẦM KẾ HOẠCH CONTENT TẾT: Soát lại trước khi vào tuần cao điểm (CTA PLAN) | Cam đất | ~12,5 s | 1206(7).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 70 | Carousel bài 17 → video: LỊCH ĐĂNG BÀI 3 TUẦN TRƯỚC TẾT: Tuần nào đăng gì? (CTA PLAN) | Tím khoai | ~14,5 s | 1206(8).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 71 | Carousel bài 18 → video: CHỐT ĐƠN MÀ KHÔNG CẦN NÓI NHIỀU: 6 mẫu tin nhắn (CTA PLAN) | Đỏ Tết | ~12,5 s | 1 (1).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 72 | Carousel bài 19 → video: TỰ CHẠY QUẢNG CÁO FACEBOOK: 5 bước cơ bản cho tiệm nhỏ (CTA PLAN) | Xanh bạc hà | ~13 s | 2 (1).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 73 | Carousel bài 20 → video: 30 HOOK MỞ ĐẦU BẰNG CẢM XÚC: dễ lan toả, áp dụng cho mọi ngành (CTA PLAN) | Vàng mù tạt | ~13 s | 3 (1).mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 74 | Carousel bài 21 → video: KỂ CHUYỆN KHÁCH HÀNG: 15 cách kể mà không lộ thông tin khách (CTA PLAN) | Nâu cà phê | ~14,5 s | 1.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 75 | Carousel bài 22 → video: DÙNG AI VỚI KHÁCH NƯỚC NGOÀI: 10 việc từ dịch tin nhắn đến bảng giá song ngữ (CTA PLAN) | Xanh rêu chanh | ~13,5 s | 2.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 76 | Carousel bài 23 → video: GIẤU MẶT VẪN XÂY KÊNH BÁN HÀNG: 7 dạng kênh bán online cho người hướng nội (CTA PLAN) | Đen hồng neon | ~13 s | 3.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 77 | Carousel bài 24 → video: 30 CÁCH VIẾT BÀI ƯU ĐÃI TẾT: khách nghe ưng ngay (CTA PLAN) | Xanh navy đỏ | ~13 s | 5.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 78 | Carousel bài 25 → video: ĐĂNG CẢ NĂM KHÔNG BÍ BÀI: 10 ý tưởng video cho shop (CTA PLAN) | Đào cam | ~12,5 s | 6.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 79 | Carousel bài 26 → video: ĐỂ AI VIẾT BÁO CÁO TUẦN: 5 câu lệnh mẫu cho chủ sốp (CTA PLAN) | Hồng sữa | ~12,5 s | 7.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 80 | Carousel bài 27 → video: NGHỈ TẾT VẪN CÓ BÀI: quay trước, đăng sau (CTA PLAN) | Xanh biển cát | ~13 s | 8.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 81 | Carousel bài 28 → video: KỂ CHUYỆN BÁN HÀNG MÙA TẾT: 10 ý tưởng video cho tiệm nhỏ trước Tết (CTA PLAN) | Cam đất | ~15,5 s | 9.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 82 | Carousel bài 29 → video: 6 MẪU BÀI TỔNG KẾT NĂM: cách siêu tốt để khách nhớ sốp (CTA PLAN) | Tím khoai | ~11,5 s | 10.mov | ✅ dựng 30/12, chữ y hệt Canva |
+| 83 | Carousel bài 30 → video: LỘ TRÌNH XÂY KÊNH SAU TẾT: 4 bước đơn giản, dễ làm (CTA PLAN) | Đỏ Tết | ~16 s | 11.mov | ✅ dựng 30/12, chữ y hệt Canva |
+
 ### Đợt 15/12 (b) — ✅ duyệt 14 ý (bỏ H3, K4) → #40–53 · bám 3 trục chủ kênh chốt: 100 ý tưởng content các ngành (N) · kể chuyện (K) · hướng nội xây kênh (H) · chỉ note, chưa tạo Doc
 Không trùng #21, #35, #36 (hướng nội), #38, #39 (kể chuyện), bài đã đăng "Khung kể chuyện 5 câu", "50 góc quay cho người hướng nội".
 | Ý | Trục | Hook | Số mục | Dài |
