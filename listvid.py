@@ -109,6 +109,16 @@ def run(cfg):
     LB = shadowed(rot(LB, 1.8), (7, 12), 10, 0.38)
     SUB = rot(washi(sub, fit('ExtraBold', 46, sub, 1150, 32), 100, T['sub'], T['sub_fg'], num * 100 + 5), -1.5) if sub else None
     E_HOOK = emoji(cfg['emojis'][0], 200); E_OUT = emoji(cfg['emojis'][1], 180)
+    # ảnh chủ kênh đã tách nền, đặt nhỏ trên hook (video không có chủ kênh trong clip)
+    PERSON = None; HP = cfg.get('hook_person') or os.environ.get('HOOK_PERSON')
+    if HP:
+        from PIL import ImageFilter
+        pim = Image.open(HP).convert('RGBA'); ph_ = int(cfg.get('hook_person_h', 720))
+        pim = pim.resize((int(pim.width * ph_ / pim.height), ph_), Image.LANCZOS)
+        pad_ = 24; big_ = Image.new('RGBA', (pim.width + 2 * pad_, pim.height + 2 * pad_), (0, 0, 0, 0)); big_.alpha_composite(pim, (pad_, pad_))
+        a_ = big_.split()[3].point(lambda v: 255 if v > 60 else 0).filter(ImageFilter.MaxFilter(21)).filter(ImageFilter.GaussianBlur(1.2))
+        st_ = Image.new('RGBA', big_.size, (255, 253, 247, 0)); st_.putalpha(a_); st_.alpha_composite(big_)
+        PERSON = shadowed(rot(st_, -3), (8, 12), 10, 0.35)
 
     # ---- PAGES ----
     PW = 1340 if CLIP else 1300; HEAD = 118 if CLIP else 150
@@ -175,6 +185,8 @@ def run(cfg):
             # HOOK: hiện đủ ngay khung 0, chỉ "thở" nhẹ
             out = ease_in_cubic(prog(t, T_HOOK_OUT, 0.3)); ha = 1 - out; up = -260 * out
             br = 1 + 0.015 * math.sin(t * 3.2)
+            if PERSON is not None:
+                paste(cv, PERSON, cfg.get('hook_person_x', 330), HOOK_Y[0] - LA.height / 2 - PERSON.height / 2 + 150 + up + 6 * math.sin(t * 2.5), br, 0, ha)
             paste(cv, LA, 720, HOOK_Y[0] + up, br, 0, ha)
             paste(cv, LB, 720, HOOK_Y[1] + up, 1 + 0.02 * math.sin(t * 3.2 + 1), 0, ha)
             paste(cv, E_HOOK, 1250, HOOK_Y[0] - 250 + up + 8 * math.sin(t * 4), 1, 6 * math.sin(t * 3), ha)

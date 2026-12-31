@@ -28,3 +28,8 @@ Media (clip, mp4, wav, frames) để trong `work/`, không commit.
 7. **Bộ màu:** mỗi video truyền `theme=` + `styles=` vào `listvid.run` theo dòng **Style:** của script (bảng ở `style/edit-style.md`). Mẫu: `19-*` (báo cũ, chữ ransom, gạch đỏ → tô vàng), `20-*` (bạc hà, thẻ mẫu màu sơn, 2 phông/dòng), `21-*` (tím, giấy note xếp tầng). `page_low=True` + `hook_y` khi mặt quay gần, cằm thấp.
 8. **Dựng nhanh hàng loạt:** kiểu dòng dùng chung ở `rowstyles.py` (note, circle, box, stamp, calendar, swatch, lens; `wrap=True` cho dòng dài 2 hàng). Cấu hình từng video (kiểu dòng, màu, câu chốt, thời lượng từng trang `page_durs`) gom 1 file như `projects/themes_dot12.py`, chạy file đó để sinh `compose.py`.
 9. **Bàn giao:** xuất bản nén 1080×1920 (`scale=1080:1920:flags=lanczos`, CRF 22, AAC 128k) cho cả đợt, gom vào 1 zip kèm file caption của đợt, gửi qua chat; ghi vào `BOARD.md` mục "Bàn giao".
+
+## Chọn cảnh clip nền (chủ kênh chốt 31/12)
+- Chỉ lấy **khoảnh khắc đang diễn** (tạo dáng, cười, vẫy, đi về phía máy, cầm sản phẩm). Bỏ đoạn hậu trường: chỉnh tóc, quay lưng đi xa, tay che máy, người đi sát ống kính, đoạn mờ rung.
+- **Mặt không bị chữ hook che**: mặt phải nằm trên ~40% khung dọc. Clip quay ngang thì zoom + cắt lệch xuống để đẩy mặt lên (xem `projects/dot3112-v2-sua.py`, tham số zoom, face_y).
+- **Video không có chủ kênh trong clip**: tự tách nền một ảnh chủ kênh trong thư mục ảnh AI (Drive `1PLIP7g_d06mppmrfo69jz3XJuneU1ZcR`), đặt nhỏ trên hook: `HOOK_PERSON=<png đã tách nền> python3 compose.py ...` (hoặc cfg `hook_person`). Tách nền: `rembg`, model `isnet-general-use`. Tránh ảnh có chữ/logo trên áo.
