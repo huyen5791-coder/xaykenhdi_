@@ -33,3 +33,12 @@ Media (clip, mp4, wav, frames) để trong `work/`, không commit.
 - Chỉ lấy **khoảnh khắc đang diễn** (tạo dáng, cười, vẫy, đi về phía máy, cầm sản phẩm). Bỏ đoạn hậu trường: chỉnh tóc, quay lưng đi xa, tay che máy, người đi sát ống kính, đoạn mờ rung.
 - **Mặt không bị chữ hook che**: mặt phải nằm trên ~40% khung dọc. Clip quay ngang thì zoom + cắt lệch xuống để đẩy mặt lên (xem `projects/dot3112-v2-sua.py`, tham số zoom, face_y).
 - **Video không có chủ kênh trong clip**: tự tách nền một ảnh chủ kênh trong thư mục ảnh AI (Drive `1PLIP7g_d06mppmrfo69jz3XJuneU1ZcR`), đặt nhỏ trên hook: `HOOK_PERSON=<png đã tách nền> python3 compose.py ...` (hoặc cfg `hook_person`). Tách nền: `rembg`, model `isnet-general-use`. Tránh ảnh có chữ/logo trên áo.
+
+### Bổ sung (chủ kênh chốt 31/12, tháng mới)
+- Mỗi video chỉ ghép clip **cùng một bộ đồ / một buổi quay**; không trộn nguồn.
+- Không lấy lúc chị đang nói, mặt khó chịu, đứng chờ, quay đầu lại nhìn máy (hậu trường). Mở đầu bằng khoảnh khắc đang diễn.
+- Dạng cho phép: ~3s đầu có chị → lồng cảnh cùng chuyến.
+- **Không đổi tốc độ clip** (không tua nhanh/chậm), giữ nhịp gốc.
+- Độ dài: tối đa 20s, nên ≤15s. Rút bằng env `DUR`, `PAGE_DURS`, `PAGE_T0`.
+- Chữ đặt linh hoạt, không che mặt/cảnh chính: env `HOOK_Y=360,680,860` (hook lên trên) và `PAGE_POS=top|low` (từng trang). Kiểm tra khung hình giây 1 trước khi xuất.
+- Tháng mới đánh số lại từ 1 (không nối số cũ); xuất ở `work/out/thang1/NN-slug.mp4`.

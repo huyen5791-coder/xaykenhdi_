@@ -78,6 +78,9 @@ def run(cfg):
              out=CREAM, out_fg=BROWN, out_hl=LIME, doodle=RED, dots=GREEN, header_rule=None, ransom=False)
     T.update(cfg.get('theme', {}))
     CLIP = SRC != 'none'
+    if os.environ.get('DUR'): cfg['dur'] = float(os.environ['DUR'])
+    if os.environ.get('PAGE_DURS'): cfg['page_durs'] = [float(v) for v in os.environ['PAGE_DURS'].split(',')]
+    if os.environ.get('PAGE_T0'): cfg['page_t0'] = float(os.environ['PAGE_T0'])
     DUR = cfg['dur']; NF = int(DUR * FPS); num = cfg['num']
     HOOK_Y = cfg.get('hook_y', [1450, 1690, 1920]) if CLIP else [1150, 1400, 1650]
     if os.environ.get('HOOK_Y'): HOOK_Y = [int(v) for v in os.environ['HOOK_Y'].split(',')]  # đặt hook chỗ không che mặt/cảnh
