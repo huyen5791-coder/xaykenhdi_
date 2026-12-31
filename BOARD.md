@@ -312,3 +312,19 @@ Clip: up vào `0-CLIP-NGUON`, tên theo ngày (vd `4-12.mov`). Script viết the
 | P29 | 1/1 | MỚI | 10 BƯỚC KHỞI ĐỘNG KÊNH đầu năm — làm xong trong tuần đầu tháng 1 | 10 | ~12 s |  |
 | P30 | 2/1 | VIRAL | 1 TRỢ LÝ AI làm đủ mọi kênh: 15 việc tui giao cho AI mỗi tuần | 15 | ~12 s | 31/10 "Claude pro làm đủ mọi kênh" — 152 bình luận [xác nhận việc thật của chủ kênh] |
 
+
+### Đợt 31/12 · 10 video không về AI dựng lại bằng clip mới (bản v2)
+Video 54, 56, 57, 59, 62, 64, 66, 73, 76, 78: giữ nguyên chữ, thay clip nền. Cách ghép clip ở `projects/dot3112-v2-mont.py`. File xuất: `work/out/v2/NN-<slug>-v2.mp4`.
+| Video | Clip nền |
+|---|---|
+| 54 | IMG_7640 (vườn, váy đỏ) |
+| 56 | DJI 0310 + 0308 (quán mì) |
+| 57 | DJI 0318 + 0319 + 0330 (trung tâm thương mại) |
+| 59 | Google Photos g06 + g07 (cây đóng băng) |
+| 62 | Google Photos g17 + g16 + g05 (phố cổ, giã bánh) |
+| 64 | IMG_7592 (quán cà phê) |
+| 66 | DJI 0286 + 0287 (phòng tranh) |
+| 73 | IMG_7542 + 7543 (đèn pha lê) |
+| 76 | Google Photos g15 + g14 (phố đêm, không lộ mặt) |
+| 78 | IMG_7639 + 7641 (vườn) |
+Chưa dùng: DJI 0288–0293 (cận mặt nói chuyện, khung dọc bị cắt mất nửa mặt), 0309, 0317, 0334 và các clip DJI chưa tải; thư mục iCloud "Australia" chưa tải được.
