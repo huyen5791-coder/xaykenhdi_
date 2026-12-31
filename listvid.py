@@ -80,6 +80,8 @@ def run(cfg):
     CLIP = SRC != 'none'
     DUR = cfg['dur']; NF = int(DUR * FPS); num = cfg['num']
     HOOK_Y = cfg.get('hook_y', [1450, 1690, 1920]) if CLIP else [1150, 1400, 1650]
+    if os.environ.get('HOOK_Y'): HOOK_Y = [int(v) for v in os.environ['HOOK_Y'].split(',')]  # đặt hook chỗ không che mặt/cảnh
+    PAGE_POS = (os.environ.get('PAGE_POS') or cfg.get('page_pos') or '').split(',')  # từng trang: low | top
 
     BG = None
     if not CLIP:
@@ -157,7 +159,10 @@ def run(cfg):
     T_PG = [cfg.get('page_t0', 3.0) + sum(PD[:i]) for i in range(NP)]
     T_O = T_PG[-1] + PD[-1]; T_PG_END = T_O - 0.15
     PAGE_ANG = [-0.9, 0.8, -0.7, 0.9, -0.8, 0.7]
-    def page_cy(ph):  # có clip: mép dưới trang cố định ~2200 (chừa UI), không lên quá 1180 (mặt)
+    def page_cy(ph, pi=0):  # có clip: mép dưới trang cố định ~2200 (chừa UI), không lên quá 1180 (mặt)
+        pos = PAGE_POS[min(pi, len(PAGE_POS) - 1)] if PAGE_POS[0] else ''
+        if CLIP and pos == 'top': return 250 + ph / 2
+        if CLIP and pos == 'low': return 2200 - ph / 2
         if CLIP and cfg.get('page_low'): return 2200 - ph / 2
         return (min(2200 - ph / 2, max(1180 + ph / 2, 1700))) if CLIP else 1230
 
@@ -199,7 +204,7 @@ def run(cfg):
         for pi in range(NP):
             t0 = T_PG[pi]; t1 = T_PG[pi + 1] if pi < NP - 1 else T_PG_END
             if not (t0 <= t < t1 + 0.35): continue
-            S, m, rows, ph = PAGES[pi]; L = S.copy(); cy = page_cy(ph)
+            S, m, rows, ph = PAGES[pi]; L = S.copy(); cy = page_cy(ph, pi)
             for j, (R, rx, ry) in enumerate(rows):
                 q = prog(t, t0 + 0.22 + j * RSTEP, 0.2)
                 if q <= 0: continue
