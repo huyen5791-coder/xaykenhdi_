@@ -328,3 +328,19 @@ Video 54, 56, 57, 59, 62, 64, 66, 73, 76, 78: giữ nguyên chữ, thay clip n�
 | 76 | Google Photos g15 + g14 (phố đêm, không lộ mặt) |
 | 78 | IMG_7639 + 7641 (vườn) |
 Chưa dùng: DJI 0288–0293 (cận mặt nói chuyện, khung dọc bị cắt mất nửa mặt), 0309, 0317, 0334 và các clip DJI chưa tải; thư mục iCloud "Australia" chưa tải được.
+
+### Tháng mới · video 1–11 (dựng lại từ folder du lịch, chủ kênh duyệt 02/01)
+Đánh số lại từ 1. Mỗi video một bộ đồ, giữ tốc độ gốc, ≤20s. Cấu hình cắt: `projects/thang1-mont.py`. File: `work/out/thang1/`.
+| Số | Nội dung (project cũ) | Clip |
+|---|---|---|
+| 1 | Hướng nội xây kênh (54) | Săn mây áo lông trắng |
+| 2 | Kế hoạch content 1 tháng (56) | Áo trắng, tòa nhà vàng |
+| 3 | Giờ đăng riêng kênh bạn (57) | Đầm hồng Singapore |
+| 4 | 22 công thức viết bài bán hàng (59) | Huế, áo nhật bình đỏ |
+| 5 | 20 kiểu hook (62) | Đầm hồng, ghềnh đá biển |
+| 6 | Kể chuyện 3 hồi (64) | Áo khoác xanh leo núi |
+| 7 | Thương hiệu cá nhân chủ tiệm (66) | Yếm jean, đỉnh núi biển mây |
+| 8 | 30 hook theo cảm xúc (73) | Váy cam, đèn chùm pha lê |
+| 9 | Kênh giấu mặt bán hàng (76) | Hang động, mũ cói |
+| 10 | 10 ý tưởng video đăng cả năm (78) | Đầm đỏ đi vườn |
+| 11 | 6 mẫu tin nhắn chốt đơn hướng nội (71) | Áo đỏ, quán cà phê |
